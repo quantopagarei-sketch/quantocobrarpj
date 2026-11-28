@@ -84,3 +84,4 @@
 - 28/11 11:42 Grupo: comecei (Facebook em uso)
 - 28/11 11:46 Grupo: terminei (O Boticário Boticollection Connexion R$ 84,90, de R$ 179,90, 5x R$ 16,98 sem juros; cartão sim; nenhum comentário nem pedido de entrada; membros do grupo: 2)
 - 28/11 13:42 Grupo: comecei (Facebook em uso)
+- 28/11 13:43 Grupo: terminei (Cafeteira elétrica Electrolux inox 15 xícaras R$ 102,50 no Pix, de R$ 223,84, R$ 107,90 em outros meios; cartão sim; nenhum comentário; membros do grupo: 2)
