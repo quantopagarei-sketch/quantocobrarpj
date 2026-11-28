@@ -88,3 +88,4 @@
 - 28/11 16:42 Grupo: comecei (Facebook em uso)
 - 28/11 16:44 Grupo: terminei (nada postado: Chrome do PC do Vini não respondeu — extensão não conectada; oferta escolhida era 20261125-06 protetor Anthelios, fica para a próxima)
 - 28/11 18:43 Grupo: comecei (Facebook em uso)
+- 28/11 18:46 Grupo: terminei (Protetor solar Anthelios com cor La Roche-Posay 30 g R$ 74,75, de R$ 109,90, 18x R$ 5,03 com cartão Mercado Pago, cupom da página 'compre R$ 199 e ganhe R$ 30 OFF'; cartão sim; nenhum comentário; membros do grupo: 3)
