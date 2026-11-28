@@ -87,3 +87,4 @@
 - 28/11 13:43 Grupo: terminei (Cafeteira elétrica Electrolux inox 15 xícaras R$ 102,50 no Pix, de R$ 223,84, R$ 107,90 em outros meios; cartão sim; nenhum comentário; membros do grupo: 2)
 - 28/11 16:42 Grupo: comecei (Facebook em uso)
 - 28/11 16:44 Grupo: terminei (nada postado: Chrome do PC do Vini não respondeu — extensão não conectada; oferta escolhida era 20261125-06 protetor Anthelios, fica para a próxima)
+- 28/11 18:43 Grupo: comecei (Facebook em uso)
