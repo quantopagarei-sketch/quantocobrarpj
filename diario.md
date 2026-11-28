@@ -83,3 +83,4 @@
 - 28/11 08:47 Grupo: terminei (Cafeteira Dolce Gusto Arno Genio S Plus R$ 459,83 no Pix, cartão sim; antes, post CUPONS DO DIA com 5 cupons públicos; nenhum comentário nem pedido de entrada; membros do grupo: 1)
 - 28/11 11:42 Grupo: comecei (Facebook em uso)
 - 28/11 11:46 Grupo: terminei (O Boticário Boticollection Connexion R$ 84,90, de R$ 179,90, 5x R$ 16,98 sem juros; cartão sim; nenhum comentário nem pedido de entrada; membros do grupo: 2)
+- 28/11 13:42 Grupo: comecei (Facebook em uso)
