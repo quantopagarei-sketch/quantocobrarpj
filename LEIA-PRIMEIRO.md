@@ -257,3 +257,7 @@ Um arquivo por oferta em `fila/AAAAMMDD-NN.json` (o robô nunca edita esses arqu
   (facebook.com/blackachadinhos.ofertas), o X (x.com/titantuita) e o canal (t.me/Blackachados). Não mexer.
 - Limpeza: o Diretor apaga de `fila/` os arquivos com mais de 30 dias (o robô tira do `estado.json` sozinho).
 - Números de cliques e ganhos: o Curador lê no painel aos domingos e grava em `ml.csv`.
+
+## MARCAS PREFERIDAS (pedido do Vini, 28/11/2026)
+- **Principia** (skincare, loja oficial Principia): "é sempre bom divulgar". Curador: em todo dia que houver produto Principia em oferta de verdade (preço riscado na página), coloque pelo menos 1 na fila (prioridade alta; costuma ter GANHOS 16%, nota 4,9 e +100 mil vendidos, ex.: Kit Principia rotina pele sensível com protetor FPS 60, R$ 78,99 de R$ 137 em 28/11). Pode repetir o mesmo produto Principia depois de 7 dias (exceção à regra dos 14 dias).
+- Parcelamento: copiar exatamente o que a página mostra (ex.: "18x R$ 5,32 com cartão Mercado Pago" NÃO é "sem juros").
