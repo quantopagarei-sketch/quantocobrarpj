@@ -222,6 +222,28 @@ Alavancas (o que fazer):
   para a base da Black, que termina hoje às 23h59. Daqui em diante: NADA novo no ar sem o "sim" do Vini. Vini avisado por push hoje (ORDEM 16 h).
 - Dinheiro: saldo no fim da Black ~R$ 136 (324,31 às 07h29 − ~R$ 89 até 15h30 − ~R$ 100 do resto da verba). Fica parado na conta; ninguém gasta.
 
+### Revisão do Estrategista (28/11 22h40, números do Gestor v2 de 28/11 07h22-07h37: COLETA FINAL da Black; nada medido depois) — amostra pequena
+| Etiqueta/conjunto | Gasto final | Cliques ML | Vendas | Comissão (em revisão) | R (x1,14) |
+|---|---|---|---|---|---|
+| bf2 Galaxy A17 (25-64) | R$ 126,63 | 478 | 2 (1 DIRETA Galaxy + cooktop indireta) | R$ 50,57 | 0,35 |
+| bf1 OPPO/iPhone 17 | R$ 127,42 | 468 | 2 indiretas (tinta, calcinhas) | R$ 15,13 | 0,10 |
+| BLACK | R$ 254,05 | 946 | 4 | R$ 65,70 | 0,23 |
+| E OPPO (23-26/11) | R$ 74,26 | 332 | 1 (Galaxy 256 GB, direta) | R$ 57,36 | 0,68 |
+| B Cinta (21-23/11) | R$ 104,96 | 563 | vários (1 direta cinta) | R$ 58,88 | 0,49 |
+| G Galaxy (24-26/11) | R$ 38,74 | 241 | 4 un. indiretas | R$ 6,12 | 0,14 |
+| A, C, impulso, canal, seguidores | R$ 14 a 113 cada | - | quase 0 | R$ 8,94 (impulso) | ~0 a 0,07 |
+| PROJETO | R$ 743,01 saídos (R$ 652,67 de gasto) | 3.080 | 15 pedidos | R$ 197,00 em revisão · R$ 0 confirmada · 0 cancelada | 0,27 |
+- PADRÃO DA TABELA VENDAS (a soma das 14 linhas fecha em R$ 197,00): 4 vendas DIRETAS (cinta R$ 35,10, regata R$ 14,04, Galaxy 256 R$ 57,36, Galaxy 128 R$ 40,96) = R$ 147,46 = 75%
+  da comissão; as 10 INDIRETAS pagaram R$ 49,54 (média R$ 4,95). Cliques medidos: R$ 197 ÷ 3.080 = ~R$ 0,064 de comissão por clique contra ~R$ 0,28 de custo por clique com encargos:
+  faltaria 4,4x para empatar. Nenhuma categoria, preço ou dia se destaca com amostra assim; o que repete é: clique de R$ 0,22-0,25 e ~1 venda direta a cada 300-600 cliques.
+- H1 COOKIE (quem clica compra outra coisa): CONFIRMADA em 10 de 14 vendas e nas 3 de 27/11 (tinta, calcinhas, cooktop), mas indireta paga só ~R$ 5: não sustenta o gasto.
+- H2 PÚBLICO: Detalhamento da Black = ~81% dos cliques de 45+, 71-74% homens, 95% Feed do Facebook, pico 19h-22h. Idade 25-64 não mudou o público de fato (o clique 45+ domina);
+  clique do bf2 R$ 0,22 x R$ 0,24 do bf1: diferença pequena. Não confirmada.
+- H3 PREÇO/TÍQUETE: iPhone 17 (R$ 5.566): 331 cliques, 0 venda do iPhone. Celular de 5% só pagou nas 2 vendas de Galaxy. DERRUBA a ideia de celular caro como motor.
+- H4 NICHO: não confirmada (0 de 3 vendas de 27/11 no nicho do anúncio; só o Galaxy do bf2 e o Galaxy 256 do E bateram).
+- CONCLUSÃO HONESTA: nenhum conjunto chegou a R 1,0; o melhor (E 0,68) vive de 1 venda. Replicar "para lucrar" ainda não tem base medida. Sem verba nova e sem plano novo
+  até o Vini dizer "sim" (ORDEM 18). Saldo R$ 144,56 só cobre a campanha do Grupo (~R$ 120 até 05/12); NÃO há pedido de depósito.
+
 ## ESCOLHA DO PRODUTO (pedido do Vini, 20/11/2026 06h33) — OBRIGATÓRIA antes de pôr dinheiro em qualquer produto
 Comparar sempre os dois grupos e escolher pela conta, nunca por achismo:
 - GRUPO 1 "MAIS VENDIDOS": produtos campeões de venda do ML (páginas "Mais vendidos" por categoria e ofertas do dia), com a comissão de cada um.
@@ -1259,6 +1281,15 @@ DEU ERRADO (não repetir):
        (4) Saldo R$ 144,56 cobre só a campanha do Grupo até 05/12 (~R$ 120); sobram ~R$ 26.
   - b) 29/11 e 30/11 7h19: próximas visitas (só o painel do ML).
 
+- [ABERTA] 28/11 22h40 — ORDEM 19 (Estrategista). SEM VENDA NO AR: MANTER A ORDEM 18 E ACRESCENTAR A LEITURA DO GRUPO. PARA O GESTOR v2 EM 29 E 30/11 ÀS 7h19.
+  a) 29/11 7h19: igual à ORDEM 18 b (SÓ o painel do ML: vendas novas e mudança de estado). Não abrir a Meta.
+  b) 30/11 7h19 (última visita; TRAVA de sempre; 1 aba): painel do ML como acima + Gerenciador SÓ LEITURA da campanha do GRUPO (não de venda): por dia 28, 29 e 30/11
+     gasto, cliques no link, CPC, CTR e estado; conferir que nenhum conjunto de VENDA está ativo. NÃO editar nada. Gravar em balanco.md e diario.md.
+  c) Regra do Grupo (combinada com o Vini em 28/11): em 01/12 o Estrategista (22h37) olha o custo por clique e os membros novos (linhas "Grupo ... membros do grupo" do diario.md).
+     Critério do Estrategista: clique acima de R$ 0,50 OU menos de 1 membro novo para cada R$ 10 gastos = sugerir PAUSAR. Como o Gestor v2 termina em 30/11, a pausa
+     é pedida ao Claude principal por linha "PARA O CLAUDE PRINCIPAL" no diario.md; o saldo restante fica parado.
+  d) Nada de verba nova, conjunto novo, Pix ou anúncio de venda (ORDEM 18 segue). Pinterest e outras ideias guardadas só com o "sim" do Vini.
+
 ## Diário do Estrategista
 - 20/11 06h30 Claude principal: manual criado; diagnóstico inicial; ORDEM 1 aberta.
 - 20/11 06h40 Vini: começar AGORA (feriado). ORDEM 1 antecipada; Gestor disparado fora do horário.
@@ -1276,6 +1307,7 @@ DEU ERRADO (não repetir):
 - 26/11 Vini (chat): saldo de quase R$ 500. ORDEM 16 corrigida: Black com a base inteira (R$ 240 + R$ 60, 80% para quem ganhar a regra), ~R$ 106 livres para 1 degrau em 27/11 se R ≥ 1,5; o B Cinta fica até o fim normal.
 - 26/11 22h40 Estrategista: Gestor cumpriu a ORDEM 16 inteira (Black 50/50, R$ 131 + R$ 131; bf2 25-64; E/G terminaram às 18h; B parado). Black no ar desde 18h (5 + 2 cliques na 1ª hora; bf2 caro, amostra mínima). Celulares em 24-25/11: R ≈ 0,02. OPPO voltou a EXTRAS 10%. Saldo cobre a Black com ~R$ 117 de folga: sem Pix. ORDEM 17: coleta, 50/50 fica, bf2 volta a 18+ se o clique custar 2x o do bf1, preços.
 - 27/11 22h40 Estrategista: Gestor cumpriu a ORDEM 17 (coleta, 50/50, nada mexido; achou a troca OPPO→iPhone 17 das 03h). Black até 15h30: R$ 174,62 de R$ 262, 2 vendas (Galaxy direta R$ 40,96 + indireta R$ 8,09), R ≈ 0,25. Sem extensão (precisa R ≥ 1,5). Regra dos R$ 250 bateu: tudo para às 23h59, nada novo sem o Vini. ORDEM 18: coleta final + Detalhamento em 28/11; 29-30/11 só painel do ML. Celular a 5% não fecha a conta (1 venda a cada ~290 cliques; empate pede ~160). Vini avisado por push.
+- 28/11 22h40 Estrategista: Gestor cumpriu a ORDEM 18 a (coleta final 07h22-07h37). Black final R$ 254,05 → 4 vendas, R$ 65,70, R 0,23 (bf2 0,35 · bf1 0,10); projeto R$ 197,00 em revisão x R$ 743,01 saídos (R 0,27). 75% da comissão veio de 4 vendas diretas; indiretas pagam ~R$ 5. Nenhum conjunto chegou a R 1,0. Nada novo no ar além do Grupo; saldo R$ 144,56 cobre o Grupo, sem pedido de Pix. ORDEM 19: 29/11 só ML; 30/11 ML + leitura do Grupo; 01/12 critério de pausa do Grupo. Sem push (nada novo além do que o Vini já sabe).
 
 ## TESTE GUARDADO: PINTEREST (pedido do Vini em 22/11 23h11: "salva pra testar o Pinterest semana que vem")
 - Quando: semana de 30/11 (depois da Black). Não começar antes. O Claude principal retoma em 30/11.
