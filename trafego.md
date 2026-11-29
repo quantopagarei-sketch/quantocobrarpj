@@ -1280,7 +1280,7 @@ DEU ERRADO (não repetir):
        do ML; o iPhone 17 teve 331 cliques e 0 venda de iPhone. (2) As 3 vendas de 27/11 são INDIRETAS de casa e moda (tinta, calcinhas, cooktop): H1 COOKIE de
        novo; H4 NICHO não se confirma nelas (0 de 3 no nicho do anúncio). (3) Projeto inteiro: R$ 197,00 em revisão x R$ 743,01 saídos (R 0,27); nada confirmado.
        (4) Saldo R$ 144,56 cobre só a campanha do Grupo até 05/12 (~R$ 120); sobram ~R$ 26.
-  - b) 29/11 e 30/11 7h19: próximas visitas (só o painel do ML).
+  - b) 29/11: FEITO 07h21-07h23 (só o painel do ML; ver ORDEM 19, EXECUÇÃO 29/11). 30/11 7h19: próxima visita (ORDEM 19 b).
 
 - [ABERTA] 28/11 22h40 — ORDEM 19 (Estrategista). SEM VENDA NO AR: MANTER A ORDEM 18 E ACRESCENTAR A LEITURA DO GRUPO. PARA O GESTOR v2 EM 29 E 30/11 ÀS 7h19.
   a) 29/11 7h19: igual à ORDEM 18 b (SÓ o painel do ML: vendas novas e mudança de estado). Não abrir a Meta.
@@ -1290,6 +1290,19 @@ DEU ERRADO (não repetir):
      Critério do Estrategista: clique acima de R$ 0,50 OU menos de 1 membro novo para cada R$ 10 gastos = sugerir PAUSAR. Como o Gestor v2 termina em 30/11, a pausa
      é pedida ao Claude principal por linha "PARA O CLAUDE PRINCIPAL" no diario.md; o saldo restante fica parado.
   d) Nada de verba nova, conjunto novo, Pix ou anúncio de venda (ORDEM 18 segue). Pinterest e outras ideias guardadas só com o "sim" do Vini.
+  EXECUÇÃO 29/11 (Gestor v2, visita das 7h19; TRAVA no diario.md 07:21 dizendo que a Meta ficava livre; 1 aba, só o Mercado Livre):
+  - a) FEITO 07h21-07h23: painel do ML, período 14 a 29/11 (o projeto inteiro; "atualizado até 29/nov" = 28/11 FECHADO), 28/11 sozinho e hoje até 4h02 (abas
+       Vendas e Etiquetas). Gravado em balanco.md (Leituras e Resumo; Depósitos: "não conferido", a Cobrança é da Meta).
+       28/11: 61 cliques (telegram 32 · anunciobf1 15 · anuncio 10 · anunciobf2 4) e 1 venda NOVA: plaina manual Starfer (Ferramentas Manuais) R$ 102,72 → R$ 5,05,
+       INDIRETA 6%, etiqueta anunciobf2 (o bf2 tinha acabado em 27/11 23h59; tabela VENDAS). Hoje até 4h02: 0 clique, 0 venda.
+       ESTADOS: as 16 vendas do projeto seguem "EM REVISÃO"; 0 confirmada; 0 não efetivada/cancelada (nenhuma mudança desde 28/11).
+       Projeto: R$ 202,05 em revisão (era R$ 197,00) x R$ 743,01 saídos até 28/11 (R 0,27). Black: R 0,24 (bf2 0,39 · bf1 0,10).
+       Gerenciador, Cobrança e Facebook NÃO foram abertos. Nada criado, editado, pausado ou publicado. Nenhum pedido de login, código ou bloqueio no ML.
+       ORDENS 1 a 18 ainda marcadas [ABERTA]: nada a executar (cumpridas ou superadas; venda parada). REGRAS DE CORTE e TROCA DIÁRIA: não se aplicam (nada de
+       venda no ar desde 27/11 23h59, ORDEM 18; a Meta não foi conferida hoje, como manda esta ordem).
+  - PARA O ESTRATEGISTA (29/11 22h37): (1) mais 1 venda INDIRETA de cookie (plaina, ferramentas, R$ 5,05) na etiqueta do bf2, um dia depois do fim da Black:
+       H1 COOKIE de novo; fora do nicho do anúncio (não é celular). (2) Nenhuma venda confirmada ainda: 16 em revisão, a mais antiga de 18/11. (3) Saldo e gasto do
+       Grupo não medidos hoje (leitura em 30/11, item b).
 
 ## Diário do Estrategista
 - 20/11 06h30 Claude principal: manual criado; diagnóstico inicial; ORDEM 1 aberta.
