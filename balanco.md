@@ -10,38 +10,40 @@ aviso de domingo.
 Diferença importante: DEPOSITADO é o dinheiro que o Vini pôs na conta de anúncios; GASTO é o que a Meta já
 consumiu. O saldo que sobra continua sendo dele.
 
-## Resumo (atualizado em 28/11/2026 ~07h37, pelo Gestor de Mídia v2 — RESULTADO FINAL DA BLACK; nada de venda no ar)
-- Depositado na conta de anúncios: R$ 887,57 (Pix 14/11 R$ 228,00 + 21/11 R$ 358,57 + 25/11 R$ 150,00 + 25/11 R$ 151,00). Nenhum Pix novo (Cobrança lida em 28/11 ~07h36, 22 a 28/11).
-- Saldo pré-pago: R$ 144,56 (28/11 ~07h36). Fatura 28/11 R$ 214,96 (fecha a Black).
-- Saiu do saldo até agora: R$ 743,01 (R$ 887,57 − R$ 144,56).
-- Gasto pela Meta (Gerenciador, Máximo, ~07h27): R$ 652,67 = campanhas de VENDA R$ 651,48 (Fase A R$ 499,25: bf1 127,42 · bf2 126,63 · B Cinta 104,96 ·
-  E OPPO 74,26 · G Galaxy 38,74 · C Esteira 14,01 · A Câmera 13,23; encerradas R$ 152,23: Impulso 61,05 · Celulares 51,61 · Canal 20,92 · Seguidores 18,65)
-  + campanha do GRUPO R$ 1,19 (desde 28/11 ~05h20; não é de venda). Saído ÷ gasto = 1,138.
-- CONCILIAÇÃO: R$ 743,01 saídos = R$ 652,67 x 1,138 (a taxa de sempre). Desde a leitura de 27/11 07h29 saíram R$ 179,75 para R$ 158,47 de gasto (x 1,134);
-  desde a leitura do Claude principal às 04h de hoje (R$ 146,48), R$ 1,92. Nenhuma diferença sem explicação.
-- Comissão (painel do ML, período 14 a 28/11 = o PROJETO inteiro, "atualizado até 28/nov"): EM REVISÃO R$ 197,00 · confirmada R$ 0,00 · 15 pedidos,
-  20 unidades, 12 compradores · 0 não efetivada (cancelada) · vendas R$ 3.587,58 · 3.080 cliques. Só 27/11: 735 cliques, 3 vendas indiretas, R$ 24,74.
-  Hoje até 4h08: 12 cliques (todos telegram), 0 venda.
-- Resultado: confirmado R$ -743,01 pelo saldo (R$ -652,67 pelo Gerenciador). Se todas as vendas em revisão forem confirmadas: R$ -546,01 pelo saldo
-  (R$ -455,67 pelo Gerenciador). R do projeto inteiro = R$ 197,00 ÷ R$ 743,01 = 0,27.
-- BLACK FINAL (26/11 18h00 a 27/11 23h59 de Brasília; bf1 e bf2 "Concluído"), 50/50, R$ 131 + R$ 131 de verba:
-  · bf1 (anunciobf1; OPPO A6t até ~03h de 27/11, iPhone 17 depois): R$ 127,42 (97%) · 527 cliques no link · CPC R$ 0,24 · CTR 2,07% · freq. 1,11 ·
-    ML 468 cliques · 2 vendas INDIRETAS (tinta R$ 8,09 + kit calcinhas R$ 7,04) = R$ 15,13 → R = 0,10. Por anúncio: iPhone 17 R$ 78,38 / 331 cliques /
-    0 venda de iPhone · OPPO 26/11 R$ 48,77 / 193 · OPPO 24/11 R$ 0,27 / 3.
-  · bf2 (anunciobf2; Galaxy A17 128 GB, idade 25-64): R$ 126,63 (97%) · 586 cliques · CPC R$ 0,22 · CTR 2,02% · freq. 1,15 · ML 478 cliques ·
-    2 vendas (Galaxy DIRETA R$ 40,96 + cooktop indireta R$ 9,61) = R$ 50,57 → R = 0,35.
-  · BLACK somada: R$ 254,05 de gasto (≈ R$ 289,62 saindo do saldo) · 1.113 cliques no link · ML 946 · 4 vendas (1 de celular) · R$ 65,70 em revisão →
-    R DA BLACK = 0,23. Abaixo de 0,7: vale a ORDEM 18 (venda parada; nada novo sem o "sim" do Vini).
-- Por etiqueta (R = comissão ÷ (gasto x 1,14); ML 14 a 28/11 x gasto FINAL do Gerenciador):
-  · anunciobf2 0,35 (R$ 50,57 ÷ R$ 126,63; 478 cliques no ML) · anunciobf1 0,10 (R$ 15,13 ÷ R$ 127,42; 468).
-  · anuncioe (E OPPO) 0,68 (R$ 57,36 ÷ R$ 74,26; 332) · anunciob (B Cinta) 0,49 (R$ 58,88 ÷ R$ 104,96; 563) · anunciog (G Galaxy) 0,14 (R$ 6,12 ÷ R$ 38,74; 241).
-  · anuncioc 0 (R$ 14,01; 61) · anuncioa 0 (R$ 13,23; 71) · anuncio (impulso + celulares, encerradas) 0,07 (R$ 8,94 ÷ R$ 112,66; 786) · Canal + Seguidores R$ 39,57 → 0.
-  · Orgânico (14 a 28/11): telegram 65 cliques · facebook 11 · twitter 3 · testedireto 1 → 0 venda.
-- Regras de corte em 28/11: nada a pausar. Nenhum conjunto de venda ativo (bf1, bf2, E, G "Concluído"; A, B, C "Desativado"; rascunhos intocados).
-  Regra dos R$ 250: BATEU (prejuízo ~R$ 546 pelo saldo mesmo se tudo confirmar; o melhor da Black é 0,35) → ORDEM 18, já cumprida (tudo de venda parado).
-  A campanha do GRUPO (R$ 15/dia até 05/12, autorizada pelo Vini às 04h19 de 28/11, depois da ORDEM 18) NÃO é de venda: fica no ar, sem regra de corte por
-  comissão; a regra dela é em 01/12 (trafego.md > CAMPANHA DO GRUPO).
-- Saldo e Grupo: R$ 144,56 cobre a campanha do Grupo até 05/12 (~R$ 120 saindo: R$ 15/dia x 7 x 1,14) e sobram ~R$ 26.
+## Resumo (atualizado em 29/11/2026 ~07h25, pelo Gestor de Mídia v2 — só o painel do ML; a Meta NÃO foi aberta hoje, ORDEM 19 a)
+- Depositado na conta de anúncios: R$ 887,57 (Pix 14/11 R$ 228,00 + 21/11 R$ 358,57 + 25/11 R$ 150,00 + 25/11 R$ 151,00). Cobrança NÃO lida hoje (ORDEM 19 a);
+  última leitura 28/11 ~07h36: nenhum Pix novo.
+- Saldo pré-pago: NÃO medido hoje. Último lido: R$ 144,56 (28/11 ~07h36). Desde 28/11 ~05h20 só a campanha do GRUPO gasta (R$ 15/dia; ~R$ 17 por dia saindo
+  com os impostos: estimativa, não medida).
+- Saiu do saldo até a última leitura: R$ 743,01 (R$ 887,57 − R$ 144,56, em 28/11 ~07h36).
+- Gasto pela Meta (última leitura, Gerenciador Máximo, 28/11 ~07h27): R$ 652,67 = campanhas de VENDA R$ 651,48 (FINAL; nenhuma ativa desde 27/11 23h59:
+  Fase A R$ 499,25: bf1 127,42 · bf2 126,63 · B Cinta 104,96 · E OPPO 74,26 · G Galaxy 38,74 · C Esteira 14,01 · A Câmera 13,23; encerradas R$ 152,23: Impulso 61,05 ·
+  Celulares 51,61 · Canal 20,92 · Seguidores 18,65) + campanha do GRUPO R$ 1,19 até 28/11 ~07h27 (não é de venda; o gasto dela depois disso: não medido, a
+  leitura é em 30/11, ORDEM 19 b).
+- Comissão (painel do ML, período 14 a 29/11 = o PROJETO inteiro, "atualizado até 29/nov" = 28/11 FECHADO; hoje até 4h02): EM REVISÃO R$ 202,05 · confirmada R$ 0,00 ·
+  16 pedidos, 21 unidades, 13 compradores · 0 não efetivada (cancelada) · vendas R$ 3.690,30 · 3.130 cliques. Detalhe: parceria ML R$ 161,32 · patrocinado por
+  marca R$ 12,15 · parceria do vendedor R$ 28,58.
+  Só 28/11 (dia inteiro): 61 cliques (telegram 32 · anunciobf1 15 · anuncio 10 · anunciobf2 4) e 1 venda NOVA: plaina manual Starfer (Ferramentas Manuais) R$ 102,72
+  → R$ 5,05, INDIRETA 6%, etiqueta anunciobf2 (o bf2 já tinha acabado em 27/11 23h59: cookie). Hoje até 4h02: 0 clique, 0 venda.
+  ESTADOS: as 16 vendas seguem "EM REVISÃO" (a mais antiga é de 18/11); nenhuma mudou de estado desde 28/11.
+- Resultado: confirmado R$ -743,01 pelo saldo até 28/11 (R$ -652,67 pelo Gerenciador); o gasto do Grupo depois de 28/11 07h27 entra quando for medido. Se todas as
+  vendas em revisão forem confirmadas: R$ -540,96 pelo saldo (R$ -450,62 pelo Gerenciador). R do projeto inteiro = R$ 202,05 ÷ R$ 743,01 = 0,27.
+- BLACK FINAL (26/11 18h00 a 27/11 23h59 de Brasília; bf1 e bf2 "Concluído"), 50/50, R$ 131 + R$ 131 de verba (gasto e cliques da Meta = leitura final de 28/11 ~07h27):
+  · bf1 (anunciobf1; OPPO A6t até ~03h de 27/11, iPhone 17 depois): R$ 127,42 · 527 cliques no link · CPC R$ 0,24 · CTR 2,07% · freq. 1,11 · ML 483 cliques
+    (15 deles em 28/11, depois do fim) · 2 vendas INDIRETAS (tinta R$ 8,09 + kit calcinhas R$ 7,04) = R$ 15,13 → R = 0,10.
+  · bf2 (anunciobf2; Galaxy A17 128 GB, idade 25-64): R$ 126,63 · 586 cliques · CPC R$ 0,22 · CTR 2,02% · freq. 1,15 · ML 482 cliques (4 em 28/11) · 3 vendas
+    (Galaxy DIRETA R$ 40,96 + cooktop indireta R$ 9,61 + plaina indireta de 28/11 R$ 5,05) = R$ 55,62 → R = 0,39 (era 0,35).
+  · BLACK somada: R$ 254,05 de gasto (≈ R$ 289,62 saindo do saldo) · 1.113 cliques no link · ML 965 · 5 vendas (1 de celular) · R$ 70,75 em revisão →
+    R DA BLACK = 0,24 (era 0,23). Abaixo de 0,7: vale a ORDEM 18/19 (venda parada; nada novo sem o "sim" do Vini).
+- Por etiqueta (R = comissão ÷ (gasto x 1,14); ML 14 a 29/11 x gasto FINAL do Gerenciador):
+  · anunciobf2 0,39 (R$ 55,62 ÷ R$ 126,63; 482 cliques no ML) · anunciobf1 0,10 (R$ 15,13 ÷ R$ 127,42; 483).
+  · anuncioe (E OPPO) 0,68 (R$ 57,36 ÷ R$ 74,26; 332) · anunciob (B Cinta) 0,49 (R$ 58,88 ÷ R$ 104,96; 563) · anunciog (G Galaxy) 0,14 (R$ 6,12 ÷ R$ 38,74; 242).
+  · anuncioc 0 (R$ 14,01; 61) · anuncioa 0 (R$ 13,23; 71) · anuncio (impulso + celulares, encerradas) 0,07 (R$ 8,94 ÷ R$ 112,66; 796) · Canal + Seguidores R$ 39,57 → 0.
+  · Orgânico (14 a 29/11): telegram 85 cliques · facebook 11 · twitter 3 · testedireto 1 → 0 venda.
+- Regras de corte em 29/11: nada a pausar; a Meta não foi aberta (ORDEM 19 a). Na última leitura (28/11 07h27) nenhum conjunto de venda estava ativo.
+  Regra dos R$ 250: BATEU (ORDEM 18, cumprida: tudo de venda parado). A campanha do GRUPO (R$ 15/dia até 05/12, autorizada pelo Vini às 04h19 de 28/11) NÃO é de
+  venda: sem regra de corte por comissão; a regra dela é em 01/12 (trafego.md > CAMPANHA DO GRUPO).
+- Saldo e Grupo: na leitura de 28/11, R$ 144,56 cobria a campanha do Grupo até 05/12 (~R$ 120 saindo: R$ 15/dia x 7 x 1,14), sobrando ~R$ 26. Saldo de hoje não medido.
 - REGRA R (histórico): 22/11 R = 1,13 (degraus suspensos desde 23/11).
 
 ## Depósitos
@@ -58,6 +60,7 @@ Conferido em 25/11 ~07h43 (Atividade de pagamento, 19 a 25/11): nenhum Pix novo 
 Conferido em 26/11 ~07h24 (Atividade de pagamento, 20 a 26/11): 2 Pix em 25/11 (R$ 150,00 e R$ 151,00, "Com saldo"). Saldo pré-pago R$ 464,05 (fatura 26/11 R$ 56,14). Total depositado: R$ 887,57.
 Conferido em 27/11 ~07h29 (Atividade de pagamento, 21 a 27/11): nenhum Pix novo desde 25/11. Saldo pré-pago R$ 324,31 (fatura 27/11 R$ 101,24). Total depositado: R$ 887,57.
 Conferido em 28/11 ~07h36 (Atividade de pagamento, 22 a 28/11): nenhum Pix novo desde 25/11. Saldo pré-pago R$ 144,56 (fatura 28/11 R$ 214,96). Total depositado: R$ 887,57.
+NÃO conferido em 29/11 (ORDEM 19 a: a Meta, incluindo a Cobrança, não foi aberta). Nenhuma leitura de Pix ou saldo hoje.
 
 ## Leituras (uma linha por leitura; gasto e retorno ACUMULADOS)
 | Data e hora | Campanha | Gasto acum. | Cliques | Inscritos novos | Vendas (etiqueta anuncio) | Comissão acum. | Resultado |
@@ -118,6 +121,7 @@ Conferido em 28/11 ~07h36 (Atividade de pagamento, 22 a 28/11): nenhum Pix novo 
 | 28/11 07h27 | Fase A, encerrados (FINAIS, Máximo; a Meta lançou centavos depois de 27/11): E - Celular OPPO A6t - anuncioe Concluído R$ 74,26 · 397 no link · CPC R$ 0,19 · CTR 2,71% · 14.664 impr. · alcance 11.106 · freq. 1,32 · G - Galaxy A17 - anunciog Concluído R$ 38,74 · 276 · R$ 0,14 · 3,77% · 7.315 impr. · alcance 5.460 · freq. 1,34 · B - Cinta - anunciob Desativado R$ 104,96 · 660 · R$ 0,16 · 3,73% · 17.699 impr. · C Esteira Desativado R$ 14,01 (73) · A Câmera Desativado R$ 13,23 (79). Rascunhos intocados (D Air Fryer, "Novo conjunto de anúncios de Vendas", "Campanha Cinta1", anúncio "Camera dupla - foto produto"; "Conferir e publicar (4)") | Fase A (campanha): R$ 499,25 · encerradas antigas R$ 152,23 (Impulso 61,05 · Celulares 51,61 · Canal 20,92 · Seguidores 18,65) · TOTAL de venda: R$ 651,48 | Fase A: 2.598 no link (CPC R$ 0,19 · alcance 73.798 · freq. 1,35) | - | E: 1 (23/11) · G: 2 indiretas · B: 5 pedidos/8 un. | E R$ 57,36 · G R$ 6,12 · B R$ 58,88 | R finais: E 0,68 · G 0,14 · B 0,49 |
 | 28/11 07h27 | CAMPANHA DO GRUPO (não é de venda; autorizada pelo Vini em 28/11 04h19; só leitura): "Grupo FB - entrar no grupo - 28/11" > "Grupo FB - 35-60 BR - R$15/dia" ATIVO, R$ 15/dia | R$ 1,19 (desde ~05h20) | 1 clique no link (R$ 1,19 por clique · alcance 553 · freq. 1,00) | membros novos do grupo: não medido (não abri o grupo) | - | - | TOTAL Gerenciador da conta (Máximo): R$ 652,67 = vendas R$ 651,48 + Grupo R$ 1,19. NENHUM outro conjunto ativo ou gastando |
 | 28/11 07h36 | Cobrança (Atividade de pagamento, 22 a 28/11): saldo pré-pago R$ 144,56; faturas 22/11 R$ 18,18 · 23/11 R$ 45,45 · 24/11 R$ 55,13 · 25/11 R$ 52,79 · 26/11 R$ 56,14 · 27/11 R$ 101,24 · 28/11 R$ 214,96; Pix 25/11 R$ 150,00 e R$ 151,00 (os últimos); nenhum Pix novo | depositado R$ 887,57 − saldo R$ 144,56 = saiu do saldo R$ 743,01 (Gerenciador R$ 652,67 x 1,138) | - | - | - | em revisão R$ 197,00 (projeto) · confirmada R$ 0,00 | R$ -743,01 confirmado · R$ -546,01 se tudo confirmar (pelo saldo) |
+| 29/11 07h22 | Painel do ML (Gestor v2): período "14 até 29/nov" (o PROJETO inteiro), "Atualizado até 29/nov" (28/11 FECHADO) · só 28/11 (dia inteiro) · hoje 29/11 parcial "atualizado até as 4h02". A Meta NÃO foi aberta (ORDEM 19 a) | não medido hoje (última leitura 28/11 07h27: R$ 652,67) | Projeto (14-29/11): 3.130 (anuncio 796 · anunciob 563 · anunciobf1 483 · anunciobf2 482 · anuncioe 332 · anunciog 242 · telegram 85 · anuncioa 71 · anuncioc 61 · facebook 11 · twitter 3 · testedireto 1). Só 28/11 (dia inteiro): 61 (telegram 32 · anunciobf1 15 · anuncio 10 · anunciobf2 4). Hoje até 4h02: 0. anunciog 242 (era 241 na leitura de 28/11: +1 clique lançado depois num dia até 27/11; em 28/11 o anunciog teve 0). Visão padrão do painel ("últimos 7 dias" = 21 a 27/11): 2.200 cliques, 10 compradores, 13 pedidos, 18 un., R$ 188,06 | - | Projeto: 16 pedidos, 21 unidades, 13 compradores; as 16 seguem "EM REVISÃO", 0 confirmada, 0 não efetivada (cancelada): NENHUMA mudança de estado. NOVA em 28/11 (1 pedido, 1 un.): plaina manual profissional nº 4 cabo de madeira Starfer (Ferramentas Manuais; PALACIO_FRANCA_FERRAMENTAS) R$ 102,72 → R$ 5,05, venda INDIRETA 6%, etiqueta anunciobf2 (lida direto na aba Etiquetas de 28/11; o bf2 tinha acabado em 27/11 23h59). Hoje até 4h02: 0 | Projeto: em revisão R$ 202,05 (anunciob 58,88 · anuncioe 57,36 · anunciobf2 55,62 · anunciobf1 15,13 · anuncio 8,94 · anunciog 6,12; detalhe: parceria ML R$ 161,32 · patrocinado por marca R$ 12,15 · parceria do vendedor R$ 28,58) · confirmada R$ 0,00 · vendas R$ 3.690,30. Só 28/11: R$ 5,05 (vendas R$ 102,72) | ver Resumo (R: bf2 0,39 · Black 0,24 · projeto 0,27) |
 
 ## Detalhamento da Meta (o Gestor v2 lê em 22/11, 25/11 e 28/11)
 ### 28/11 07h28-07h33 — BLACK (bf1 e bf2), período Máximo (= 26/11 18h a 27/11 23h59 de Brasília), cliques no link e gasto
