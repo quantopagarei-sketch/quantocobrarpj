@@ -101,6 +101,7 @@ houver diferença, vale mais que o resto deste arquivo e que o texto das tarefas
 - De 1/12 em diante volta ao normal: o Diretor repõe 6 horários e as cotas antigas.
 
 ## Situação
+- 29/11/2026 18h41 (Diretor, 3ª leitura semanal; sem mexer em anúncio, verba nem agentes): canal com 2 inscritos (igual desde 13/11); 40 posts na semana (52 na anterior); robô saudável (sem erro, rodou hoje). TRAVADO: fila vazia desde a noite de 27/11 (0 posts em 28 e 29/11): o Curador rodou em 28/11 (5 min) mas não gravou oferta nem registro; Divulgador Facebook e X também sem registro em 27 e 28/11; o Divulgador X v2 falhou por limite de uso do modelo Fable (28/11 21h17); causa do Curador não confirmada (suspeita: Chrome/PC fora do ar). Canal: 0 vendas e R$ 0,00 nas etiquetas telegram/facebook/twitter; projeto todo R$ 202,05 em revisão (16 vendas, quase só anúncio) contra R$ 743,01 gastos. AJUSTES: config.json > horarios de 8 para 6 por dia (9, 12, 15, 18, 20, 21) e rodízio de categorias puxado para casa, beleza e moda. Limpeza de fila/: nada com mais de 30 dias. Próximo: 06/12; DECISÃO DE 13/12 (ver Metas).
 - 22/11/2026 18h41 (Diretor, 2ª leitura semanal; semana da Black: nada de anúncio, verba, horários ou agentes mexido): canal com 2 inscritos
   (igual a 13/11); 49 posts na semana (10 hoje, com os horários extras); robô saudável (sem erro, rodou hoje); 1 dia de fila vazia (19/11);
   12 ofertas vencidas na semana. Canal: 29 cliques e 0 vendas (etiquetas telegram/facebook/twitter, 15 a 21/11). Pendência da equipe: Curador,

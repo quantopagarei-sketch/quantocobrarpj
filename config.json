@@ -5,11 +5,9 @@
   "fuso": "America/Sao_Paulo",
   "horarios": [
     9,
-    11,
-    13,
+    12,
     15,
-    17,
-    19,
+    18,
     20,
     21
   ],
@@ -56,16 +54,16 @@
     "etiqueta": "telegram",
     "categorias_rodizio": [
       "Casa e Decoração",
-      "Eletrônicos e Celulares",
       "Beleza e Cuidado Pessoal",
-      "Ferramentas e Construção",
+      "Moda e Calçados",
       "Eletrodomésticos",
-      "Esportes e Fitness",
-      "Pet Shop",
+      "Ferramentas e Construção",
+      "Eletrônicos e Celulares",
       "Bebês e Brinquedos",
+      "Pet Shop",
+      "Esportes e Fitness",
       "Informática e Games",
-      "Acessórios para Veículos",
-      "Moda e Calçados"
+      "Acessórios para Veículos"
     ],
     "filtros": {
       "nota_min": 4.6,
