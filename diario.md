@@ -85,3 +85,4 @@
 - 29/11 11:42 Grupo: comecei (Facebook em uso)
 - 29/11 11:43 Grupo: sem oferta nova na fila (fila de <72 h só tem 20261126-05 tênis Nike masculino e 20261126-09 JBL, fora do nicho, e o último post já foi eletrônico: regra de no máximo 1 a cada 3; fila nova do nicho necessária); terminei (nada postado, Facebook não aberto)
 - 29/11 13:42 Grupo: sem oferta nova na fila (fila de <72 h só tem 20261126-05 tênis Nike masculino e 20261126-09 JBL, fora do nicho, e o último post do grupo foi eletrônico (S25): regra de no máximo 1 a cada 3; fila nova do nicho necessária); nada postado, Facebook não aberto
+- 29/11 16:42 Grupo: sem oferta nova na fila (fila de <72 h só tem 20261126-05 tênis Nike masculino e 20261126-09 JBL, fora do nicho, e o último post do grupo foi eletrônico (S25): regra de no máximo 1 a cada 3; fila nova do nicho necessária); nada postado, Facebook não aberto
