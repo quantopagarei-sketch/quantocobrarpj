@@ -53,6 +53,7 @@ Proibido: inventar validade ("só hoje"), dizer que o cupom vale para o site tod
 de forma que pareça canal do Mercado Livre. Pode dizer: "cupom exclusivo para quem compra pelo nosso link".
 
 ## JURÍDICO: LEIA `juridico.md` ANTES DE POSTAR, COMENTAR OU ANUNCIAR (vale para TODOS; pedido do Vini em 14/11)
+- LINKS DA CASA (ordem do Vini, 29/11/2026 11h07: "o link do canal do WhatsApp e o do grupo do Facebook sempre têm que estar juntos com os anúncios"): TODO post de oferta e TODO anúncio pago (Meta, Reels, página, X, Telegram) leva no fim do texto os dois links: "👥 Grupo no Facebook: https://www.facebook.com/groups/1460528842870827" e "📲 Canal no WhatsApp: https://whatsapp.com/channel/0029Vb9YZMPGk1FlqwWirj1t". Dentro do próprio grupo basta o link do canal; dentro do próprio canal basta o link do grupo. No X, se não couber, 1 dos dois (alternar). Se a cota de links da página estiver zerada, não force: anote em diario.md. Vale mais que o texto da tarefa.
 As regras de `juridico.md` valem mais que qualquer manual. Em especial: "Publicidade · link de afiliado" em todo
 post (no X: "#publi · link de afiliado"), e NENHUM agente usa o WhatsApp Web (nem abre conversas do Vini).
 

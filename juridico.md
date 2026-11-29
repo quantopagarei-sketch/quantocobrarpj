@@ -21,6 +21,7 @@ Capítulo REELS criado em 22/11/2026 (Agente Jurídico de Reels, pedido do Vini)
 - Programa de afiliados do Mercado Livre: AMARELO. Cadastrar cada rede no perfil de afiliado antes de divulgar nela.
 
 ## Manual (SEMPRE / NUNCA)
+- LINKS DA CASA (ordem do Vini, 29/11/2026 11h07: "o link do canal do WhatsApp e o do grupo do Facebook sempre têm que estar juntos com os anúncios"): TODO post de oferta e TODO anúncio pago (Meta, Reels, página, X, Telegram) leva no fim do texto os dois links: "👥 Grupo no Facebook: https://www.facebook.com/groups/1460528842870827" e "📲 Canal no WhatsApp: https://whatsapp.com/channel/0029Vb9YZMPGk1FlqwWirj1t". Dentro do próprio grupo basta o link do canal; dentro do próprio canal basta o link do grupo. No X, se não couber, 1 dos dois (alternar). Se a cota de links da página estiver zerada, não force: anote em diario.md. Vale mais que o texto da tarefa.
 1. SEMPRE "Publicidade · link de afiliado" colado ao link, em TODO post (no X: "#publi · link de afiliado"),
    visível sem "ver mais". A descrição do canal sozinha NÃO basta (guia do CONAR vigente desde 01/06/2026).
 2. SEMPRE "publicidade"/"publi"; nunca só "parceria".
