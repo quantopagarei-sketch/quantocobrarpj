@@ -91,3 +91,4 @@
 - 28/11 18:46 Grupo: terminei (Protetor solar Anthelios com cor La Roche-Posay 30 g R$ 74,75, de R$ 109,90, 18x R$ 5,03 com cartão Mercado Pago, cupom da página 'compre R$ 199 e ganhe R$ 30 OFF'; cartão sim; nenhum comentário; membros do grupo: 3)
 - 28/11 Estrategista: Gestor cumpriu a ORDEM 18 a. Black final R 0,23 (4 vendas, R$ 65,70); projeto R 0,27 (R$ 197,00 em revisão x R$ 743,01). Venda parada; só o Grupo no ar (saldo R$ 144,56 cobre). ORDEM 19: 29/11 só ML; 30/11 ML + leitura do Grupo; critério de pausa do Grupo em 01/12. Sem Pix pedido, sem push.
 - 28/11 22:42 Grupo: comecei (Facebook em uso)
+- 28/11 22:46 Grupo: terminei (Cinta modeladora Opta Corpus Cintura 750 R$ 112,71 no Pix, de R$ 179,90 (37% OFF), ou R$ 119,90 em 6x R$ 19,98 sem juros com cartão Mercado Pago; sem cupom na página; cartão sim; nenhum comentário; membros do grupo: 4)
