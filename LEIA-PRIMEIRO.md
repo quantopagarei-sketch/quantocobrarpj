@@ -1,3 +1,4 @@
+> **ETAPA 2 (desde 29/11): leia `etapa2.md` (plataformas, WhatsApp, metas, agentes).**
 > **ANTES DE DECIDIR: leia `visao.md` (visão de 5 a 10 anos e marcos de lucro do Vini, 26/11/2026).**
 
 # TELEGRAM OFERTAS – "Black Achadinhos" (LEIA PRIMEIRO)
