@@ -84,3 +84,4 @@
 - 29/11 11:20 Claude principal: regra LINKS DA CASA (grupo do Facebook + canal do WhatsApp em todo post e anúncio; ordem do Vini 11h07) gravada em juridico.md, facebook.md, LEIA-PRIMEIRO.md, trafego.md e shopee.md (novo). Agente Especialista Shopee criado (12h22 e 19h22). Amazon Associados: cadastro preenchido, parou no captcha (Vini resolve).
 - 29/11 11:42 Grupo: comecei (Facebook em uso)
 - 29/11 11:43 Grupo: sem oferta nova na fila (fila de <72 h só tem 20261126-05 tênis Nike masculino e 20261126-09 JBL, fora do nicho, e o último post já foi eletrônico: regra de no máximo 1 a cada 3; fila nova do nicho necessária); terminei (nada postado, Facebook não aberto)
+- 29/11 13:42 Grupo: sem oferta nova na fila (fila de <72 h só tem 20261126-05 tênis Nike masculino e 20261126-09 JBL, fora do nicho, e o último post do grupo foi eletrônico (S25): regra de no máximo 1 a cada 3; fila nova do nicho necessária); nada postado, Facebook não aberto
