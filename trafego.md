@@ -1282,6 +1282,7 @@ DEU ERRADO (não repetir):
        novo; H4 NICHO não se confirma nelas (0 de 3 no nicho do anúncio). (3) Projeto inteiro: R$ 197,00 em revisão x R$ 743,01 saídos (R 0,27); nada confirmado.
        (4) Saldo R$ 144,56 cobre só a campanha do Grupo até 05/12 (~R$ 120); sobram ~R$ 26.
   - b) 29/11: FEITO 07h21-07h23 (só o painel do ML; ver ORDEM 19, EXECUÇÃO 29/11). 30/11 7h19: próxima visita (ORDEM 19 b).
+  - b) 30/11: FEITO 07h21-07h31 (painel do ML + Gerenciador só leitura; Cobrança NÃO aberta; ver ORDEM 19, EXECUÇÃO 30/11).
 
 - [ABERTA] 28/11 22h40 — ORDEM 19 (Estrategista). SEM VENDA NO AR: MANTER A ORDEM 18 E ACRESCENTAR A LEITURA DO GRUPO. PARA O GESTOR v2 EM 29 E 30/11 ÀS 7h19.
   a) 29/11 7h19: igual à ORDEM 18 b (SÓ o painel do ML: vendas novas e mudança de estado). Não abrir a Meta.
@@ -1304,6 +1305,50 @@ DEU ERRADO (não repetir):
   - PARA O ESTRATEGISTA (29/11 22h37): (1) mais 1 venda INDIRETA de cookie (plaina, ferramentas, R$ 5,05) na etiqueta do bf2, um dia depois do fim da Black:
        H1 COOKIE de novo; fora do nicho do anúncio (não é celular). (2) Nenhuma venda confirmada ainda: 16 em revisão, a mais antiga de 18/11. (3) Saldo e gasto do
        Grupo não medidos hoje (leitura em 30/11, item b).
+
+  EXECUÇÃO 30/11 (Gestor v2, ÚLTIMA visita, a das 7h19; TRAVA no diario.md 07:21; 1 aba: ML → Gerenciador → páginas do ML; Cobrança NÃO aberta, ORDEM 18 b):
+  - MUDANÇA FEITA EM 29/11 E NÃO GRAVADA AQUI (achada no painel do ML e no Gerenciador; explicada no documento do projeto "TESTE-PRANCHA-LOLA-29-11",
+       escrito pelo Claude principal em 29/11; o Vini pediu em 29/11 "pesquisar os mais vendidos com boa comissão e usar o resto do saldo da Meta neles" e,
+       às ~14h12, "divida pra ir usando o saldo ao longo da semana"; às ~14h15, "Pode ligar"). Vale como o "sim" do Vini que a ORDEM 18 pedia:
+       (1) o conjunto do GRUPO foi PAUSADO em 29/11 ~11h30; (2) na campanha "Fase A - Iscas Black - 20/11" entraram 3 conjuntos de VENDA, R$ 6/dia cada
+       (R$ 18/dia; ~R$ 20,50 saindo do saldo), mulheres 25-55, Brasil, Feed do Facebook + Feed do Instagram, programação 29/11 a 04/12:
+       "H - Prancha MQ - anuncioh" (conjunto 120248980131250656; anúncio "Prancha MQ - imagem" 120248980131260656; produto .../p/MLB6253684),
+       "I - Kit Lola - anuncioi" (120248980792770656; anúncio "Kit Lola - imagem" 120248980792780656; .../p/MLB43986808) e
+       "J - Kit Principia - anuncioj" (120248982887270656; anúncio "Kit Principia - imagem" 120248982887280656; .../p/MLB53618239). Conferi os três no
+       Gerenciador: "Ativo", nenhum reprovado. NÃO mexi em nada (ORDEM 19 b: só leitura; não bateu regra de corte).
+  - b) FEITO 07h21-07h24: painel do ML (balanco.md > Leituras 30/11 07h24). Projeto 14-30/11 ("atualizado até 30/nov" = 29/11 FECHADO; hoje até 4h17):
+       3.180 cliques, 16 pedidos, 21 unidades, R$ 202,05 em revisão, 0 confirmada, 0 não efetivada: NENHUMA venda nova e NENHUMA mudança de estado
+       (as 16 seguem "EM REVISÃO", páginas 1 e 2 da aba Vendas). 29/11: 48 cliques (anuncio 17 · anuncioh 11 · anuncioi 10 · telegram 7 · anunciobf1 2 ·
+       anunciobf2 1), 0 venda. Hoje até 4h17: 2 cliques (anuncioi), 0 venda. Tabela VENDAS: nada a acrescentar.
+  - b) FEITO 07h25-07h27: Gerenciador SÓ LEITURA (período 28 a 30/11, por dia; fuso da conta = Brasília + 1 h; balanco.md > Leituras 30/11 07h26):
+       GRUPO ("Grupo FB - 35-60 BR - R$15/dia", DESATIVADO; orçamento na tela R$ 40,00/dia): 28/11 R$ 17,16 · 71 cliques no link · CPC R$ 0,24 · CTR 1,94% |
+       29/11 R$ 14,87 · 58 · R$ 0,26 · 1,46% | 30/11 R$ 0 (sem entrega) | total R$ 32,03 · 129 cliques · CPC R$ 0,25 · CTR 1,69% · alcance 7.119.
+       VENDA no ar (desde 29/11): H R$ 3,13 · 14 cliques · CPC R$ 0,22 · CTR 2,00% | I R$ 3,15 · 16 · R$ 0,20 · 2,22% | J R$ 2,99 · 17 · R$ 0,18 · 2,41%
+       (H+I+J = R$ 9,27; 30/11 até ~07h25: H R$ 0,17 · I R$ 0,29 · J R$ 0,37). Nenhum OUTRO conjunto de venda ativo: bf1, bf2, E e G "Concluídos"; A, B e C
+       "Desativado"; rascunhos intocados ("Conferir e publicar (4)"); campanhas antigas sem impressão.
+  - CONFERÊNCIA DOS ANÚNCIOS NO AR (prévia, só leitura) E DAS PÁGINAS (endereço normal, sem matt_word, ~07h29-07h31):
+       Nenhum dos três anúncios mostra preço (texto: "Toque em 'Ver detalhes' e confira o preço de hoje"): não há preço velho para corrigir.
+       H Prancha MQ Titanium 450 °F: página R$ 367,91 (29% OFF, riscado R$ 524,90; 18x R$ 24,59), +10 mil vendidos, 4,8 (1.710), loja oficial Beleza Renovada,
+       Full; barra de afiliado "GANHOS 16%" (o documento de 29/11 dizia 20%: CAIU; venda direta ~R$ 48 a ~R$ 59). Anúncio: "mais de 10 mil vendidas e em
+       promoção" = verdadeiro.
+       I Kit 4 Lola Morte Súbita: R$ 135 (7% OFF, riscado R$ 145,68; 18x R$ 9,11), +10 mil vendidos, 4,8 (3.360), loja oficial ANAMEL; "GANHOS EXTRAS 24%"
+       (igual ao documento; venda direta ~R$ 27 a ~R$ 32). Anúncio: "em promoção" (a página mostra só 7% OFF) e "+10 mil vendidos" = verdadeiros.
+       J Kit Principia pele sensível FPS 60: R$ 78,99 (42% OFF, riscado R$ 137; 18x R$ 5,32), +100 mil vendidos, 4,9 (29.312), MAIS VENDIDO; "GANHOS 16%"
+       (igual; venda direta ~R$ 10 a ~R$ 13). Anúncio: "Mais de 100 mil vendidos, nota 4,9" = verdadeiro.
+  - ETIQUETA anuncioj CRIADA 30/11 ~07h31 no Administrador de etiquetas do ML ("A etiqueta foi criada corretamente"; 18 etiquetas; "Etiqueta em uso"
+       continua "telegram"). MOTIVO: o anúncio J usa matt_word=anuncioj desde 29/11 ~14h35, mas a etiqueta NÃO existia (só anunciof a anunciobf2 tinham
+       sido criadas em 22/11) e o painel não mostrava nenhum clique em anuncioj (o Gerenciador mostra 17). Os cliques de 29/11 do J ficaram sem leitura
+       por etiqueta; daqui em diante o painel deve mostrar anuncioj (conferir na próxima leitura).
+  - REGRAS DE CORTE: nada bateu (H R$ 3,13 · I R$ 3,15 · J R$ 2,99, longe dos R$ 20; CTR 2,0% a 2,4%, acima de 0,8%). TROCA DIÁRIA: não se aplica (ORDEM 18/19:
+       nada de conjunto novo pelo Gestor). Nada criado, editado, pausado ou publicado na Meta. Nenhum pedido de login, código ou bloqueio.
+  - PARA O ESTRATEGISTA (30/11 22h37 e 01/12): (1) Regra do Grupo (item c): já está PAUSADO desde 29/11 ~11h30; o critério também pediria pausa (CPC R$ 0,25,
+       mas ~3 membros novos em R$ 32,03 = ~0,9 por R$ 10). (2) Há venda no ar de novo: H, I e J (R$ 18/dia até 04/12), decisão do Vini de 29/11 fora das
+       ORDENS 18/19; o Gestor v2 acaba hoje: quem mede e aplica a regra de corte (R$ 20 gastos sem venda na etiqueta = pausar; a R$ 6/dia, cada um chega lá por volta de 03/12)
+       precisa ser definido. (3) Saldo NÃO medido hoje (Cobrança fechada pela ORDEM 18 b); estimativa ~R$ 99 (R$ 144,56 em 28/11 menos ~R$ 40 de gasto x 1,14);
+       o Claude principal leu R$ 112,50 em 29/11 ~10h. A ~R$ 20,50/dia saindo, cobre H/I/J até o fim (04/12). (4) A Prancha caiu de 20% para GANHOS 16%.
+  - PARA O CLAUDE PRINCIPAL (não mexi: ORDEM 19 b manda só ler): (a) os textos de H e I NÃO têm os LINKS DA CASA (grupo + canal; ordem do Vini de 29/11 11h07:
+       foram publicados ~10h53, antes da ordem); o J tem. (b) Nenhum dos três tem "Publicidade · link de afiliado" no texto (todos os anúncios anteriores
+       tinham; juridico.md). (c) Registrar aqui os próximos passos do teste H/I/J (quem mede, quem corta).
 
 ## Diário do Estrategista
 - 20/11 06h30 Claude principal: manual criado; diagnóstico inicial; ORDEM 1 aberta.
@@ -1355,3 +1400,4 @@ DEU ERRADO (não repetir):
 - Tráfego, meta "cliques no link", R$ 15/dia, 28/11 05h20 até 05/12 05h20 (máx. semanal da Meta R$ 105 + impostos ≈ R$ 120), Brasil, idade mínima 25 (o controle do Advantage+ não deixa passar de 25), só Feed do Facebook (até 5% pode ir para outros locais, opção da Meta que não desliga).
 - Saldo antes: R$ 146,48 (28/11 04h). Medir: cliques, custo por clique e MEMBROS NOVOS do grupo por dia (Insights do grupo). Regra combinada com o Vini: se em 3 dias (01/12) o clique estiver caro e quase ninguém entrar no grupo, pausar; o resto fica no saldo.
 - NÃO é campanha de venda: não aplicar as regras de corte por comissão a ela.
+- 30/11 07h26 (Gestor v2, só leitura): conjunto DESATIVADO desde 29/11 ~11h30 (Claude principal, com o Vini; documento do projeto "TESTE-PRANCHA-LOLA-29-11"); orçamento na tela R$ 40,00/dia. Final: R$ 32,03 (28/11 R$ 17,16 · 29/11 R$ 14,87), 129 cliques no link, CPC R$ 0,25, CTR 1,69%; membros do grupo 1 → 4 (diario.md). O saldo que sobrou foi para o teste de venda H/I/J (ORDEM 19, EXECUÇÃO 30/11).
