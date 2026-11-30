@@ -134,3 +134,4 @@ Fontes (22/11/2026)
   "Plataformas não permitidas". A página atual "Comece a recomendar" fala em "redes sociais, canais de mensagens, sites pessoais ou blog".
   Conferir nos Termos e Condições VIGENTES do programa (logado no Chrome) se o Telegram está permitido e se precisa estar cadastrado no
   perfil de afiliado. Se houver dúvida, avisar o Diretor, que avisa o Vini.
+- RESOLVIDO 30/11: no perfil de afiliado do ML, o campo "Outra rede" diz "Você pode incluir seu blog, grupo do Telegram ou WhatsApp". Telegram permitido. Pinterest cadastrado no mesmo campo.
