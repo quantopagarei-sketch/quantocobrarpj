@@ -11,8 +11,8 @@ Avaliação em 31/12 (critério no fim). Anúncio pago no Pinterest: só com nov
 - Site no perfil: canal do WhatsApp (https://whatsapp.com/channel/0029Vb9YZMPGk1FlqwWirj1t).
 - Logada no CHROME do Vini (Claude in Chrome). Nunca no navegador embutido.
 - Cadastrada no perfil de afiliado do Mercado Livre (Outra rede) em 30/11. Etiqueta do ML: `pinterest` (criada em 30/11).
-- Pastas: "Achadinhos de Cozinha e Casa" (criada em 30/11). Criar no máximo mais 2 quando precisar: "Achadinhos de Beleza" e
-  "Organização da Casa". Não criar outras.
+- Pastas: "Achadinhos de Cozinha e Casa" (criada em 30/11) e "Achadinhos de Beleza" (criada em 30/11 pelo Agente Pinterest).
+  Criar no máximo mais 1 quando precisar: "Organização da Casa". Não criar outras.
 
 ## Portões (qualquer "não" = anotar no diario.md e terminar)
 1. Existe linha de HOJE em "Feito" (fim deste arquivo) com 3 pins? Então terminar ("Pinterest: já postado hoje").
@@ -57,3 +57,10 @@ Continuar se: 300+ cliques no ML OU 3+ vendas no mês. Abaixo disso: propor para
 ## Feito (data | produtos | observações)
 - 30/11 | Kit 10 potes de vidro herméticos 370 ml Starhouse, R$ 64,99 de R$ 149,90, ganhos 12% | 1º pin, feito pelo Claude principal
   (teste do fluxo). Pasta "Achadinhos de Cozinha e Casa".
+- 30/11 | Organizador porta-talheres extensível (extensor duplo), R$ 54,95 de R$ 119,00, 4,9, +10 mil vendidos, % ganhos não lido |
+  https://br.pinterest.com/pin/591590101097994862/ (pasta Cozinha e Casa) · Agente Pinterest
+- 30/11 | Kit 7 organizadores de acrílico (maquiagem/gaveta), R$ 36,69 de R$ 59,87, 4,9, +10 mil vendidos, % ganhos não lido |
+  https://br.pinterest.com/pin/591590101097994885/ (pasta Achadinhos de Beleza, criada hoje) · Agente Pinterest. Total do dia: 3 pins.
+  Nos 2 pins do agente: descrição com os LINKS DA CASA (grupo + canal) e "Marcar como modificado por IA" LIGADO, por juridico.md
+  itens 18 e LINKS DA CASA (o passo 5 deste manual diz o contrário; o Diretor decide e ajusta o manual).
+
