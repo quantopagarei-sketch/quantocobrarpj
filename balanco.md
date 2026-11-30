@@ -10,40 +10,40 @@ aviso de domingo.
 Diferença importante: DEPOSITADO é o dinheiro que o Vini pôs na conta de anúncios; GASTO é o que a Meta já
 consumiu. O saldo que sobra continua sendo dele.
 
-## Resumo (atualizado em 29/11/2026 ~07h25, pelo Gestor de Mídia v2 — só o painel do ML; a Meta NÃO foi aberta hoje, ORDEM 19 a)
-- Depositado na conta de anúncios: R$ 887,57 (Pix 14/11 R$ 228,00 + 21/11 R$ 358,57 + 25/11 R$ 150,00 + 25/11 R$ 151,00). Cobrança NÃO lida hoje (ORDEM 19 a);
-  última leitura 28/11 ~07h36: nenhum Pix novo.
-- Saldo pré-pago: NÃO medido hoje. Último lido: R$ 144,56 (28/11 ~07h36). Desde 28/11 ~05h20 só a campanha do GRUPO gasta (R$ 15/dia; ~R$ 17 por dia saindo
-  com os impostos: estimativa, não medida).
-- Saiu do saldo até a última leitura: R$ 743,01 (R$ 887,57 − R$ 144,56, em 28/11 ~07h36).
-- Gasto pela Meta (última leitura, Gerenciador Máximo, 28/11 ~07h27): R$ 652,67 = campanhas de VENDA R$ 651,48 (FINAL; nenhuma ativa desde 27/11 23h59:
-  Fase A R$ 499,25: bf1 127,42 · bf2 126,63 · B Cinta 104,96 · E OPPO 74,26 · G Galaxy 38,74 · C Esteira 14,01 · A Câmera 13,23; encerradas R$ 152,23: Impulso 61,05 ·
-  Celulares 51,61 · Canal 20,92 · Seguidores 18,65) + campanha do GRUPO R$ 1,19 até 28/11 ~07h27 (não é de venda; o gasto dela depois disso: não medido, a
-  leitura é em 30/11, ORDEM 19 b).
-- Comissão (painel do ML, período 14 a 29/11 = o PROJETO inteiro, "atualizado até 29/nov" = 28/11 FECHADO; hoje até 4h02): EM REVISÃO R$ 202,05 · confirmada R$ 0,00 ·
-  16 pedidos, 21 unidades, 13 compradores · 0 não efetivada (cancelada) · vendas R$ 3.690,30 · 3.130 cliques. Detalhe: parceria ML R$ 161,32 · patrocinado por
-  marca R$ 12,15 · parceria do vendedor R$ 28,58.
-  Só 28/11 (dia inteiro): 61 cliques (telegram 32 · anunciobf1 15 · anuncio 10 · anunciobf2 4) e 1 venda NOVA: plaina manual Starfer (Ferramentas Manuais) R$ 102,72
-  → R$ 5,05, INDIRETA 6%, etiqueta anunciobf2 (o bf2 já tinha acabado em 27/11 23h59: cookie). Hoje até 4h02: 0 clique, 0 venda.
-  ESTADOS: as 16 vendas seguem "EM REVISÃO" (a mais antiga é de 18/11); nenhuma mudou de estado desde 28/11.
-- Resultado: confirmado R$ -743,01 pelo saldo até 28/11 (R$ -652,67 pelo Gerenciador); o gasto do Grupo depois de 28/11 07h27 entra quando for medido. Se todas as
-  vendas em revisão forem confirmadas: R$ -540,96 pelo saldo (R$ -450,62 pelo Gerenciador). R do projeto inteiro = R$ 202,05 ÷ R$ 743,01 = 0,27.
-- BLACK FINAL (26/11 18h00 a 27/11 23h59 de Brasília; bf1 e bf2 "Concluído"), 50/50, R$ 131 + R$ 131 de verba (gasto e cliques da Meta = leitura final de 28/11 ~07h27):
-  · bf1 (anunciobf1; OPPO A6t até ~03h de 27/11, iPhone 17 depois): R$ 127,42 · 527 cliques no link · CPC R$ 0,24 · CTR 2,07% · freq. 1,11 · ML 483 cliques
-    (15 deles em 28/11, depois do fim) · 2 vendas INDIRETAS (tinta R$ 8,09 + kit calcinhas R$ 7,04) = R$ 15,13 → R = 0,10.
-  · bf2 (anunciobf2; Galaxy A17 128 GB, idade 25-64): R$ 126,63 · 586 cliques · CPC R$ 0,22 · CTR 2,02% · freq. 1,15 · ML 482 cliques (4 em 28/11) · 3 vendas
-    (Galaxy DIRETA R$ 40,96 + cooktop indireta R$ 9,61 + plaina indireta de 28/11 R$ 5,05) = R$ 55,62 → R = 0,39 (era 0,35).
-  · BLACK somada: R$ 254,05 de gasto (≈ R$ 289,62 saindo do saldo) · 1.113 cliques no link · ML 965 · 5 vendas (1 de celular) · R$ 70,75 em revisão →
-    R DA BLACK = 0,24 (era 0,23). Abaixo de 0,7: vale a ORDEM 18/19 (venda parada; nada novo sem o "sim" do Vini).
-- Por etiqueta (R = comissão ÷ (gasto x 1,14); ML 14 a 29/11 x gasto FINAL do Gerenciador):
-  · anunciobf2 0,39 (R$ 55,62 ÷ R$ 126,63; 482 cliques no ML) · anunciobf1 0,10 (R$ 15,13 ÷ R$ 127,42; 483).
+## Resumo (atualizado em 30/11/2026 ~07h33, pelo Gestor de Mídia v2, última visita — painel do ML + Gerenciador SÓ LEITURA; Cobrança NÃO aberta, ORDEM 18 b/19 b)
+- Depositado na conta de anúncios: R$ 887,57 (Pix 14/11 R$ 228,00 + 21/11 R$ 358,57 + 25/11 R$ 150,00 + 25/11 R$ 151,00). Cobrança NÃO lida hoje;
+  última leitura do Gestor 28/11 ~07h36: nenhum Pix novo.
+- Saldo pré-pago: NÃO medido hoje. Últimas leituras: R$ 144,56 (Gestor, 28/11 ~07h36) e R$ 112,50 (Claude principal, 29/11 ~10h, documento do projeto
+  "TESTE-PRANCHA-LOLA-29-11"). Estimativa (não medida): ~R$ 99 (R$ 144,56 − R$ 40,11 de gasto novo x 1,14).
+- Saiu do saldo: R$ 743,01 até 28/11 ~07h36 (medido); até agora ~R$ 789 (estimativa: + R$ 40,11 x 1,14).
+- Gasto pela Meta (Gerenciador, soma das leituras): R$ 692,78 = campanhas de VENDA até a Black R$ 651,48 (FINAL: Fase A R$ 499,25 até 27/11 + encerradas
+  R$ 152,23) + campanha do GRUPO R$ 32,03 (28/11 R$ 17,16 · 29/11 R$ 14,87; DESATIVADA desde 29/11 ~11h30) + TESTE DE VENDA de 29/11 R$ 9,27 até 30/11
+  ~07h25 (H Prancha MQ R$ 3,13 · I Kit Lola R$ 3,15 · J Kit Principia R$ 2,99; R$ 6/dia cada até 04/12; decisão do Vini em 29/11, ver trafego.md > ORDEM 19,
+  EXECUÇÃO 30/11).
+- Comissão (painel do ML, período 14 a 30/11 = o PROJETO inteiro, "atualizado até 30/nov" = 29/11 FECHADO; hoje até 4h17): EM REVISÃO R$ 202,05 ·
+  confirmada R$ 0,00 · 16 pedidos, 21 unidades, 13 compradores · 0 não efetivada (cancelada) · vendas R$ 3.690,30 · 3.180 cliques. Detalhe: parceria ML
+  R$ 161,32 · patrocinado por marca R$ 12,15 · parceria do vendedor R$ 28,58.
+  Só 29/11 (dia inteiro): 48 cliques (anuncio 17 · anuncioh 11 · anuncioi 10 · telegram 7 · anunciobf1 2 · anunciobf2 1) e 0 venda. Hoje até 4h17: 2 cliques
+  (anuncioi), 0 venda. ESTADOS: as 16 vendas seguem "EM REVISÃO" (a mais antiga é de 18/11); nenhuma mudou de estado desde 28/11.
+- Resultado: pelo saldo, R$ -743,01 até 28/11 (medido) e ~R$ -789 até agora (estimativa); pelo Gerenciador, R$ -692,78. Se todas as vendas em revisão
+  forem confirmadas: ~R$ -587 pelo saldo (estimativa) / R$ -490,73 pelo Gerenciador. R do projeto inteiro = R$ 202,05 ÷ (R$ 692,78 x 1,14 = R$ 789,77) = 0,26
+  (era 0,27).
+- BLACK FINAL (26/11 18h00 a 27/11 23h59 de Brasília; sem mudança desde 29/11): R$ 254,05 de gasto · 1.113 cliques no link · ML 968 (bf1 485 · bf2 483) ·
+  5 vendas (1 de celular) · R$ 70,75 em revisão → R DA BLACK = 0,24 (bf2 0,39 · bf1 0,10).
+- Por etiqueta (R = comissão ÷ (gasto x 1,14); ML 14 a 30/11 x gasto do Gerenciador):
+  · anunciobf2 0,39 (R$ 55,62 ÷ R$ 126,63; 483 cliques no ML) · anunciobf1 0,10 (R$ 15,13 ÷ R$ 127,42; 485).
   · anuncioe (E OPPO) 0,68 (R$ 57,36 ÷ R$ 74,26; 332) · anunciob (B Cinta) 0,49 (R$ 58,88 ÷ R$ 104,96; 563) · anunciog (G Galaxy) 0,14 (R$ 6,12 ÷ R$ 38,74; 242).
-  · anuncioc 0 (R$ 14,01; 61) · anuncioa 0 (R$ 13,23; 71) · anuncio (impulso + celulares, encerradas) 0,07 (R$ 8,94 ÷ R$ 112,66; 796) · Canal + Seguidores R$ 39,57 → 0.
-  · Orgânico (14 a 29/11): telegram 85 cliques · facebook 11 · twitter 3 · testedireto 1 → 0 venda.
-- Regras de corte em 29/11: nada a pausar; a Meta não foi aberta (ORDEM 19 a). Na última leitura (28/11 07h27) nenhum conjunto de venda estava ativo.
-  Regra dos R$ 250: BATEU (ORDEM 18, cumprida: tudo de venda parado). A campanha do GRUPO (R$ 15/dia até 05/12, autorizada pelo Vini às 04h19 de 28/11) NÃO é de
-  venda: sem regra de corte por comissão; a regra dela é em 01/12 (trafego.md > CAMPANHA DO GRUPO).
-- Saldo e Grupo: na leitura de 28/11, R$ 144,56 cobria a campanha do Grupo até 05/12 (~R$ 120 saindo: R$ 15/dia x 7 x 1,14), sobrando ~R$ 26. Saldo de hoje não medido.
+  · anuncioc 0 (R$ 14,01; 61) · anuncioa 0 (R$ 13,23; 71) · anuncio (impulso + celulares, encerradas) 0,07 (R$ 8,94 ÷ R$ 112,66; 813: +17 em 29/11 sem
+    anúncio no ar com essa etiqueta) · Canal + Seguidores R$ 39,57 → 0.
+  · TESTE de 29/11: anuncioh (H Prancha) 0 (R$ 3,13; 11 cliques no ML) · anuncioi (I Kit Lola) 0 (R$ 3,15; 12) · anuncioj (J Kit Principia) não medível
+    (R$ 2,99; a etiqueta só foi criada em 30/11 ~07h31; 0 clique no painel até então).
+  · Orgânico (14 a 30/11): telegram 92 cliques · facebook 11 · twitter 3 · testedireto 1 → 0 venda.
+- GRUPO (não é de venda): R$ 32,03 · 129 cliques no link · CPC R$ 0,25 · CTR 1,69% · membros do grupo 1 → 4 (diario.md) = ~0,9 membro por R$ 10. Pausado em
+  29/11 ~11h30 (Claude principal, com o Vini).
+- Regras de corte em 30/11: nada a pausar (H, I e J com ~R$ 3 cada, abaixo dos R$ 20; CTR de 2,0% a 2,4%, acima de 0,8%). Regra dos R$ 250: já tinha batido
+  (ORDEM 18); o teste H/I/J é decisão do Vini de 29/11 (R$ 18/dia, só com o saldo que existe). O Gestor v2 acaba hoje: quem mede H/I/J e corta a R$ 20 sem
+  venda fica para o Estrategista/Claude principal definir (trafego.md > ORDEM 19, EXECUÇÃO 30/11).
+- Saldo e H/I/J: ~R$ 99 (estimado) cobre os R$ 18/dia (~R$ 20,50 saindo) até o fim dos conjuntos em 04/12.
 - REGRA R (histórico): 22/11 R = 1,13 (degraus suspensos desde 23/11).
 
 ## Depósitos
@@ -61,6 +61,7 @@ Conferido em 26/11 ~07h24 (Atividade de pagamento, 20 a 26/11): 2 Pix em 25/11 (
 Conferido em 27/11 ~07h29 (Atividade de pagamento, 21 a 27/11): nenhum Pix novo desde 25/11. Saldo pré-pago R$ 324,31 (fatura 27/11 R$ 101,24). Total depositado: R$ 887,57.
 Conferido em 28/11 ~07h36 (Atividade de pagamento, 22 a 28/11): nenhum Pix novo desde 25/11. Saldo pré-pago R$ 144,56 (fatura 28/11 R$ 214,96). Total depositado: R$ 887,57.
 NÃO conferido em 29/11 (ORDEM 19 a: a Meta, incluindo a Cobrança, não foi aberta). Nenhuma leitura de Pix ou saldo hoje.
+NÃO conferido em 30/11 (ORDEM 18 b: a Cobrança não foi aberta; o Gerenciador só para leitura). Fora do Gestor: o Claude principal leu saldo R$ 112,50 em 29/11 ~10h (documento do projeto "TESTE-PRANCHA-LOLA-29-11"); Pix novo não informado.
 
 ## Leituras (uma linha por leitura; gasto e retorno ACUMULADOS)
 | Data e hora | Campanha | Gasto acum. | Cliques | Inscritos novos | Vendas (etiqueta anuncio) | Comissão acum. | Resultado |
