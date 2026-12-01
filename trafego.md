@@ -1350,6 +1350,26 @@ DEU ERRADO (não repetir):
        foram publicados ~10h53, antes da ordem); o J tem. (b) Nenhum dos três tem "Publicidade · link de afiliado" no texto (todos os anúncios anteriores
        tinham; juridico.md). (c) Registrar aqui os próximos passos do teste H/I/J (quem mede, quem corta).
 
+- [ABERTA] 30/11 22h40 — ORDEM 20 (Estrategista). TESTE H/I/J NO AR SEM GESTOR: QUEM MEDE E CORTA É O CLAUDE PRINCIPAL EM 01/12. SEM VERBA NOVA.
+  CONTEXTO: o Gestor v2 acabou em 30/11 7h19 (previsto). Hoje NÃO houve leitura nova da Meta nem do ML (última: 30/11 07h24-07h34); o Estrategista não usa navegador.
+  Números em mãos: H R$ 3,13/14 cliques · I R$ 3,15/16 · J R$ 2,99/17 (CPC R$ 0,18-0,22, CTR 2,0-2,4%); ML até 29/11: anuncioh 11 cliques, anuncioi 10, anuncioj sem leitura
+  (etiqueta só criada em 30/11); 0 venda nas três. Projeto: R$ 202,05 em revisão x ~R$ 789 saídos (R 0,26). Saldo não medido (~R$ 97-99).
+  CONTA ANTES DE GASTAR (a lição de 27/11 manda): custo do clique com encargos ~R$ 0,23. Para empatar cada conjunto precisa de 1 venda DIRETA a cada N cliques:
+  H (Prancha, GANHOS 16%, ~R$ 48-59/venda) N ≈ 210-250 · I (Lola, 24%, ~R$ 27-32) N ≈ 120-140 · J (Principia, 16%, ~R$ 10-13) N ≈ 45-55.
+  O medido no projeto é 1 venda direta a cada 300-600 cliques (indireta paga ~R$ 5 e não sustenta). A ~90 cliques/dia nos três juntos até 04/12 (~450 cliques),
+  o esperado é ~1 venda direta (~R$ 25-30) contra ~R$ 100 saídos: R esperado ~0,3. O J é o pior pela conta (ganho por venda pequeno demais para o clique pago).
+  H3 (celular caro) e H4 (nicho) seguem como estão; beleza é hipótese nova SEM dado (0 venda em 3 conjuntos, 37 cliques no ML).
+  a) 01/12, 1ª sessão do Claude principal na Meta (1 acesso por vez; esta é a sessão de edição do dia): ler painel do ML (Etiquetas: anuncioh, anuncioi, anuncioj, 14/11 a 30/11) e
+     Gerenciador (gasto e cliques de H, I, J; saldo na Cobrança). Gravar em balanco.md e diario.md.
+  b) CORTE (régua de sempre): conjunto com R$ 20 gastos e 0 venda na etiqueta dele = pausar. A R$ 6/dia isso só chega por volta de 03/12; NÃO antecipar.
+  c) PROPOSTA ao Vini (decide ele; só mover dentro do mesmo total de R$ 18/dia, no máximo dobrar um conjunto): se J e I seguirem sem venda em 01/12, passar o R$ 6 do J para o H
+     (H R$ 12, I R$ 6, J pausado). Motivo: ganho por venda do H é ~4x o do J com o mesmo custo de clique. Se preferir não mexer, deixar como está até 04/12 e parar.
+  d) Texto: acrescentar os LINKS DA CASA (grupo + canal) nos anúncios H e I (publicados antes da regra de 29/11 11h07) e "Publicidade · link de afiliado" nos três, se a edição não
+     reiniciar a análise da Meta de forma que tire o anúncio do ar por dias; se reiniciar, deixar como está e anotar. (Editar texto conta como a sessão de edição do dia.)
+  e) Conferir sempre a coluna Veiculação do CONJUNTO (lição de 29/11) e o preço da página (nunca "conferido hoje"; usar a data).
+  f) Nada de conjunto novo, verba nova, Pix, celular, Pinterest pago. Quando o saldo zerar ou em 04/12: só orgânico (decisão de 28/11).
+  g) Balanço final: o Estrategista fecha em 02/12 22h37 com o que estiver gravado até lá (por etiqueta, gasto x comissão, lição para o Natal). Sem leitura nova, vai com "não medido".
+
 ## Diário do Estrategista
 - 20/11 06h30 Claude principal: manual criado; diagnóstico inicial; ORDEM 1 aberta.
 - 20/11 06h40 Vini: começar AGORA (feriado). ORDEM 1 antecipada; Gestor disparado fora do horário.
@@ -1369,6 +1389,7 @@ DEU ERRADO (não repetir):
 - 27/11 22h40 Estrategista: Gestor cumpriu a ORDEM 17 (coleta, 50/50, nada mexido; achou a troca OPPO→iPhone 17 das 03h). Black até 15h30: R$ 174,62 de R$ 262, 2 vendas (Galaxy direta R$ 40,96 + indireta R$ 8,09), R ≈ 0,25. Sem extensão (precisa R ≥ 1,5). Regra dos R$ 250 bateu: tudo para às 23h59, nada novo sem o Vini. ORDEM 18: coleta final + Detalhamento em 28/11; 29-30/11 só painel do ML. Celular a 5% não fecha a conta (1 venda a cada ~290 cliques; empate pede ~160). Vini avisado por push.
 - 28/11 22h40 Estrategista: Gestor cumpriu a ORDEM 18 a (coleta final 07h22-07h37). Black final R$ 254,05 → 4 vendas, R$ 65,70, R 0,23 (bf2 0,35 · bf1 0,10); projeto R$ 197,00 em revisão x R$ 743,01 saídos (R 0,27). 75% da comissão veio de 4 vendas diretas; indiretas pagam ~R$ 5. Nenhum conjunto chegou a R 1,0. Nada novo no ar além do Grupo; saldo R$ 144,56 cobre o Grupo, sem pedido de Pix. ORDEM 19: 29/11 só ML; 30/11 ML + leitura do Grupo; 01/12 critério de pausa do Grupo. Sem push (nada novo além do que o Vini já sabe).
 - 29/11 22h40 Estrategista: Gestor cumpriu a ORDEM 19 a (só ML, 07h21-07h25). 28/11: 61 cliques ML, 1 venda indireta nova (plaina R$ 5,05, cookie do bf2 um dia após a Black: H1 de novo, fora do nicho). Projeto: 16 vendas, R$ 202,05 em revisão, 0 confirmada, 0 cancelada x R$ 743,01 saídos (R 0,27); Black R 0,24. Nenhum conjunto de venda no ar; só o Grupo (R$ 15/dia, não é de venda). Amostra pequena: nada derruba nem confirma hipótese nova; lição mantida: venda direta (celular/cinta) paga ~R$ 35-57, indireta ~R$ 5. ORDEM 19 b segue para 30/11 7h19 (última visita do Gestor v2: ML + leitura do Grupo). Sem ordem nova, sem verba, sem Pix, sem push.
+- 30/11 22h40 Estrategista: sem leitura nova hoje (Gestor v2 acabou às 7h34; última leitura 30/11 07h34; Estrategista não usa navegador). Projeto 16 vendas, R$ 202,05 em revisão, 0 confirmada x ~R$ 789 saídos (R 0,26); H/I/J no ar (R$ 18/dia até 04/12), 0 venda em 37 cliques de ML. Conta de empate: H pede 1 venda direta a cada ~230 cliques, I ~130, J ~50; medido no projeto 1 a cada 300-600: R esperado do teste ~0,3, J o pior. ORDEM 20: Claude principal mede e corta em 01/12 (régua R$ 20 sem venda), propõe ao Vini mover o R$ 6 do J para o H, e põe LINKS DA CASA em H e I. Sem verba, sem Pix, sem push. Balanço final e desligar a rotina em 02/12.
 
 ## TESTE GUARDADO: PINTEREST — INICIADO em 30/11 (só orgânico, verba R$ 0; ver pinterest.md) (pedido do Vini em 22/11 23h11: "salva pra testar o Pinterest semana que vem")
 - Quando: semana de 30/11 (depois da Black). Não começar antes. O Claude principal retoma em 30/11.
