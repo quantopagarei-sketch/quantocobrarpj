@@ -94,3 +94,4 @@
 - 01/12 11:41 Grupo: sem oferta nova na fila (nenhum arquivo de fila/ com conferido_em de menos de 72 h; o mais novo é de 26/11 20h46; fila nova do nicho necessária); nada postado, Facebook não aberto
 - 01/12 13:42 Grupo: sem oferta nova na fila (nenhum arquivo de fila/ com conferido_em de menos de 72 h; o mais novo é de 26/11 20h46; fila nova do nicho necessária); nada postado, Facebook não aberto
 - 01/12 16:42 Grupo: sem oferta nova na fila (nenhum arquivo de fila/ com conferido_em de menos de 72 h; o mais novo é de 26/11 20h46; fila nova do nicho necessária); nada postado, Facebook não aberto
+- 01/12 18:42 Grupo: sem oferta nova na fila (nenhum arquivo de fila/ com conferido_em de menos de 72 h; o mais novo é de 26/11 20h46; fila nova do nicho necessária); nada postado, Facebook não aberto
