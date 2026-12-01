@@ -64,3 +64,10 @@ Continuar se: 300+ cliques no ML OU 3+ vendas no mês. Abaixo disso: propor para
   Nos 2 pins do agente: descrição com os LINKS DA CASA (grupo + canal) e "Marcar como modificado por IA" LIGADO, por juridico.md
   itens 18 e LINKS DA CASA (o passo 5 deste manual diz o contrário; o Diretor decide e ajusta o manual).
 
+- 01/12 | Kit 6 potes organizadores de geladeira Starhouse (tampa com trava + escorredor), R$ 69,90 (sem riscado), 4,9, +1000 vendidos |
+  https://br.pinterest.com/pin/591590101098012293/ (pasta Cozinha e Casa) · Agente Pinterest
+- 01/12 | Kit 7 pincéis de maquiagem Macrilan Noir ED009, R$ 78,90 de R$ 109,48, 4,9, +10 mil vendidos |
+  https://br.pinterest.com/pin/591590101098012309/ (pasta Achadinhos de Beleza) · Agente Pinterest
+- 01/12 | Kit 50 cabides de veludo slim antideslizante, R$ 60,90 em outros meios (R$ 57,85 no Pix) de R$ 72,90, 4,9, +10 mil vendidos |
+  https://br.pinterest.com/pin/591590101098012328/ (pasta Cozinha e Casa) · Agente Pinterest. Total do dia: 3 pins. % ganhos não lido
+  (escolha pela busca do ML). Mantido o mesmo critério de 30/11: rótulo de IA LIGADO e LINKS DA CASA na descrição (juridico.md).
