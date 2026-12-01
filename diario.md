@@ -95,3 +95,4 @@
 - 01/12 13:42 Grupo: sem oferta nova na fila (nenhum arquivo de fila/ com conferido_em de menos de 72 h; o mais novo é de 26/11 20h46; fila nova do nicho necessária); nada postado, Facebook não aberto
 - 01/12 16:42 Grupo: sem oferta nova na fila (nenhum arquivo de fila/ com conferido_em de menos de 72 h; o mais novo é de 26/11 20h46; fila nova do nicho necessária); nada postado, Facebook não aberto
 - 01/12 18:42 Grupo: sem oferta nova na fila (nenhum arquivo de fila/ com conferido_em de menos de 72 h; o mais novo é de 26/11 20h46; fila nova do nicho necessária); nada postado, Facebook não aberto
+- 01/12 19:21 Mídia: comecei (Gerenciador em uso) — Gestor v2 de volta: o horário da tarefa foi estendido para 01, 02 e 03/12 às 19h19 (mudança feita em 30/11 ~13h35 e não registrada aqui; o texto da tarefa ainda diz 22 a 30/11). Plano: COLETA (painel do ML + Gerenciador + Cobrança) e ORDEM 20 a/b (H/I/J: leitura e régua R$ 20 sem venda). 1 aba por vez.
