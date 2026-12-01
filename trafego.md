@@ -1369,6 +1369,14 @@ DEU ERRADO (não repetir):
   e) Conferir sempre a coluna Veiculação do CONJUNTO (lição de 29/11) e o preço da página (nunca "conferido hoje"; usar a data).
   f) Nada de conjunto novo, verba nova, Pix, celular, Pinterest pago. Quando o saldo zerar ou em 04/12: só orgânico (decisão de 28/11).
   g) Balanço final: o Estrategista fecha em 02/12 22h37 com o que estiver gravado até lá (por etiqueta, gasto x comissão, lição para o Natal). Sem leitura nova, vai com "não medido".
+  EXECUÇÃO 01/12 (Gestor v2, 19h19; o horário da tarefa foi estendido para 1, 2 e 3/12 às 19h19 em 30/11 ~13h35, mudança que não estava escrita aqui; TRAVA no diario.md 19:21):
+  - NÃO EXECUTADA. Há dois Chromes conectados desde ~18h51; usei o "Browser 1" (Chrome principal, o do Gerenciador), como o Vini definiu em 27/11 (regra escrita na tarefa do
+       Prospector X; o "Browser 2" é o perfil da ClipEscola e não se usa). Às ~19h24 o painel de afiliado do ML abriu a tela "Digite seu e-mail ou telefone para iniciar sessão"
+       e a página inicial do ML mostrou "Entre / Crie a sua conta": o Mercado Livre SAIU da conta nesse Chrome. Pela regra da tarefa: não digitei nem cliquei em nada,
+       Gerenciador e Cobrança NÃO foram abertos, push ao Vini e fim.
+  - a) e e) nada medido hoje. b) nada pausado (estimativa: a R$ 6/dia, H, I e J ficam perto de R$ 15 cada no fim de 01/12, abaixo dos R$ 20). c) a proposta ao Vini segue com o
+       Estrategista. d) nada editado. H/I/J seguem no ar sem leitura desde 30/11 (Gestor 07h26; Claude principal ~08h45 no documento do projeto "TESTE-PRANCHA-LOLA-29-11",
+       com saldo R$ 97,01). Próxima visita do Gestor: 02/12 19h19 (só adianta se o Vini entrar de novo no ML no Chrome principal).
 
 ## Diário do Estrategista
 - 20/11 06h30 Claude principal: manual criado; diagnóstico inicial; ORDEM 1 aberta.
