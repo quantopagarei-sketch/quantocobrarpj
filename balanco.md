@@ -11,6 +11,9 @@ Diferença importante: DEPOSITADO é o dinheiro que o Vini pôs na conta de anú
 consumiu. O saldo que sobra continua sendo dele.
 
 ## Resumo (atualizado em 30/11/2026 ~07h33, pelo Gestor de Mídia v2, última visita — painel do ML + Gerenciador SÓ LEITURA; Cobrança NÃO aberta, ORDEM 18 b/19 b)
+- 01/12 ~19h25 (Gestor v2, horário estendido para 1 a 3/12): SEM LEITURA NOVA. O Mercado Livre pediu login no Chrome principal; Gerenciador e Cobrança não foram abertos
+  (regra da tarefa). Os números abaixo continuam os de 30/11. Fora do Gestor: saldo R$ 97,01 lido pelo Claude principal em 30/11 ~08h45 (documento do projeto
+  "TESTE-PRANCHA-LOLA-29-11"; cobrança de R$ 26,60 em 30/11).
 - Depositado na conta de anúncios: R$ 887,57 (Pix 14/11 R$ 228,00 + 21/11 R$ 358,57 + 25/11 R$ 150,00 + 25/11 R$ 151,00). Cobrança NÃO lida hoje;
   última leitura do Gestor 28/11 ~07h36: nenhum Pix novo.
 - Saldo pré-pago: NÃO medido hoje. Últimas leituras: R$ 144,56 (Gestor, 28/11 ~07h36) e R$ 112,50 (Claude principal, 29/11 ~10h, documento do projeto
@@ -62,6 +65,7 @@ Conferido em 27/11 ~07h29 (Atividade de pagamento, 21 a 27/11): nenhum Pix novo 
 Conferido em 28/11 ~07h36 (Atividade de pagamento, 22 a 28/11): nenhum Pix novo desde 25/11. Saldo pré-pago R$ 144,56 (fatura 28/11 R$ 214,96). Total depositado: R$ 887,57.
 NÃO conferido em 29/11 (ORDEM 19 a: a Meta, incluindo a Cobrança, não foi aberta). Nenhuma leitura de Pix ou saldo hoje.
 NÃO conferido em 30/11 (ORDEM 18 b: a Cobrança não foi aberta; o Gerenciador só para leitura). Fora do Gestor: o Claude principal leu saldo R$ 112,50 em 29/11 ~10h (documento do projeto "TESTE-PRANCHA-LOLA-29-11"); Pix novo não informado.
+NÃO conferido em 01/12 (Gestor v2: o Mercado Livre pediu login no Chrome principal e a tarefa manda parar; Cobrança não aberta). Fora do Gestor: saldo R$ 97,01 em 30/11 ~08h45 (Claude principal, mesmo documento).
 
 ## Leituras (uma linha por leitura; gasto e retorno ACUMULADOS)
 | Data e hora | Campanha | Gasto acum. | Cliques | Inscritos novos | Vendas (etiqueta anuncio) | Comissão acum. | Resultado |
