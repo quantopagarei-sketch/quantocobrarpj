@@ -86,3 +86,4 @@
 - 30/11 13:41 Grupo: sem oferta nova na fila (nenhum arquivo de fila/ com conferido_em de menos de 72 h; o mais novo é de 26/11 20h46; fila nova do nicho necessária); nada postado, Facebook não aberto
 - 30/11 16:42 Grupo: sem oferta nova na fila (nenhum arquivo de fila/ com conferido_em de menos de 72 h; o mais novo é de 26/11 20h46; fila nova do nicho necessária); nada postado, Facebook não aberto
 - 30/11 18:42 Grupo: sem oferta nova na fila (nenhum arquivo de fila/ com conferido_em de menos de 72 h; o mais novo é de 26/11 20h46; fila nova do nicho necessária); nada postado, Facebook não aberto
+- 30/11 21:21 X: sem oferta nova (nenhum arquivo de fila/ com conferido_em de menos de 24 h; o mais novo é de 26/11 20h46 e o Curador de hoje não gravou fila até 21h21); portão ok (chat_id presente, nenhum aviso do X); nenhum post de oferta, Chrome e X não abertos; terminei. Segue aberto para o Diretor/Claude principal: LINKS DA CASA x "1 link por post" em x.md.
