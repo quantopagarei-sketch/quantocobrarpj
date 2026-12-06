@@ -175,3 +175,11 @@ table.tb{border-radius:14px!important}
 .hd .btn.cta{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
 a.lk:not(.btn){display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:0}
 @media(max-width:359px){.hd{padding-left:12px!important;padding-right:12px!important;gap:8px!important}.brand svg{height:28px!important}.hd .btn.cta{padding:9px 12px!important}.splitleg{grid-template-columns:1fr}}
+
+/* Faixa da Ton no topo (indicação; pedido do Vini 06/12/2026). Fica dentro do .top-hero, logo na primeira tela. */
+.ton-strip{margin-top:22px;background:#fff;color:var(--ink);border-radius:16px;padding:14px 16px;display:grid;gap:10px;max-width:640px;border-left:5px solid var(--hl);box-shadow:0 12px 30px -18px rgba(0,0,0,.5)}
+.ton-strip .ton-tx{font-size:1rem;line-height:1.45}.ton-strip .ton-tx b{display:block;font-size:1.08rem;color:var(--ink)}
+.ton-strip .ton-btn{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:999px;background:var(--hl);color:#072a1d;font-weight:700;text-decoration:none;font-size:1rem;padding:0 18px}
+.ton-strip .ton-btn:hover{filter:brightness(.95)}
+.ton-strip small{font-size:14px;color:var(--mute);line-height:1.35}
+@media(min-width:760px){.ton-strip{grid-template-columns:1fr auto;align-items:center}.ton-strip small{grid-column:1/-1}}

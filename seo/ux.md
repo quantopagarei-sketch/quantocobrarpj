@@ -58,3 +58,6 @@ Números depois da correção de hoje. Todas dentro do orçamento; nenhuma com e
 
 ## Pedidos ao SEO
 - (nenhum)
+
+## 06/12/2026 (pedido do Vini): faixa da Ton no topo
+- .ton-strip (estilo em tema.css) dentro do .top-hero de /, /split-payment/, /split-payment/mei/ e /split-payment/tabela-pix-2027/: aparece na 1ª tela do celular (375px: termina em ~750px). Botão de 48px, aviso de indicação com 14px, sem rolagem lateral em 320px. Cliques: data-cta ton-topo-home / ton-topo-split / ton-topo-mei / ton-topo-pix (e "ton" na caixa de baixo da página do Pix). Telas: /tabela-pix-2027/ 12,1 e / 12,0 (dentro do orçamento). NÃO tirar nem mover para baixo sem ordem do Vini; anúncio do AdSense nunca colado nela.
