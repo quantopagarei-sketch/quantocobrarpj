@@ -1,4 +1,6 @@
 <!doctype html><html lang="pt-BR"><head>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}var qepC=null;try{qepC=localStorage.getItem("qep_consent")}catch(e){}var qepA=qepC&&qepC.indexOf("ads")>-1,qepS=qepC&&qepC.indexOf("stats")>-1;gtag("consent","default",{ad_storage:qepA?"granted":"denied",ad_user_data:qepA?"granted":"denied",ad_personalization:qepA?"granted":"denied",analytics_storage:qepS?"granted":"denied",wait_for_update:500});(window.adsbygoogle=window.adsbygoogle||[]).requestNonPersonalizedAds=qepA?0:1;</script>
+
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CYDV58698D"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-CYDV58698D');
@@ -14,4 +16,5 @@ g("visitas-total",function(v){document.getElementById("t").textContent=v});
 for(let i=0;i<14;i++){let d=new Date();d.setDate(d.getDate()-i);let k="v-"+d.getFullYear()+p(d.getMonth()+1)+p(d.getDate());
 let tr=document.createElement("tr");tr.innerHTML="<td>"+p(d.getDate())+"/"+p(d.getMonth()+1)+"</td><td>…</td>";document.getElementById("d").appendChild(tr);
 g(k,function(v){tr.lastChild.textContent=v})}
-</script></body></html>
+</script><script src="/consent.js" defer></script>
+</body></html>
