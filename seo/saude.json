@@ -1,7 +1,9 @@
 {
- "verificado_em": "08/12/2026, 02:47:51",
- "status": "OK",
- "problemas": [],
+ "verificado_em": "08/12/2026, 05:09:09",
+ "status": "PROBLEMA",
+ "problemas": [
+  "Página não abriu: https://quantocobrarpj.com.br/clt-pj/"
+ ],
  "ok": [
   "33 páginas do sitemap verificadas",
   "Calculadora CLT x PJ ok",
