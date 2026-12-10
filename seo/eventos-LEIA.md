@@ -9,6 +9,7 @@ Calculadoras usadas (pessoa mexeu em algum campo):
 Cliques:
 - k-whatsapp: compartilhar no WhatsApp · k-contador: botões "falar com um contador" · k-guia: chamadas para o e-book · k-pdf: baixou o PDF do e-book
 - k-contabti: cliques no link da parceira Contabilidade TI
+- k-ton: cliques em qualquer link da maquininha Ton (afiliado). Começou a ser contado em 10/12/2026; de 06/12 a 10/12 os cliques da Ton caíam em k-contador (que ficou em 0, então 0 cliques na Ton nesse período; as linhas antigas foram preenchidas com 0).
 - k-produto: links de produtos (Hotmart) · k-externo: links para outros sites (gov.br etc.)
 
 Formulários enviados: f-contador (pedido de contador) · f-guia (download do e-book com cadastro)
