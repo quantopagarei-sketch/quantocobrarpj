@@ -394,7 +394,7 @@ var API="https://abacus.jasoncameron.dev/%s/quantoeupago-br/calculos",sent=false
 function show(n){if(typeof n==="number"&&n>=MIN){var c=$("cont");c.textContent=f.format(n)+" cálculos já feitos por brasileiros";c.hidden=false;}}
 function bump(){if(sent)return;sent=true;try{fetch(API.replace("%s","hit"),{mode:"cors"}).then(function(x){return x.json()}).then(function(j){show(j.value)}).catch(function(){});}catch(e){}}
 try{fetch(API.replace("%s","get"),{mode:"cors"}).then(function(x){return x.json()}).then(function(j){show(j.value)}).catch(function(){});}catch(e){}
-function spc(){var v=parseFloat($("spv").value)||0,r=$("spr").value,base=$("spa").value==="2033"?0.279:0.113,red=parseInt($("spt").value,10)/100,t=base*(1-red),inc=$("spi").checked;
+function spc(){var v=parseFloat($("spv").value)||0,r=$("spr").value,base=$("spa").value==="2033"?0.279:0.105,red=parseInt($("spt").value,10)/100,t=base*(1-red),inc=$("spi").checked;
 var pay=inc?v:v*(1+t),ret=r==="hib"?(inc?v*t/(1+t):v*t):0,got=pay-ret;
 $("spo1").textContent=m.format(ret);$("spo2").textContent=r==="hib"?(pay>0?(ret/pay*100).toFixed(1).replace(".",",")+"% de cada pagamento":""):"Nada fica retido no seu caso";
 $("sp1").textContent=m.format(pay);$("sp2").textContent=(ret>0?"− ":"")+m.format(ret);$("sp3").textContent=m.format(got);$("sp4").textContent=r==="hib"?(t*100).toFixed(1).replace(".",",")+"%":"não se aplica";
