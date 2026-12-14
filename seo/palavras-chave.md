@@ -7,11 +7,11 @@ Histórico: 08/11 1º plano (14 alvos); 15/11 (14); 22/11 (13); 29/11 (13); 06/1
 ## PLANO 13/12/2026
 
 ### FAZER ANTES DE TUDO (correções de fato)
-1. **Salário mínimo 2027 = R$ 1.743**, não R$ 1.744 (seg 14/12). INPC 12 meses 4,89% (IBGE, 11/12) + PIB 2,5%: 1.621 × 1,0489 × 1,025 = 1.742,77 → 1.743. Decreto ainda não publicado: escrever "calculado pela regra".
+1. [FEITO 14/12 pelo SEO] **Salário mínimo 2027 = R$ 1.743**, não R$ 1.744 (seg 14/12). INPC 12 meses 4,89% (IBGE, 11/12) + PIB 2,5%: 1.621 × 1,0489 × 1,025 = 1.742,77 → 1.743. Decreto ainda não publicado: escrever "calculado pela regra".
    - Trocar em /salario-minimo-2027/, /das-mei-2027/, /mei-2027/, /split-payment/mei/, /autonomo-2027/ e /clt-pj/ (FAQ do pró-labore).
    - INSS 7,5% R$ 130,73 → líquido R$ 1.612,27 | dia R$ 58,10 | hora R$ 7,92 | FGTS R$ 139,44 | 11% R$ 191,73 | 20% R$ 348,60
    - MEI 5% R$ 87,15 | DAS R$ 89,15 (comércio/indústria) / 93,15 (serviços) / 94,15 (os dois) | no ano 1.069,80 / 1.117,80 / 1.129,80 | caminhoneiro 12% R$ 209,16
-2. **CBS publicada:** Resolução do Senado nº 61/2026 (DOU 11/12, em vigor). Trocar "vai à promulgação" nas 6 páginas pix e em /split-payment/aliquota-cbs-2027/.
+2. [FEITO 14/12 pelo SEO] **CBS publicada:** Resolução do Senado nº 61/2026 (DOU 11/12, em vigor). Trocar "vai à promulgação" nas 6 páginas pix e em /split-payment/aliquota-cbs-2027/.
 3. **Relatório mensal do MEI:** a Res. CGSN 190 (art. 8º, XXIX) revoga a partir de 1º/01/2027 o inciso que o exigia. Atualizar /relatorio-mensal-mei/ ainda em dezembro (B5). NÃO trocar o título só para "(2027)".
 4. **CNPJ do autônomo:** a inscrição já está aberta. /autonomo-2027/ precisa dizer isso (B6).
 
@@ -41,7 +41,7 @@ Formato: consulta e variações | intenção e sazonalidade | concorrência (13/
 **B1. imposto do pix 2027 / taxa do pix 2027** — "o pix vai ser taxado em 2027", "tabela do pix 2027", "pix de 20000 reais", "pix imposto 10,5%"
 - Intenção: checar o boato e saber se paga. Sazonalidade: AGORA (o boato voltou à imprensa em 11/12) e janeiro.
 - Concorrência: desmentidos em texto (Exame, Mix Vale, Meutudo, Seu Crédito Digital, TecMundo, Canaltech e sites menores como Benway, AVNews, ecarts); não vi tabela por valor e regime.
-- Página existente: tabela do Pix (ações em A1). Sem página nova. Status: publicada 16/11; título 10/12 em medição até 24/12.
+- Página existente: tabela do Pix (ações em A1). Sem página nova. Status: publicada 16/11; título 10/12 em medição até 24/12; 14/12 bloco "Dezembro de 2026: o Pix vai ser taxado?" + 3 FAQs (10,5%, janeiro, dinheiro) feitos — falta só trocar as âncoras em /split-payment/, /impostos/ e /mei-2027/.
 
 **B2. ir 2027: vou pagar ou restituir / PJ, MEI e pró-labore** — "calculadora ir 2027", "quem ganha 5 mil precisa declarar 2027", "mei precisa declarar imposto de renda 2027", "duas fontes de renda ir 2027"
 - Intenção: saber se declara, paga ou restitui. Sazonalidade: sobe em janeiro, pico mar–mai.
@@ -51,12 +51,12 @@ Formato: consulta e variações | intenção e sazonalidade | concorrência (13/
 **B3. salário mínimo 2027 líquido / quanto sobra** — "salário mínimo 2027 1.743 líquido", "salário mínimo 2027 por dia e por hora", "pró-labore mínimo 2027", "inss autônomo 2027"
 - Intenção: o valor na conta e o efeito no DAS e no pró-labore. Sazonalidade: agora até o decreto e a portaria do INSS (jan.).
 - Concorrência: o número puro é de portais; calculadoras pequenas que li ainda usam R$ 1.741 (calculodireto, cltnamao) — janela para quem mostrar 1.743 por vínculo.
-- Página existente /salario-minimo-2027/: correção 1; no decreto, "oficial"; na portaria, H2 "Tabela do INSS 2027". Status: publicada 27/11; 1.744 em 07/12 → trocar.
+- Página existente /salario-minimo-2027/: correção 1; no decreto, "oficial"; na portaria, H2 "Tabela do INSS 2027". Status: publicada 27/11; 1.744 em 07/12; 1.743 "confirmado pelo governo" em 14/12 (trocar para "oficial" no decreto).
 
 **B4. das mei 2027 valor** — "quanto o mei vai pagar em 2027", "das mei serviço 2027", "boleto mei janeiro 2027"
 - Intenção: o número do boleto. Sazonalidade: dez.–fev.
 - Concorrência: Conexões Contabilidade, ControlPax, Empresas do Brasil, Fraga (a que li ainda usa R$ 1.741 e não tem simulador; a Fraga anuncia um). Há texto publicando R$ 88,15, que esquece o R$ 1 de CBS/IBS.
-- Página existente /das-mei-2027/: correção 1 + FAQ "Por que alguns lugares mostram DAS de R$ 88,15?" (sem citar sites). Status: publicada 23/11; trocar 89,20 → 89,15.
+- Página existente /das-mei-2027/: correção 1 + FAQ "Por que alguns lugares mostram DAS de R$ 88,15?" (sem citar sites). Status: publicada 23/11; 89,15 e FAQ do R$ 88,15 feitos em 14/12.
 
 **B5. relatório mensal mei 2027** [ÂNGULO NOVO] — "relatório mensal do mei vai acabar", "mei precisa emitir nota para pessoa física em 2027", "dasn simei vale como nota fiscal"
 - Intenção: o que fazer a partir de janeiro. Sazonalidade: 20/12 a 31/01.
