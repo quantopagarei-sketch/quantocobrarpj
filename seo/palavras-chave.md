@@ -30,7 +30,7 @@ Histórico: 08/11 1º plano (14 alvos); 15/11 (14); 22/11 (13); 29/11 (13); 06/1
   - Em /split-payment/, /impostos/ e /mei-2027/, trocar a âncora "tabela do Pix 2027" por "imposto do Pix 2027: tabela".
 - **A2 /split-payment/** (pos. 5,8; CTR 0,8%; 373 impr./28d em 27/11): sem leitura nova, não mexer. Quando o Search Console voltar: se CTR < 1% com 200+ impressões, testar "Calculadora de split payment 2027: CBS de 10,5% no Pix" (54).
 - **A3 /split-payment/mei/** (137 impr.; pos. 5,3; CTR 0,7%): a medição de 11/12 venceu sem dado. Só linkar o novo H2 de nota fiscal/relatório (B5).
-- **A4 páginas pix** (pix-2000: 76 impr., 0 clique, pos. 6,8): a decisão de títulos marcada para 14/12 fica adiada até haver dado novo. Só a correção 2.
+- **A4 páginas pix** (APAGADAS em 15/12, redirecionadas para a tabela; ignorar este item): a decisão de títulos marcada para 14/12 fica adiada até haver dado novo. Só a correção 2.
 - **A5 /split-payment/como-calcular/** (pos. 6,6): H2 "Split payment no fluxo de caixa: quanto cai na conta por mês", com exemplo de R$ 30 mil/mês por regime (retido no híbrido/Presumido, se tudo for venda para empresa dentro do split: R$ 2.850,68; MEI e Simples tradicional: R$ 0). Serve de item de split.
 - **A6 /quanto-cobrar-por-hora/** (pos. 14) → B13. **/13-salario-pj/** (pos. 15) → B8. **/relatorio-mensal-mei/** (pos. 32) → B5. **/clt-pj/** (pos. 55) → B12.
 - **A7 REVISAR:** /guia-split-payment/ (0 impressão em 28 dias, no ar desde 30/10; e-book v2 pendente). Conferir também /split-payment/simples-nacional/ (nenhuma impressão até 25/11, mas tinha só 2 semanas no ar).
@@ -123,7 +123,7 @@ Formato: consulta e variações | intenção e sazonalidade | concorrência (13/
 - "pgbl / como pagar menos imposto em 2027" como página: bancos e corretoras; e não indicamos produto financeiro.
 - "nota fiscal mei 2027" como página própria (muita concorrência; vai dentro do B5).
 - "fator r", "anexo iii ou v", "quanto custa contador pj", "calculadora clt x pj" sozinha, "tabela inss 2027" e "tabela irrf 2027" sozinhas, "o que é split payment" (reavaliar em janeiro), "pejotização", "contrato pj modelo".
-- Páginas em série (pix-NNNN, clt-pj/NNNN, por profissão): AdSense recusou o site por repetição; as /clt-pj/NNNN/ seguem noindex.
+- Páginas em série (pix-NNNN, clt-pj/NNNN, por profissão): AdSense recusou o site 2 vezes (20/11 e 15/12); as 37 páginas foram apagadas e redirecionadas em 15/12. NÃO recriar.
 - Nunca: palavra-chave com marca de terceiros.
 
 ## Status herdados (publicações que não precisam de nova ação)

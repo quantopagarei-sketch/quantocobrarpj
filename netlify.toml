@@ -49,3 +49,33 @@
   to = "/404.html"
   status = 404
   force = true
+
+# 15/12/2026: páginas repetidas (só mudava o valor) juntadas nas páginas principais. Motivo: AdSense, "conteúdo de baixo valor". Não recriar.
+[[redirects]]
+  from = "/clt-pj/:salario"
+  to = "/clt-pj/"
+  status = 301
+[[redirects]]
+  from = "/split-payment/pix-1000"
+  to = "/split-payment/tabela-pix-2027/"
+  status = 301
+[[redirects]]
+  from = "/split-payment/pix-2000"
+  to = "/split-payment/tabela-pix-2027/"
+  status = 301
+[[redirects]]
+  from = "/split-payment/pix-3000"
+  to = "/split-payment/tabela-pix-2027/"
+  status = 301
+[[redirects]]
+  from = "/split-payment/pix-5000"
+  to = "/split-payment/tabela-pix-2027/"
+  status = 301
+[[redirects]]
+  from = "/split-payment/pix-10000"
+  to = "/split-payment/tabela-pix-2027/"
+  status = 301
+[[redirects]]
+  from = "/split-payment/pix-20000"
+  to = "/split-payment/tabela-pix-2027/"
+  status = 301

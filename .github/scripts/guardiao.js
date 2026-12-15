@@ -17,7 +17,7 @@ const BASE='https://quantocobrarpj.com.br';
   if(h.sw>380)prob.push(`Home com rolagem para o lado no celular (${h.sw}px)`);
   if(errs.length)prob.push('Erro de JavaScript na home: '+errs[0]);
   const p2=await b.newPage({viewport:{width:375,height:800}});const e2=[];p2.on('pageerror',e=>e2.push(e.message));
-  for(const path of ['/clt-pj/5000/','/mei-2027/','/split-payment/','/incorporar/']){await p2.goto(BASE+path,{waitUntil:'domcontentloaded'});await p2.waitForTimeout(600);
+  for(const path of ['/clt-pj/','/mei-2027/','/split-payment/','/incorporar/']){await p2.goto(BASE+path,{waitUntil:'domcontentloaded'});await p2.waitForTimeout(600);
     const r=await p2.evaluate(()=>({ga:!!document.querySelector('script[src*="G-CYDV58698D"]'),foot:!!document.querySelector('footer'),sw:document.documentElement.scrollWidth}));
     if(!r.ga)prob.push('Sem Google Analytics: '+path);if(!r.foot)prob.push('Sem rodapé: '+path);if(r.sw>380)prob.push(`Rolagem para o lado: ${path}`);}
   if(e2.length)prob.push('Erro de JavaScript nas páginas internas: '+e2[0]);
