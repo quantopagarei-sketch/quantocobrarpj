@@ -24,7 +24,7 @@ Histórico: 08/11 1º plano (14 alvos); 15/11 (14); 22/11 (13); 29/11 (13); 06/1
 - Ordem sugerida: 14/12 correções 1 e 2 + B1 | 16/12 B2 (IR) | 18/12 B5 + B6 | 21/12 B8 (férias) + B15 (híbrido → março) | 23 e 28/12 B9, B10 e decreto, se saiu | 30/12 conferir viradas de 01/01 | 11/01 B14.
 
 ## A) GANHOS RÁPIDOS (posição 5–20 ou muita impressão com pouco clique)
-- **A1 /split-payment/tabela-pix-2027/** (maior ganho do site: pos. 8,8 e CTR 0,85%). Título/description de 10/12 em medição: NÃO mexer antes de 24/12. Dentro da página:
+- **A1 /split-payment/tabela-pix-2027/** (maior ganho do site: pos. 8,8 e CTR 0,85%). Título/description trocados de novo em 15/12 (pedido do Vini): NÃO mexer antes de 29/12. Dentro da página:
   - Bloco com data "Dezembro de 2026: o Pix vai ser taxado?" citando a nota da Receita/Fazenda à Exame (11/12: o split não cria imposto nem aumenta a carga) e lembrando: em 2027 é opcional, começa entre empresas e a 1ª fase não alcança venda a pessoa física nem cartão.
   - FAQs novas: "O Pix vai ter imposto de 10,5% em 2027?" (o boato tende a se misturar com a CBS aprovada) e "O Pix vai ser taxado a partir de janeiro de 2027?".
   - Em /split-payment/, /impostos/ e /mei-2027/, trocar a âncora "tabela do Pix 2027" por "imposto do Pix 2027: tabela".
@@ -41,7 +41,7 @@ Formato: consulta e variações | intenção e sazonalidade | concorrência (13/
 **B1. imposto do pix 2027 / taxa do pix 2027** — "o pix vai ser taxado em 2027", "tabela do pix 2027", "pix de 20000 reais", "pix imposto 10,5%"
 - Intenção: checar o boato e saber se paga. Sazonalidade: AGORA (o boato voltou à imprensa em 11/12) e janeiro.
 - Concorrência: desmentidos em texto (Exame, Mix Vale, Meutudo, Seu Crédito Digital, TecMundo, Canaltech e sites menores como Benway, AVNews, ecarts); não vi tabela por valor e regime.
-- Página existente: tabela do Pix (ações em A1). Sem página nova. Status: publicada 16/11; título 10/12 em medição até 24/12; 14/12 bloco "Dezembro de 2026: o Pix vai ser taxado?" + 3 FAQs (10,5%, janeiro, dinheiro) feitos — falta só trocar as âncoras em /split-payment/, /impostos/ e /mei-2027/.
+- Página existente: tabela do Pix (ações em A1). Sem página nova. Status: publicada 16/11; título 15/12 em medição até 29/12; página irmã /pix-2027/ publicada 15/12 (calendário, CPF e CNPJ); 14/12 bloco "Dezembro de 2026: o Pix vai ser taxado?" + 3 FAQs (10,5%, janeiro, dinheiro) feitos — falta só trocar as âncoras em /split-payment/, /impostos/ e /mei-2027/.
 
 **B2. ir 2027: vou pagar ou restituir / PJ, MEI e pró-labore** — "calculadora ir 2027", "quem ganha 5 mil precisa declarar 2027", "mei precisa declarar imposto de renda 2027", "duas fontes de renda ir 2027"
 - Intenção: saber se declara, paga ou restitui. Sazonalidade: sobe em janeiro, pico mar–mai.
