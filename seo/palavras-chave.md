@@ -12,8 +12,8 @@ Histórico: 08/11 1º plano (14 alvos); 15/11 (14); 22/11 (13); 29/11 (13); 06/1
    - INSS 7,5% R$ 130,73 → líquido R$ 1.612,27 | dia R$ 58,10 | hora R$ 7,92 | FGTS R$ 139,44 | 11% R$ 191,73 | 20% R$ 348,60
    - MEI 5% R$ 87,15 | DAS R$ 89,15 (comércio/indústria) / 93,15 (serviços) / 94,15 (os dois) | no ano 1.069,80 / 1.117,80 / 1.129,80 | caminhoneiro 12% R$ 209,16
 2. [FEITO 14/12 pelo SEO] **CBS publicada:** Resolução do Senado nº 61/2026 (DOU 11/12, em vigor). Trocar "vai à promulgação" nas 6 páginas pix e em /split-payment/aliquota-cbs-2027/.
-3. **Relatório mensal do MEI:** a Res. CGSN 190 (art. 8º, XXIX) revoga a partir de 1º/01/2027 o inciso que o exigia. Atualizar /relatorio-mensal-mei/ ainda em dezembro (B5). NÃO trocar o título só para "(2027)".
-4. **CNPJ do autônomo:** a inscrição já está aberta. /autonomo-2027/ precisa dizer isso (B6).
+3. [FEITO 15/12] **Relatório mensal do MEI:** a Res. CGSN 190 (art. 8º, XXIX) revoga a partir de 1º/01/2027 o inciso que o exigia. Atualizar /relatorio-mensal-mei/ ainda em dezembro (B5). NÃO trocar o título só para "(2027)".
+4. [FEITO 16/12 pelo SEO] **CNPJ do autônomo:** a inscrição já está aberta. /autonomo-2027/ precisa dizer isso (B6).
 
 ### Prioridades, dados e datas
 - PRIORIDADES DO VINI (diário): (1) pelo menos 1 item de split payment por execução até o fim de janeiro; (2) IR 2027 a partir de 16/12 (a alíquota oficial da CBS já saiu) → B2; (3) monetizar com o Parceiro Ton, com as regras do diário (sem comparativo, sem citar concorrentes).
@@ -31,7 +31,7 @@ Histórico: 08/11 1º plano (14 alvos); 15/11 (14); 22/11 (13); 29/11 (13); 06/1
 - **A2 /split-payment/** (pos. 5,8; CTR 0,8%; 373 impr./28d em 27/11): sem leitura nova, não mexer. Quando o Search Console voltar: se CTR < 1% com 200+ impressões, testar "Calculadora de split payment 2027: CBS de 10,5% no Pix" (54).
 - **A3 /split-payment/mei/** (137 impr.; pos. 5,3; CTR 0,7%): a medição de 11/12 venceu sem dado. Só linkar o novo H2 de nota fiscal/relatório (B5).
 - **A4 páginas pix** (APAGADAS em 15/12, redirecionadas para a tabela; ignorar este item): a decisão de títulos marcada para 14/12 fica adiada até haver dado novo. Só a correção 2.
-- **A5 /split-payment/como-calcular/** (pos. 6,6): H2 "Split payment no fluxo de caixa: quanto cai na conta por mês", com exemplo de R$ 30 mil/mês por regime (retido no híbrido/Presumido, se tudo for venda para empresa dentro do split: R$ 2.850,68; MEI e Simples tradicional: R$ 0). Serve de item de split.
+- [FEITO 16/12] **A5 /split-payment/como-calcular/** (pos. 6,6): H2 "Split payment no fluxo de caixa: quanto cai na conta por mês", com exemplo de R$ 30 mil/mês por regime (retido no híbrido/Presumido, se tudo for venda para empresa dentro do split: R$ 2.850,68; MEI e Simples tradicional: R$ 0). Serve de item de split.
 - **A6 /quanto-cobrar-por-hora/** (pos. 14) → B13. **/13-salario-pj/** (pos. 15) → B8. **/relatorio-mensal-mei/** (pos. 32) → B5. **/clt-pj/** (pos. 55) → B12.
 - **A7 REVISAR:** /guia-split-payment/ (0 impressão em 28 dias, no ar desde 30/10; e-book v2 pendente). Conferir também /split-payment/simples-nacional/ (nenhuma impressão até 25/11, mas tinha só 2 semanas no ar).
 
@@ -41,12 +41,12 @@ Formato: consulta e variações | intenção e sazonalidade | concorrência (13/
 **B1. imposto do pix 2027 / taxa do pix 2027** — "o pix vai ser taxado em 2027", "tabela do pix 2027", "pix de 20000 reais", "pix imposto 10,5%"
 - Intenção: checar o boato e saber se paga. Sazonalidade: AGORA (o boato voltou à imprensa em 11/12) e janeiro.
 - Concorrência: desmentidos em texto (Exame, Mix Vale, Meutudo, Seu Crédito Digital, TecMundo, Canaltech e sites menores como Benway, AVNews, ecarts); não vi tabela por valor e regime.
-- Página existente: tabela do Pix (ações em A1). Sem página nova. Status: publicada 16/11; título 15/12 em medição até 29/12; página irmã /pix-2027/ publicada 15/12 (calendário, CPF e CNPJ); 14/12 bloco "Dezembro de 2026: o Pix vai ser taxado?" + 3 FAQs (10,5%, janeiro, dinheiro) feitos — falta só trocar as âncoras em /split-payment/, /impostos/ e /mei-2027/.
+- Página existente: tabela do Pix (ações em A1). Sem página nova. Status: publicada 16/11; título 15/12 em medição até 29/12; página irmã /pix-2027/ publicada 15/12 (calendário, CPF e CNPJ); 14/12 bloco "Dezembro de 2026: o Pix vai ser taxado?" + 3 FAQs (10,5%, janeiro, dinheiro) feitos; âncoras trocadas em 16/12.
 
 **B2. ir 2027: vou pagar ou restituir / PJ, MEI e pró-labore** — "calculadora ir 2027", "quem ganha 5 mil precisa declarar 2027", "mei precisa declarar imposto de renda 2027", "duas fontes de renda ir 2027"
 - Intenção: saber se declara, paga ou restitui. Sazonalidade: sobe em janeiro, pico mar–mai.
 - Concorrência (06/12): calculadoras ainda rotuladas "2026" (Salário.com.br, Calculadora Brasil, iDinheiro, Meutudo, InvestNews); "2027" em poucas.
-- Páginas existentes: /ir-2027/, /ir-2027/calculadora/, /ir-2027/pj-mei-pro-labore/. Em 16/12: links entre as três e das páginas fortes, pedir indexação e FAQ "Que despesas pagas até 31/12 entram no IR 2027?" (conferir; sem indicar produto financeiro). Status: publicadas 25/11, 30/11 e 09/12.
+- Páginas existentes: /ir-2027/, /ir-2027/calculadora/, /ir-2027/pj-mei-pro-labore/. Em 16/12: links entre as três e das páginas fortes, pedir indexação e FAQ "Que despesas pagas até 31/12 entram no IR 2027?" (conferir; sem indicar produto financeiro). Status: publicadas 25/11, 30/11 e 09/12; em 16/12 H2 e FAQ "até 31/12", links entre as três e cartão na home.
 
 **B3. salário mínimo 2027 líquido / quanto sobra** — "salário mínimo 2027 1.743 líquido", "salário mínimo 2027 por dia e por hora", "pró-labore mínimo 2027", "inss autônomo 2027"
 - Intenção: o valor na conta e o efeito no DAS e no pró-labore. Sazonalidade: agora até o decreto e a portaria do INSS (jan.).
@@ -61,12 +61,12 @@ Formato: consulta e variações | intenção e sazonalidade | concorrência (13/
 **B5. relatório mensal mei 2027** [ÂNGULO NOVO] — "relatório mensal do mei vai acabar", "mei precisa emitir nota para pessoa física em 2027", "dasn simei vale como nota fiscal"
 - Intenção: o que fazer a partir de janeiro. Sazonalidade: 20/12 a 31/01.
 - Concorrência: para "relatório mensal 2027" vi texto antigo (Jornal Contábil, Serasa) e poucos com a regra nova (é-Simples, Contábeis, Ideal Contabilidade) = chance boa. Para "nota para pessoa física" há muitos = só H2/FAQ.
-- Página existente /relatorio-mensal-mei/: H2 "O relatório mensal do MEI acaba em 2027?" com resposta direta: o modelo do Anexo X deixa de ser exigido; o registro das vendas continua e a nota passa a valer também para pessoa física (nota por venda, DASN-Simei — Res. 195 — ou nota mensal — Res. 196, conferir). Manter o gerador para 2026 (prazo do de dezembro: conferir). Corrigir a FAQ "é obrigatório?". Título: "Relatório mensal MEI: modelo 2026 e o que muda em 2027" (54). Status: publicada antes de 08/11; correção pendente.
+- Página existente /relatorio-mensal-mei/: H2 "O relatório mensal do MEI acaba em 2027?" com resposta direta: o modelo do Anexo X deixa de ser exigido; o registro das vendas continua e a nota passa a valer também para pessoa física (nota por venda, DASN-Simei — Res. 195 — ou nota mensal — Res. 196, conferir). Manter o gerador para 2026 (prazo do de dezembro: conferir). Corrigir a FAQ "é obrigatório?". Título: "Relatório mensal MEI: modelo 2026 e o que muda em 2027" (54). Status: publicada antes de 08/11; correção e título feitos em 15/12.
 
 **B6. cnpj para autônomo 2027: como fazer** — "cnpj técnico como fazer", "cnpj pessoa física autônomo inscrição", "preciso de cnpj sendo autônomo"
 - Intenção: fazer o cadastro antes de janeiro. Sazonalidade: agora até março.
 - Concorrência: Agência Sebrae, Agência Brasil, InvestNews, Contabilizei e vários sites pequenos com passo a passo = chance média; nosso diferencial é o conferidor "preciso?".
-- Página existente /autonomo-2027/: resposta curta "inscrição aberta" + H2 "Como fazer o CNPJ de autônomo": Portal de Serviços da Receita, "CNPJ Pessoa Física com Atividade Econômica", gov.br prata ou ouro, grátis; a ocupação não se altera depois (conferir na Receita). Status: publicada 04/12.
+- Página existente /autonomo-2027/: resposta curta "inscrição aberta" + H2 "Como fazer o CNPJ de autônomo": Portal de Serviços da Receita, "CNPJ Pessoa Física com Atividade Econômica", gov.br prata ou ouro, grátis; a ocupação não se altera depois (conferir na Receita). Status: publicada 04/12; passo a passo, 4 FAQs e correção de quem fica dispensado em 16/12.
 
 **B7. receber pix sem taxa / pix tem taxa para mei** (monetização) — "mei paga taxa no pix", "mei pode receber pix na conta pessoal", "pix pessoa jurídica pode ser cobrado"
 - Intenção: quem vende quer não pagar tarifa. Sazonalidade: vendas de dezembro e MEI novo em janeiro.
