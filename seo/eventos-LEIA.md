@@ -11,6 +11,7 @@ Cliques:
 - k-contabti: cliques no link da parceira Contabilidade TI
 - k-ton: cliques em qualquer link da maquininha Ton (afiliado). Começou a ser contado em 10/12/2026; de 06/12 a 10/12 os cliques da Ton caíam em k-contador (que ficou em 0, então 0 cliques na Ton nesse período; as linhas antigas foram preenchidas com 0).
 - k-vende-sim / k-vende-nao: respostas à pergunta "Você vende e recebe por Pix?" em /split-payment/tabela-pix-2027/ (desde 17/12/2026; nas linhas antigas o campo fica vazio = não existia). O botão da Ton dessa página só aparece depois do "Sim", então comparar k-ton com k-vende-sim.
+- m-visita1 / m-visita2: visitas vindas do anúncio do Meta, opção 1 ("R$ 50 no Pix") e opção 2 ("Falta um item"), desde 17/12/2026. m-ton1 / m-ton2: dessas visitas, quantas clicaram na Ton (também contam em k-ton). Identificadas por utm_source=meta e utm_content=op1/op2.
 - k-produto: links de produtos (Hotmart) · k-externo: links para outros sites (gov.br etc.)
 
 Formulários enviados: f-contador (pedido de contador) · f-guia (download do e-book com cadastro)

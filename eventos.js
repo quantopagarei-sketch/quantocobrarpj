@@ -4,6 +4,8 @@
 var d=new Date(),p=function(n){return(n<10?"0":"")+n},dia=d.getFullYear()+p(d.getMonth()+1)+p(d.getDate());
 function hit(k){var key=k+"-"+dia;try{if(sessionStorage.getItem("qe_"+key))return;sessionStorage.setItem("qe_"+key,"1");}catch(e){}
 try{fetch("https://abacus.jasoncameron.dev/hit/quantoeupago-br/"+key,{mode:"cors",keepalive:true}).catch(function(){});}catch(e){}}
+/* Anúncio do Meta (utm_source=meta, utm_content=op1|op2): m-visita1/2 = chegou pelo anúncio, m-ton1/2 = e clicou na Ton */
+var ad="";try{var q=new URLSearchParams(location.search);if(q.get("utm_source")==="meta"){ad=q.get("utm_content")==="op2"?"2":"1";sessionStorage.setItem("qe_ad",ad);hit("m-visita"+ad);}else ad=sessionStorage.getItem("qe_ad")||"";}catch(e){}
 var seg=(location.pathname.split("/")[1]||"").toLowerCase();
 var PAG={"split-payment":"split","mei-2027":"mei2027","mei-passou-do-limite":"meilimite","quanto-cobrar-por-hora":"hora","relatorio-mensal-mei":"relmei","clt-pj":"tabela"};
 var SEC={"clt-mei":"cltpj","splitbox":"split","imposto":"imposto","super":"super"};
@@ -16,7 +18,7 @@ var id=t.id||"",h=(t.getAttribute("href")||"").toLowerCase(),cta=t.getAttribute(
 var vq=t.getAttribute("data-vq");if(vq){hit("k-vende-"+vq);return;}
 if(id==="pjshare"||id==="comp"||id==="gshare"||h.indexOf("wa.me")>-1||h.indexOf("whatsapp")>-1){hit("k-whatsapp");return;}
 if(h.indexOf("contabilidadeti.com.br")>-1){hit("k-contabti");return;}
-if(/\/\/(www\.)?ton\.com\.br/.test(h)){hit("k-ton");return;}
+if(/\/\/(www\.)?ton\.com\.br/.test(h)){hit("k-ton");if(ad)hit("m-ton"+ad);return;}
 if(h.indexOf("hotmart")>-1){hit("k-produto");return;}
 if(cta==="guia"||(h.indexOf("/guia-split-payment/")>-1&&h.indexOf(".pdf")<0)){hit("k-guia");return;}
 if(h.indexOf(".pdf")>-1){hit("k-pdf");return;}
