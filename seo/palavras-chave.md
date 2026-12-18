@@ -76,7 +76,7 @@ Formato: consulta e variações | intenção e sazonalidade | concorrência (13/
 **B8. pj tem férias / quanto guardar** (a partir de 19/12) — "pj tem direito a férias", "como tirar férias sendo pj", "quanto guardar por mês para férias pj", "pj recebe decimo terceiro" (real, pos. 67 em 27/11)
 - Intenção: saber o direito e separar dinheiro. Sazonalidade: dez.–jan.
 - Concorrência: textos (Contabilizei, Cora, Meutudo, Agilize, Company Hero, Genyo); nas buscas, as calculadoras são de CLT, não de "quanto guardar".
-- Página existente /13-salario-pj/: H2 "PJ tem férias? Quanto guardar por mês"; em 01/01, título "PJ tem férias e 13º? Quanto guardar por mês (2027)" (50). Status: publicada 04/11; reforçada 16 e 25/11.
+- Página existente /13-salario-pj/: H2 "PJ tem férias? Quanto guardar por mês"; em 01/01, título "PJ tem férias e 13º? Quanto guardar por mês (2027)" (50). Status: publicada 04/11; reforçada 16 e 25/11; H2 #ferias (tabela 15/20/30 dias, custos do mês parado, como tirar) e 2 FAQs publicados em 18/12 — falta só o título em 01/01.
 
 **B9. reajuste pj 2027** [NOVO; sinal só de SERP] — "reajuste de contrato pj", "quanto pedir de aumento sendo pj", "índice de reajuste contrato pj"
 - Intenção: renegociar o valor. Sazonalidade: dez.–jan. e no aniversário do contrato (hipótese).
