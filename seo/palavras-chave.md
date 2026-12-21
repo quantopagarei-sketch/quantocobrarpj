@@ -33,12 +33,12 @@ Formato: consultas | intenção e quando | quem aparece e por que dá | página 
 **B1. cbs adiada para março 2027** (split) — "reforma tributária adiada", "split payment foi adiado", "o adiamento muda o Pix / o MEI?"
 - Saber se muda algo em janeiro. AGORA até o STF decidir e na 1ª semana de janeiro.
 - A cabeça é de portais (InfoMoney, CartaCapital, Exame). A nota oficial e a matéria da Exame não explicam Pix, MEI nem Simples: esse é o nosso ângulo.
-- Existente /split-payment/aliquota-cbs-2027/: H2 "CBS adiada para março de 2027? O que vale hoje" no topo, quadro "se o STF aceitar / enquanto não aceita" e FAQ refeita (HTML + JSON-LD). Status: novo, URGENTE.
+- Existente /split-payment/aliquota-cbs-2027/: H2 "CBS adiada para março de 2027? O que vale hoje" no topo, quadro "se o STF aceitar / enquanto não aceita" e FAQ refeita (HTML + JSON-LD). Status: publicada em 21/12 (atualizar quando o STF decidir).
 
 **B2. o que fazer até 31/12 para o IR 2027** (IR) — "calculadora ir 2027", "ir 2027 vou pagar ou restituir", "completa ou simplificada 2027"
 - Agir antes de virar o ano; depois, saber o resultado. 21–31/12 e pico em mar–mai.
 - "Até 31/12" é de matérias, várias sobre PGBL (Spacemoney, InfoMoney, Diário do Nordeste); calculadoras que aparecem têm título genérico ou de 2026. Diferencial: "quanto falta para o modelo completo compensar", sem indicar produto.
-- Existente /ir-2027/calculadora/#ate-31-12: links das páginas fortes e da home; pedir indexação; em 01/01 tirar o prazo vencido. Status: publicada 30/11; H2 em 16/12.
+- Existente /ir-2027/calculadora/#ate-31-12: links das páginas fortes e da home; pedir indexação; em 01/01 tirar o prazo vencido. Status: publicada 30/11; H2 em 16/12; links da home e de /clt-pj/ em 21/12.
 
 **B3. imposto na maquininha 2027** (split + Ton) — "vai descontar imposto na maquininha", "split payment maquininha", "imposto no cartão 2027"
 - Quem vende teme receber menos. Dez.–jan.
@@ -68,12 +68,12 @@ Formato: consultas | intenção e quando | quem aparece e por que dá | página 
 **B8. simples híbrido março 2027** (split) — "perdi o prazo do simples híbrido", "posso mudar para o híbrido em março", "simples híbrido vale a pena"
 - Quem não decidiu. Agora e em março.
 - Saturada (IstoÉ Dinheiro, Jornal Contábil, Tactus, Actana); o simulador é o diferencial.
-- Existente /split-payment/simples-nacional/: título "Simples híbrido vale a pena? Próxima janela: março/2027" (55), H2 e description novos; conferir se o adiamento da CBS muda as datas. Status: corrigir em 21/12.
+- Existente /split-payment/simples-nacional/: título "Simples híbrido vale a pena? Próxima janela: março/2027" (55), H2 e description novos; conferir se o adiamento da CBS muda as datas. Status: publicada em 21/12.
 
 **B9. reajuste pj 2027** (PÁGINA NOVA) — "quanto pedir de aumento sendo pj", "índice de reajuste contrato pj"
 - Renegociar o contrato. Dez.–jan. e no aniversário do contrato (hipótese).
 - Cora, Serasa, Jornal Contábil, Managefy: textos; a da Managefy (aberta hoje) não tem calculadora e o exemplo ainda usa o IPCA de 2025.
-- Nova /reajuste-pj-2027/ — "Reajuste PJ 2027: quanto pedir (calculadora)" (44): valor atual, INPC 4,89% ou IPCA 4,82% (12 meses até nov.), ganho no ano; ex.: R$ 10.000 → R$ 10.489 (+R$ 5.868/ano); mensagem pronta para o cliente; FAQ "é obrigatório?" (depende do contrato). Status: novo.
+- Nova /reajuste-pj-2027/ — "Reajuste PJ 2027: quanto pedir (calculadora)" (44): valor atual, INPC 4,89% ou IPCA 4,82% (12 meses até nov.), ganho no ano; ex.: R$ 10.000 → R$ 10.489 (+R$ 5.868/ano); mensagem pronta para o cliente; FAQ "é obrigatório?" (depende do contrato). Status: publicada em 21/12 (IPCA como padrão; trocar os índices em 12/01).
 
 **B10. pj de 10 mil equivale a quanto clt** — "pj 8 mil é quanto clt", "proposta pj quanto sobra", "converter pj para clt"
 - Avaliar proposta. Jan.–fev.
