@@ -1,9 +1,11 @@
 {
- "verificado_em": "20/12/2026, 13:18:09",
- "status": "OK",
- "problemas": [],
+ "verificado_em": "21/12/2026, 17:25:41",
+ "status": "PROBLEMA",
+ "problemas": [
+  "Página fora do ar (404): https://quantocobrarpj.com.br/reajuste-pj-2027/"
+ ],
  "ok": [
-  "30 páginas do sitemap verificadas",
+  "31 páginas do sitemap verificadas",
   "Calculadora CLT x PJ ok",
   "Formulário de contador ok"
  ]
