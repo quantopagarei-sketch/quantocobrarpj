@@ -1,138 +1,130 @@
 # Plano de palavras-chave — Quanto Eu Pago
 
-Mantido pela tarefa "Site: palavras-chave" (domingo à noite). O Agente de SEO (seg/qua/sex) faz as correções do topo, usa a seção B em ordem para o conteúdo e a seção A para reforçar o que já aparece no Google. Não há volume de busca (sem ferramenta paga): os sinais são o Search Console, quem está no topo e o calendário fiscal.
-Fontes desta rodada (13/12): search-console.md (PARADO em 27/11, dados até 25/11), números de 10/12 anotados no diário, visitas.csv, WebSearch e leitura de páginas. WebSearch mostra quem aparece, não a posição no Google. Sem Chrome pela 6ª rodada: autocompletar, "As pessoas também perguntam" e Trends seguem pendentes.
-Histórico: 08/11 1º plano (14 alvos); 15/11 (14); 22/11 (13); 29/11 (13); 06/12 (15); 13/12 (15).
+Mantido pela tarefa "Site: palavras-chave" (domingo à noite). O Agente de SEO (seg/qua/sex) faz o bloco "ANTES DE TUDO", usa a seção B em ordem para o conteúdo e a seção A para reforçar o que já aparece no Google. Não há volume de busca (sem ferramenta paga): os sinais são o Search Console, quem aparece na busca e o calendário fiscal.
+Fontes desta rodada (20/12): search-console.md (PARADO em 27/11, dados até 25/11), leituras do painel anotadas no diário (10/12 e 15/12), visitas.csv, WebSearch (mostra quem aparece, não a posição no Google) e páginas abertas. Sem Chrome pela 7ª rodada: autocompletar, "As pessoas também perguntam" e Trends seguem pendentes.
+Histórico: 08/11 1º plano (14 alvos); 15/11 (14); 22/11 (13); 29/11 (13); 06/12 (15); 13/12 (15); 20/12 (14).
 
-## PLANO 13/12/2026
+## PLANO 20/12/2026
 
-### FAZER ANTES DE TUDO (correções de fato)
-1. [FEITO 14/12 pelo SEO] **Salário mínimo 2027 = R$ 1.743**, não R$ 1.744 (seg 14/12). INPC 12 meses 4,89% (IBGE, 11/12) + PIB 2,5%: 1.621 × 1,0489 × 1,025 = 1.742,77 → 1.743. Decreto ainda não publicado: escrever "calculado pela regra".
-   - Trocar em /salario-minimo-2027/, /das-mei-2027/, /mei-2027/, /split-payment/mei/, /autonomo-2027/ e /clt-pj/ (FAQ do pró-labore).
-   - INSS 7,5% R$ 130,73 → líquido R$ 1.612,27 | dia R$ 58,10 | hora R$ 7,92 | FGTS R$ 139,44 | 11% R$ 191,73 | 20% R$ 348,60
-   - MEI 5% R$ 87,15 | DAS R$ 89,15 (comércio/indústria) / 93,15 (serviços) / 94,15 (os dois) | no ano 1.069,80 / 1.117,80 / 1.129,80 | caminhoneiro 12% R$ 209,16
-2. [FEITO 14/12 pelo SEO] **CBS publicada:** Resolução do Senado nº 61/2026 (DOU 11/12, em vigor). Trocar "vai à promulgação" nas 6 páginas pix e em /split-payment/aliquota-cbs-2027/.
-3. [FEITO 15/12] **Relatório mensal do MEI:** a Res. CGSN 190 (art. 8º, XXIX) revoga a partir de 1º/01/2027 o inciso que o exigia. Atualizar /relatorio-mensal-mei/ ainda em dezembro (B5). NÃO trocar o título só para "(2027)".
-4. [FEITO 16/12 pelo SEO] **CNPJ do autônomo:** a inscrição já está aberta. /autonomo-2027/ precisa dizer isso (B6).
+### ANTES DE TUDO (seg 21/12: os fatos mudaram)
+1. **A CBS pode ir para 1º/03/2027.** Em 18/12 o STF manteve 1º/01. Em 19/12 Fazenda, AGU e Comitê Gestor propuseram ao STF adiar CBS, IBS e Imposto Seletivo para 1º/03 (jan.–fev. como teste). Sem homologação até 20/12: **vale 1º/01**. Escrever "proposta", nunca "adiada". Atualizar /split-payment/aliquota-cbs-2027/ (a FAQ "A CBS pode ser adiada para março de 2027?" diz que não) e pôr aviso curto em /split-payment/, /split-payment/tabela-pix-2027/ (sem tocar em título e H1), /pix-2027/ (o calendário diz "1º de janeiro: começa a CBS"), /split-payment/quando-comeca/ e /split-payment/mei/; anotar nas correções de /sobre/.
+2. **Simples híbrido: o prazo para desistir acabou em 20/12.** Título, H2 e description de /split-payment/simples-nacional/ e a FAQ da home venceram (B8).
+3. **Salário mínimo:** decreto de R$ 1.743 esperado por volta de 23/12 → trocar "confirmado" por "oficial (Decreto nº)".
 
 ### Prioridades, dados e datas
-- PRIORIDADES DO VINI (diário): (1) pelo menos 1 item de split payment por execução até o fim de janeiro; (2) IR 2027 a partir de 16/12 (a alíquota oficial da CBS já saiu) → B2; (3) monetizar com o Parceiro Ton, com as regras do diário (sem comparativo, sem citar concorrentes).
-- Dado mais novo (diário 10/12; semana 02–08/12): 102 cliques, 11,3 mil impressões, CTR 0,9%, posição 8,6. /split-payment/tabela-pix-2027/ = 85 cliques e 10.012 impressões (pos. 8,8). "imposto do pix 2027": 799 impr., CTR 0,3%, pos. ~10; "taxa do pix 2027": 507 impr. Na leitura de 27/11 eram 25 cliques/1.030 na semana.
-- Visitas (contador): 42, 35, 42, 47, 38, 35 em 07–12/12 (média ~40; meta de dezembro 100/dia); 13/12 parcial 17.
-- ALERTA: a tarefa "Site: Search Console" não grava o arquivo desde 27/11. Sem ela o bloco A fica às cegas (o Vini precisa conferir).
-- Datas: 16/12 onda do IR | 18/12 2ª parcela do 13º | 20/12 fim da desistência do Simples híbrido | até o fim de dez. decreto do mínimo | 01/01 mínimo, DAS e limite do MEI, CNPJ do autônomo, nota do MEI, fim do relatório antigo | jan. portaria do INSS e abertura da DASN-SIMEI | 29/01 fim do prazo do SIMEI | 22/02 1º DAS de 2027 | mar–mai IR.
-- Ordem sugerida: 14/12 correções 1 e 2 + B1 | 16/12 B2 (IR) | 18/12 B5 + B6 | 21/12 B8 (férias) + B15 (híbrido → março) | 23 e 28/12 B9, B10 e decreto, se saiu | 30/12 conferir viradas de 01/01 | 11/01 B14.
+- PRIORIDADES DO VINI (diário): 1 item de split payment por execução até o fim de janeiro; IR 2027 desde 16/12; Parceiro Ton dentro das regras do diário. AdSense: no máximo 1 página nova por semana, com ferramenta própria, nada em série; nova revisão a partir de 05/01.
+- Dados: 28 dias até 13/12 = 200 cliques, 18,1 mil impressões, CTR 1,1%, posição 8,4; 60 indexadas. Últimos 7 dias dessa leitura: 57 cliques (antes 101). Visitas 15–19/12: 75, 90, 86, 97, 57 (meta de dezembro: 100/dia).
+- ALERTA: a tarefa "Site: Search Console" não grava o arquivo desde 27/11 (23 dias).
+- Datas: ~23/12 decreto do mínimo | até 31/12 STF sobre março (a AGU pede antes de 1º/01) e despesas do IR | 01/01 limite e DAS do MEI, título do 13º | jan. portaria do INSS | 29/01 SIMEI | 01/02 PGMEI e DASN num só lugar (conferir) | 22/02 1º DAS | mar. janela do híbrido | mar–mai IR.
+- Ordem sugerida: 21/12 correções + B1 + links do B2 | 23/12 B5 (decreto) + B3 | 28/12 B9 (página nova) | 30/12 viradas de 01/01 + B7 | 04/01 B4 + B6 | 11/01 B13.
 
 ## A) GANHOS RÁPIDOS (posição 5–20 ou muita impressão com pouco clique)
-- **A1 /split-payment/tabela-pix-2027/** (maior ganho do site: pos. 8,8 e CTR 0,85%). Título/description trocados de novo em 15/12 (pedido do Vini): NÃO mexer antes de 29/12. Dentro da página:
-  - Bloco com data "Dezembro de 2026: o Pix vai ser taxado?" citando a nota da Receita/Fazenda à Exame (11/12: o split não cria imposto nem aumenta a carga) e lembrando: em 2027 é opcional, começa entre empresas e a 1ª fase não alcança venda a pessoa física nem cartão.
-  - FAQs novas: "O Pix vai ter imposto de 10,5% em 2027?" (o boato tende a se misturar com a CBS aprovada) e "O Pix vai ser taxado a partir de janeiro de 2027?".
-  - Em /split-payment/, /impostos/ e /mei-2027/, trocar a âncora "tabela do Pix 2027" por "imposto do Pix 2027: tabela".
-- **A2 /split-payment/** (pos. 5,8; CTR 0,8%; 373 impr./28d em 27/11): sem leitura nova, não mexer. Quando o Search Console voltar: se CTR < 1% com 200+ impressões, testar "Calculadora de split payment 2027: CBS de 10,5% no Pix" (54).
-- **A3 /split-payment/mei/** (137 impr.; pos. 5,3; CTR 0,7%): a medição de 11/12 venceu sem dado. Só linkar o novo H2 de nota fiscal/relatório (B5).
-- **A4 páginas pix** (APAGADAS em 15/12, redirecionadas para a tabela; ignorar este item): a decisão de títulos marcada para 14/12 fica adiada até haver dado novo. Só a correção 2.
-- [FEITO 16/12] **A5 /split-payment/como-calcular/** (pos. 6,6): H2 "Split payment no fluxo de caixa: quanto cai na conta por mês", com exemplo de R$ 30 mil/mês por regime (retido no híbrido/Presumido, se tudo for venda para empresa dentro do split: R$ 2.850,68; MEI e Simples tradicional: R$ 0). Serve de item de split.
-- **A6 /quanto-cobrar-por-hora/** (pos. 14) → B13. **/13-salario-pj/** (pos. 15) → B8. **/relatorio-mensal-mei/** (pos. 32) → B5. **/clt-pj/** (pos. 55) → B12.
-- **A7 REVISAR:** /guia-split-payment/ (0 impressão em 28 dias, no ar desde 30/10; e-book v2 pendente). Conferir também /split-payment/simples-nacional/ (nenhuma impressão até 25/11, mas tinha só 2 semanas no ar).
+- **A1 /split-payment/tabela-pix-2027/** (maior página) — "imposto do pix 2027" (799 impr., CTR 0,3%, pos. ~10 em 02–08/12), "taxa do pix 2027" (507 impr.; caiu para pos. 20 em 11–13/12), "tabela pix 2027" (1º resultado comum em 15/12). Título/description em medição até 29/12: NÃO mexer. Status: título de 15/12; pergunta "Você vende por Pix?" em 17/12. O boato segue na imprensa (18/12).
+- **A2 /split-payment/** — pos. 5,8; CTR 0,8% (373 impr., até 25/11): só o aviso do item 1, sem trocar o título. Em "calculadora split payment 2027" vi só uma outra calculadora (de escritório contábil): manter a nossa no topo.
+- **A3 /split-payment/mei/** — 137 impr.; pos. 5,3; CTR 0,7% (até 25/11): FAQ "Se a CBS for adiada, o DAS do MEI muda?" (só com fonte).
+- **A4 /split-payment/quando-comeca/** — "split payment quando começa" (consulta real, pos. 57; página 15,6): FAQ "O split payment foi adiado para março?" + link vindo da página da alíquota.
+- **A5 /13-salario-pj/** (pos. 15; "pj recebe decimo terceiro" 67) → título "(2027)" em 01/01. **A6 /quanto-cobrar-por-hora/** (pos. 14; "como calcular preço por hora mei" 56) → B14.
+- **A7 /mei-passou-do-limite/** (pos. 7,8) e **/mei-2027/** (pos. 9,3) → B7. **A8 /split-payment/cartao/** (pos. 4,5; 16 impr.) → B3.
+- **REVISAR:** /guia-split-payment/ (0 impressão em 28 dias, no ar desde 30/10). Nas outras páginas com 4+ semanas não dá para julgar: o dado parou em 25/11.
 
-## B) ALVOS (em ordem de prioridade)
-Formato: consulta e variações | intenção e sazonalidade | concorrência (13/12, salvo data) | página | status (o SEO atualiza).
+## B) ALVOS (em ordem de prioridade; o SEO atualiza o status)
+Formato: consultas | intenção e quando | quem aparece e por que dá | página | status. "Aparece" = primeiros na busca web de 20/12, julgados em geral pelo título.
 
-**B1. imposto do pix 2027 / taxa do pix 2027** — "o pix vai ser taxado em 2027", "tabela do pix 2027", "pix de 20000 reais", "pix imposto 10,5%"
-- Intenção: checar o boato e saber se paga. Sazonalidade: AGORA (o boato voltou à imprensa em 11/12) e janeiro.
-- Concorrência: desmentidos em texto (Exame, Mix Vale, Meutudo, Seu Crédito Digital, TecMundo, Canaltech e sites menores como Benway, AVNews, ecarts); não vi tabela por valor e regime.
-- Página existente: tabela do Pix (ações em A1). Sem página nova. Status: publicada 16/11; título 15/12 em medição até 29/12; página irmã /pix-2027/ publicada 15/12 (calendário, CPF e CNPJ); 14/12 bloco "Dezembro de 2026: o Pix vai ser taxado?" + 3 FAQs (10,5%, janeiro, dinheiro) feitos; âncoras trocadas em 16/12.
+**B1. cbs adiada para março 2027** (split) — "reforma tributária adiada", "split payment foi adiado", "o adiamento muda o Pix / o MEI?"
+- Saber se muda algo em janeiro. AGORA até o STF decidir e na 1ª semana de janeiro.
+- A cabeça é de portais (InfoMoney, CartaCapital, Exame). A nota oficial e a matéria da Exame não explicam Pix, MEI nem Simples: esse é o nosso ângulo.
+- Existente /split-payment/aliquota-cbs-2027/: H2 "CBS adiada para março de 2027? O que vale hoje" no topo, quadro "se o STF aceitar / enquanto não aceita" e FAQ refeita (HTML + JSON-LD). Status: novo, URGENTE.
 
-**B2. ir 2027: vou pagar ou restituir / PJ, MEI e pró-labore** — "calculadora ir 2027", "quem ganha 5 mil precisa declarar 2027", "mei precisa declarar imposto de renda 2027", "duas fontes de renda ir 2027"
-- Intenção: saber se declara, paga ou restitui. Sazonalidade: sobe em janeiro, pico mar–mai.
-- Concorrência (06/12): calculadoras ainda rotuladas "2026" (Salário.com.br, Calculadora Brasil, iDinheiro, Meutudo, InvestNews); "2027" em poucas.
-- Páginas existentes: /ir-2027/, /ir-2027/calculadora/, /ir-2027/pj-mei-pro-labore/. Em 16/12: links entre as três e das páginas fortes, pedir indexação e FAQ "Que despesas pagas até 31/12 entram no IR 2027?" (conferir; sem indicar produto financeiro). Status: publicadas 25/11, 30/11 e 09/12; em 16/12 H2 e FAQ "até 31/12", links entre as três e cartão na home.
+**B2. o que fazer até 31/12 para o IR 2027** (IR) — "calculadora ir 2027", "ir 2027 vou pagar ou restituir", "completa ou simplificada 2027"
+- Agir antes de virar o ano; depois, saber o resultado. 21–31/12 e pico em mar–mai.
+- "Até 31/12" é de matérias, várias sobre PGBL (Spacemoney, InfoMoney, Diário do Nordeste); calculadoras que aparecem têm título genérico ou de 2026. Diferencial: "quanto falta para o modelo completo compensar", sem indicar produto.
+- Existente /ir-2027/calculadora/#ate-31-12: links das páginas fortes e da home; pedir indexação; em 01/01 tirar o prazo vencido. Status: publicada 30/11; H2 em 16/12.
 
-**B3. salário mínimo 2027 líquido / quanto sobra** — "salário mínimo 2027 1.743 líquido", "salário mínimo 2027 por dia e por hora", "pró-labore mínimo 2027", "inss autônomo 2027"
-- Intenção: o valor na conta e o efeito no DAS e no pró-labore. Sazonalidade: agora até o decreto e a portaria do INSS (jan.).
-- Concorrência: o número puro é de portais; calculadoras pequenas que li ainda usam R$ 1.741 (calculodireto, cltnamao) — janela para quem mostrar 1.743 por vínculo.
-- Página existente /salario-minimo-2027/: correção 1; no decreto, "oficial"; na portaria, H2 "Tabela do INSS 2027". Status: publicada 27/11; 1.744 em 07/12; 1.743 "confirmado pelo governo" em 14/12 (trocar para "oficial" no decreto).
+**B3. imposto na maquininha 2027** (split + Ton) — "vai descontar imposto na maquininha", "split payment maquininha", "imposto no cartão 2027"
+- Quem vende teme receber menos. Dez.–jan.
+- Textos sem simulador (Tactus, blogs de marcas de maquininha, Estado de Minas); a nossa página já tem simulador e faixa da Ton.
+- Existente /split-payment/cartao/: H2 e FAQ "Vai ter imposto descontado na maquininha em 2027?" (cartão fica fora da 1ª fase, sem data); link a partir da tabela do Pix e de /receber-pix-sem-taxa/ (abaixo do topo). Status: página de 18/11; H2 novo.
 
-**B4. das mei 2027 valor** — "quanto o mei vai pagar em 2027", "das mei serviço 2027", "boleto mei janeiro 2027"
-- Intenção: o número do boleto. Sazonalidade: dez.–fev.
-- Concorrência: Conexões Contabilidade, ControlPax, Empresas do Brasil, Fraga (a que li ainda usa R$ 1.741 e não tem simulador; a Fraga anuncia um). Há texto publicando R$ 88,15, que esquece o R$ 1 de CBS/IBS.
-- Página existente /das-mei-2027/: correção 1 + FAQ "Por que alguns lugares mostram DAS de R$ 88,15?" (sem citar sites). Status: publicada 23/11; 89,15 e FAQ do R$ 88,15 feitos em 14/12.
+**B4. duas fontes de renda vai pagar imposto 2027** (IR) — "dois empregos imposto 2027", "salário + pró-labore isenção de 5 mil soma?"
+- Descobrir se vai ter a pagar. Sobe em janeiro, pico mar–mai.
+- Investalk/BB, JB, Seu Crédito Digital, Diário do Rio: matérias, sem calculadora à vista.
+- Existente /ir-2027/calculadora/: H2 com a pergunta exata + botão que preenche dois salários de R$ 4 mil; FAQ salário + pró-labore. Status: exemplo no ar desde 30/11; H2 novo.
 
-**B5. relatório mensal mei 2027** [ÂNGULO NOVO] — "relatório mensal do mei vai acabar", "mei precisa emitir nota para pessoa física em 2027", "dasn simei vale como nota fiscal"
-- Intenção: o que fazer a partir de janeiro. Sazonalidade: 20/12 a 31/01.
-- Concorrência: para "relatório mensal 2027" vi texto antigo (Jornal Contábil, Serasa) e poucos com a regra nova (é-Simples, Contábeis, Ideal Contabilidade) = chance boa. Para "nota para pessoa física" há muitos = só H2/FAQ.
-- Página existente /relatorio-mensal-mei/: H2 "O relatório mensal do MEI acaba em 2027?" com resposta direta: o modelo do Anexo X deixa de ser exigido; o registro das vendas continua e a nota passa a valer também para pessoa física (nota por venda, DASN-Simei — Res. 195 — ou nota mensal — Res. 196, conferir). Manter o gerador para 2026 (prazo do de dezembro: conferir). Corrigir a FAQ "é obrigatório?". Título: "Relatório mensal MEI: modelo 2026 e o que muda em 2027" (54). Status: publicada antes de 08/11; correção e título feitos em 15/12.
+**B5. salário mínimo 2027 líquido** — "quanto fica com desconto", "por hora e por dia 2027", "pró-labore mínimo 2027"
+- Quanto cai na conta. Semana do decreto e começo de fevereiro (1º pagamento).
+- O número puro é de portais (InfoMoney, IstoÉ); no "líquido" aparecem páginas pequenas (Sou Brasília, Brasil Indicadores).
+- Existente /salario-minimo-2027/: no decreto, "oficial" no topo e nas outras páginas com o valor; na portaria (jan.), H2 "Tabela do INSS 2027". Status: publicada 27/11; 1.743 em 14/12.
 
-**B6. cnpj para autônomo 2027: como fazer** — "cnpj técnico como fazer", "cnpj pessoa física autônomo inscrição", "preciso de cnpj sendo autônomo"
-- Intenção: fazer o cadastro antes de janeiro. Sazonalidade: agora até março.
-- Concorrência: Agência Sebrae, Agência Brasil, InvestNews, Contabilizei e vários sites pequenos com passo a passo = chance média; nosso diferencial é o conferidor "preciso?".
-- Página existente /autonomo-2027/: resposta curta "inscrição aberta" + H2 "Como fazer o CNPJ de autônomo": Portal de Serviços da Receita, "CNPJ Pessoa Física com Atividade Econômica", gov.br prata ou ouro, grátis; a ocupação não se altera depois (conferir na Receita). Status: publicada 04/12; passo a passo, 4 FAQs e correção de quem fica dispensado em 16/12.
+**B6. das mei 2027 / onde gerar o das em 2027** — "app mei vai ser desativado", "boleto mei janeiro 2027", "quando vence o 1º das 2027"
+- Valor e onde emitir. Dez.–fev.
+- Valor: ecarts, Meu Contador Online, Guardar Dinheiro. Sobre o app só há notícia curta (Contábeis, BNT, Hoje Mais) = chance boa.
+- Existente /das-mei-2027/: H2 "O app MEI vai acabar? Onde gerar o DAS em 2027" (PGMEI e DASN em solução única a partir de 1º/02; app antigo sai depois, sem data — só achei fonte indireta: CONFIRMAR na Receita). Se o STF aceitar março, conferir o R$ 1 de CBS/IBS de jan.–fev. Status: publicada 23/11; app = novo.
 
-**B7. receber pix sem taxa / pix tem taxa para mei** (monetização) — "mei paga taxa no pix", "mei pode receber pix na conta pessoal", "pix pessoa jurídica pode ser cobrado"
-- Intenção: quem vende quer não pagar tarifa. Sazonalidade: vendas de dezembro e MEI novo em janeiro.
-- Concorrência (06/12): cabeça tomada por marcas de maquininha e bancos; as perguntas têm chance.
-- Página existente /receber-pix-sem-taxa/: esperar dado; garantir indexação. Status: publicada 06/12, reforçada 07/12.
+**B7. voltar a ser mei 2027** — "passei do limite em 2026 continuo mei", "prazo simei 2027", "desenquadrado pode voltar"
+- Pedir a tempo. Agora até 29/01.
+- Company Hero, CartaCapital e notícias antigas com o prazo de 31/01/2026: o conferidor com a data certa ganha.
+- Existentes /voltar-a-ser-mei-2027/ e /mei-passou-do-limite/: "prazo 29/01/2027" visível no topo; links de /das-mei-2027/ e /mei-2027/. Status: publicada 02/12.
 
-**B8. pj tem férias / quanto guardar** (a partir de 19/12) — "pj tem direito a férias", "como tirar férias sendo pj", "quanto guardar por mês para férias pj", "pj recebe decimo terceiro" (real, pos. 67 em 27/11)
-- Intenção: saber o direito e separar dinheiro. Sazonalidade: dez.–jan.
-- Concorrência: textos (Contabilizei, Cora, Meutudo, Agilize, Company Hero, Genyo); nas buscas, as calculadoras são de CLT, não de "quanto guardar".
-- Página existente /13-salario-pj/: H2 "PJ tem férias? Quanto guardar por mês"; em 01/01, título "PJ tem férias e 13º? Quanto guardar por mês (2027)" (50). Status: publicada 04/11; reforçada 16 e 25/11; H2 #ferias (tabela 15/20/30 dias, custos do mês parado, como tirar) e 2 FAQs publicados em 18/12 — falta só o título em 01/01.
+**B8. simples híbrido março 2027** (split) — "perdi o prazo do simples híbrido", "posso mudar para o híbrido em março", "simples híbrido vale a pena"
+- Quem não decidiu. Agora e em março.
+- Saturada (IstoÉ Dinheiro, Jornal Contábil, Tactus, Actana); o simulador é o diferencial.
+- Existente /split-payment/simples-nacional/: título "Simples híbrido vale a pena? Próxima janela: março/2027" (55), H2 e description novos; conferir se o adiamento da CBS muda as datas. Status: corrigir em 21/12.
 
-**B9. reajuste pj 2027** [NOVO; sinal só de SERP] — "reajuste de contrato pj", "quanto pedir de aumento sendo pj", "índice de reajuste contrato pj"
-- Intenção: renegociar o valor. Sazonalidade: dez.–jan. e no aniversário do contrato (hipótese).
-- Concorrência: textos (Managefy, Cora, Contabilidade.com, Contabilizei); não vi calculadora para PJ.
-- Página nova /reajuste-pj-2027/ — "Reajuste PJ 2027: quanto pedir no contrato (calculadora)" (56): valor atual, índice (INPC 4,89% ou IPCA 4,82% em 12 meses até nov.) e ganho extra; exemplo R$ 10.000 → R$ 10.489 (+R$ 5.868 no ano); mensagem pronta para o cliente; FAQ "é obrigatório?" (depende do contrato). Status: novo.
+**B9. reajuste pj 2027** (PÁGINA NOVA) — "quanto pedir de aumento sendo pj", "índice de reajuste contrato pj"
+- Renegociar o contrato. Dez.–jan. e no aniversário do contrato (hipótese).
+- Cora, Serasa, Jornal Contábil, Managefy: textos; a da Managefy (aberta hoje) não tem calculadora e o exemplo ainda usa o IPCA de 2025.
+- Nova /reajuste-pj-2027/ — "Reajuste PJ 2027: quanto pedir (calculadora)" (44): valor atual, INPC 4,89% ou IPCA 4,82% (12 meses até nov.), ganho no ano; ex.: R$ 10.000 → R$ 10.489 (+R$ 5.868/ano); mensagem pronta para o cliente; FAQ "é obrigatório?" (depende do contrato). Status: novo.
 
-**B10. quanto custa um funcionário para o mei 2027** — "mei pode ter 2 funcionários 2027", "encargos do mei com funcionário"
-- Intenção: custo mensal antes de contratar. Sazonalidade: dez.–jan.
-- Concorrência: Sebrae, Conexões, meigratis, vemprojuca, portais = chance média-baixa.
-- Sem página nova: tabela em /mei-2027/ (ou no bloco de funcionário de /13-salario-pj/): 1.743 + INSS patronal 3% (R$ 52,29) + FGTS 8% (R$ 139,44) = R$ 1.934,73/mês; com 13º e 1/3 de férias separados ≈ R$ 2.149,70 (conferir LC 123 art. 18-C). Status: novo.
+**B10. pj de 10 mil equivale a quanto clt** — "pj 8 mil é quanto clt", "proposta pj quanto sobra", "converter pj para clt"
+- Avaliar proposta. Jan.–fev.
+- TradeMap, Runa, Contabilizei, Contabilidade.com, MarraCLT ("reversa"): chance média.
+- Existente /clt-pj/: H2 "PJ de R$ X equivale a quanto em CLT?" com tabela pronta (PJ 5, 8, 10, 15 e 20 mil, pelas fórmulas da calculadora) + FAQ com a pergunta exata. Status: conversor pendente desde 06/12.
 
-**B11. mei: voltar / passou do limite** (manutenção) — "voltar a ser mei 2027", "mei passou do limite 2026", "prazo simei 2027"
-- Intenção: ex-MEI ou perto do teto. Sazonalidade: dez.–29/01. Concorrência (29/11): textos, sem conferidor.
-- Páginas existentes /voltar-a-ser-mei-2027/, /mei-passou-do-limite/, /mei-2027/: FAQ do prazo atualizada em 15/01. Status: com impressões em 27/11 — continuar.
+**B11. cnpj para autônomo 2027** — "autônomo precisa de cnpj 2027", "como fazer cnpj técnico", "cnpj pessoa física"
+- Fazer o cadastro antes de janeiro. Agora até março.
+- Company Hero, Contabilizei, InvestNews, Guia Tributário, Conta Ágil: chance média; diferencial = conferidor "preciso?".
+- Existente /autonomo-2027/: FAQ "O adiamento da CBS muda o prazo do CNPJ?" (só com fonte). Status: publicada 04/12; passo a passo em 16/12.
 
-**B12. a partir de qual salário compensa ser pj** — "como calcular salario pj" (real, 64), "calculo clt para pj" (real, 78), "quanto faturar como pj para ganhar 10 mil líquido"
-- Intenção: avaliar proposta. Sazonalidade: jan.–fev. Concorrência: empresas de contabilidade e calculadoras grandes = difícil.
-- Página existente /clt-pj/: H2 "Conversor de CLT para PJ" + FAQ "Quanto faturar como PJ para sobrar R$ 10 mil?" (conta da própria calculadora). Status: reforçada 13/11; conversor pendente.
+**B12. quanto custa um funcionário para o mei 2027** — "mei pode ter 2 funcionários 2027", "encargos do funcionário do mei"
+- Custo antes de contratar. Dez.–jan.
+- Meu Contador Online, Contabilizei (2026), Guardar Dinheiro, Omie: chance média-baixa.
+- Existente /mei-2027/ (Funcionários): tabela 1.743 + INSS patronal 3% (R$ 52,29) + FGTS 8% (R$ 139,44) = R$ 1.934,73/mês; com 13º e 1/3 de férias ≈ R$ 2.149,70 (conferir LC 123 art. 18-C). Status: novo.
 
-**B13. pretensão salarial pj / quanto cobrar por hora** — "como calcular preço por hora mei" (real, 56), "valor da hora pj"
-- Intenção: responder proposta. Sazonalidade: sobe em janeiro. Concorrência (06/12): Clockify, Sebrae, contabilidades; "pretensão PJ por mês e por hora" está vago.
-- Página existente /quanto-cobrar-por-hora/: H2 "Pretensão salarial PJ: como responder por mês e por hora" + FAQ. Status: bloco pendente desde 22/11.
+**B13. dasn simei 2027** (a partir de ~11/01) — "declaração anual mei 2027 prazo", "multa dasn atrasada"
+- Entregar sem multa. Jan.–mai.
+- Concorrência forte (Contábeis, Contmatic, CRC-SP, Jornal Contábil).
+- H2 em /relatorio-mensal-mei/ com a conta da multa (conferir a regra), o canal novo e o prazo 31/05/2027 (conferir); página própria só se surgir consulta. Status: novo.
 
-**B14. dasn simei 2027** (a partir de ~11/01) — "declaração anual mei 2027 prazo", "multa dasn atrasada"
-- Intenção: entregar sem multa. Sazonalidade: jan.–mai. Concorrência: forte (Contmatic, CRC-SP, Contábeis, Jornal Contábil, Meutudo).
-- Primeiro H2 em /relatorio-mensal-mei/ com calculadora da multa (conferir a regra); página própria só se aparecer consulta. Status: novo.
+**B14. pretensão salarial pj / valor da hora** — "quanto pedir como pj por mês", "valor da hora pj 2027"
+- Responder proposta. Janeiro.
+- "Pretensão salarial" é de RH e portais (Gupy, Vagas, Exame); nos títulos que vieram para "pretensão salarial PJ", nenhum trata de PJ.
+- Existente /quanto-cobrar-por-hora/: H2 "Pretensão salarial PJ: como responder por mês e por hora" + FAQ. Status: pendente desde 22/11.
 
-**B15. simples híbrido: próxima janela (março/2027)** (split) — "simples híbrido vale a pena", "optar pelo regime híbrido em março de 2027"
-- Intenção: decidir o regime. Sazonalidade: até 20/12 e de novo em março. Concorrência: saturada; o simulador é o diferencial.
-- Página existente /split-payment/simples-nacional/: depois de 20/12, trocar H2 e description para março. Status: corrigida 30/11.
-
-## C) PERGUNTAS PARA FAQ (★ novas; tiradas de títulos e textos dos concorrentes — validar no Google quando houver Chrome; conferir antes se já estão no ar)
-- Pix/CBS: ★O Pix vai ter imposto de 10,5% em 2027? | ★O Pix vai ser taxado a partir de janeiro de 2027? | ★Pagar em dinheiro evita o imposto? | ★A CBS de 10,5% já foi publicada?
-- Salário mínimo: ★O salário mínimo de 2027 é R$ 1.743 ou R$ 1.744? | ★Quanto fica líquido R$ 1.743? | Qual o teto do INSS em 2027? (só na portaria)
-- MEI: ★O relatório mensal do MEI acaba em 2027? | ★Preciso de nota para pessoa física em 2027? | ★A DASN-Simei vale como nota fiscal? | ★Por que há DAS de R$ 88,15 circulando? | ★Quanto custa um funcionário do MEI em 2027?
-- Autônomo: ★Como fazer o CNPJ de autônomo? | ★Precisa de gov.br prata ou ouro? | ★Posso mudar a ocupação depois? | ★O CNPJ de autônomo é pago?
-- IR: ★Que despesas pagas até 31/12 entram no IR 2027? | ★Tive duas rendas em 2026: vou ter de pagar?
-- PJ: ★Sou PJ: posso pedir reajuste todo ano? | ★Qual índice usar no contrato PJ? | ★Como converter salário CLT para PJ? | ★Que pretensão pedir como PJ, por mês e por hora?
+## C) PERGUNTAS PARA FAQ (sem Chrome: NÃO vieram do "As pessoas também perguntam"; montadas a partir dos temas e títulos dos concorrentes — validar no Google)
+- CBS: A CBS foi adiada para março de 2027? | O split payment foi adiado? | O que vale em janeiro enquanto o STF não decide? | Se a CBS for adiada, o que muda para o MEI?
+- Maquininha: Vai ter imposto descontado na maquininha em 2027? | Vendo só para pessoa física: muda alguma coisa?
+- IR: Tenho dois empregos: vou ter de pagar IR em 2027? | Salário e pró-labore somam para a isenção de R$ 5 mil?
+- MEI: O app do MEI vai acabar? | Onde gero o DAS em 2027? | Quanto custa um funcionário para o MEI? | Abrindo em março, quanto posso faturar em 2027? (10 x R$ 9.166,67 = R$ 91.666,70)
+- Simples: Perdi o prazo do híbrido: quando posso mudar?
+- PJ: PJ de R$ 10 mil equivale a quanto em CLT? | PJ pode pedir reajuste todo ano? | INPC ou IPCA no contrato PJ? | Que pretensão salarial pedir como PJ?
 
 ## D) O QUE NÃO FAZER
-- Cabeças de portais: "salário mínimo 2027", "inpc novembro", "alíquota da cbs", "imposto de renda 2027", "mei 2027", "quando começa o split payment" — só pelas variações e FAQs.
-- "rpa 2027 / calculadora rpa" (era o B11 de 06/12, REBAIXADO): há vários geradores e calculadoras grátis (canivetemei, cotareforma, hiperservicos, calculatrabalhador, geracontratos).
-- "receber pix sem taxa" na cabeça, "melhor maquininha", "taxa da maquininha", comparativos: marcas e bancos dominam e as regras do Parceiro Ton proíbem.
-- "pgbl / como pagar menos imposto em 2027" como página: bancos e corretoras; e não indicamos produto financeiro.
-- "nota fiscal mei 2027" como página própria (muita concorrência; vai dentro do B5).
-- "fator r", "anexo iii ou v", "quanto custa contador pj", "calculadora clt x pj" sozinha, "tabela inss 2027" e "tabela irrf 2027" sozinhas, "o que é split payment" (reavaliar em janeiro), "pejotização", "contrato pj modelo".
-- Páginas em série (pix-NNNN, clt-pj/NNNN, por profissão): AdSense recusou o site 2 vezes (20/11 e 15/12); as 37 páginas foram apagadas e redirecionadas em 15/12. NÃO recriar.
+- Cabeças de portais: "salário mínimo 2027", "reforma tributária adiada", "mei 2027", "imposto de renda 2027", "alíquota da cbs", "tabela inss 2027", "tabela irrf 2027", "pretensão salarial" — só pelas variações e FAQs.
+- "calculadora clt x pj" sozinha: Contabilizei, iDinheiro, Salário.com.br, Meutudo.
+- "melhor maquininha", "taxa da maquininha", comparativos: marcas e bancos dominam e as regras do Parceiro Ton proíbem.
+- "como pagar menos IR" ou "PGBL" como página: bancos e corretoras; não indicamos produto.
+- "super mei 140 mil" como página: notícia; a FAQ de /mei-2027/ já responde (110 mil em 2027, 140 mil em 2028).
+- "fator r", "anexo III ou V", "emissor de nota fiscal", "pejotização", "modelo de contrato pj", "rpa 2027": contabilidades, sistemas e geradores prontos.
+- Páginas em série (pix-NNNN, clt-pj/NNNN): apagadas em 15/12 por causa do AdSense. NÃO recriar.
 - Nunca: palavra-chave com marca de terceiros.
 
-## Status herdados (publicações que não precisam de nova ação)
-/split-payment/quando-comeca/ 09/11 (+ mês a mês 18/11) | /split-payment/como-calcular/ 02/11 | /cartao/ 18/11 | /boleto/ 20/11 | 6 páginas pix 02–05/11 (títulos 16/11, pix-1000 mantida) | /mei-2027/ reforçada 11/11 e 02/12 | /mei-passou-do-limite/ 30/10, corrigida 02/12 | /split-payment/mei/ 13/11 | /split-payment/aliquota-cbs-2027/ 11/12 (sem dado; pedir indexação).
+## Status herdados (sem ação nova)
+/pix-2027/ 15/12 (sem dado; pedir indexação) | férias PJ: /13-salario-pj/#ferias em 18/12 (título em 01/01) | relatório mensal do MEI atualizado em 15/12 | /receber-pix-sem-taxa/: destino do anúncio do Meta desde 17/12, NÃO mexer no topo | "a partir de qual salário compensa ser PJ": tabela em /clt-pj/ (13/11) | /split-payment/como-calcular/ fluxo de caixa 16/12 | /ir-2027/pj-mei-pro-labore/ 09/12 | /split-payment/boleto/ 20/11.
 
-## Fontes dos números e regras novas
-- INPC e IPCA: https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses
-- Mínimo R$ 1.743: https://exame.com/brasil/salario-minimo-em-2027-tera-alta-de-r-122-com-inpc-de-novembro-entenda-o-valor/
-- Resolução SF 61/2026: https://telesintese.com.br/publicada-a-aliquota-de-referencia-da-cbs-em-105/
-- Res. CGSN 190: https://www.legisweb.com.br/legislacao/?id=499102 ; leitura para o MEI: https://blog.esimplesauditoria.com.br/dasn-simei-documento-fiscal/
-- CNPJ do autônomo: https://carricocontabilidade.com.br/inscricao-no-cnpj-tecnico/ ; https://www.midianews.com.br/cotidiano/receita-federal-libera-cnpj-para-autonomos-e-profissionais-liberais/535910
-- Pix 11/12: https://exame.com/invest/minhas-financas/pix-vai-ser-taxado-em-2027-receita-nega-e-explica-de-onde-veio-o-boato/
+## Fontes dos números e fatos novos
+- Proposta de 19/12: https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria
+- STF 18/12: https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027
+- Sem decisão em 20/12: https://www.gazetadopovo.com.br/economia/governo-pede-a-toffoli-homologacao-de-acordo-para-adiar-reforma-tributaria/
+- Decreto do mínimo: https://www.dgabc.com.br/Noticia/4375156/salario-minimo-de-rs-1-743-e-confirmado-e-decreto-deve-sair-antes-do-natal
+- App MEI e PGMEI/DASN: https://www.contabeis.com.br/noticias/81841/receita-federal-migra-servicos-digitais-do-mei-e-desativara-aplicativo-da-categoria/
+- IPCA 4,82%: https://jovempan.com.br/economia/ipca-sobe-036-em-novembro-e-acumula-alta-de-482-em-12-meses/ (INPC 4,89%: diário de 14/12)
