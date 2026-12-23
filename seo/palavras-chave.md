@@ -33,7 +33,7 @@ Formato: consultas | intenção e quando | quem aparece e por que dá | página 
 **B1. cbs adiada para março 2027** (split) — "reforma tributária adiada", "split payment foi adiado", "o adiamento muda o Pix / o MEI?"
 - Saber se muda algo em janeiro. AGORA até o STF decidir e na 1ª semana de janeiro.
 - A cabeça é de portais (InfoMoney, CartaCapital, Exame). A nota oficial e a matéria da Exame não explicam Pix, MEI nem Simples: esse é o nosso ângulo.
-- Existente /split-payment/aliquota-cbs-2027/: H2 "CBS adiada para março de 2027? O que vale hoje" no topo, quadro "se o STF aceitar / enquanto não aceita" e FAQ refeita (HTML + JSON-LD). Status: publicada em 21/12 (atualizar quando o STF decidir).
+- Existente /split-payment/aliquota-cbs-2027/: H2 "CBS adiada para março de 2027? O que vale hoje" no topo, quadro "se o STF aceitar / enquanto não aceita" e FAQ refeita (HTML + JSON-LD). Status: publicada em 21/12; atualizada em 23/12 com a decisão do STF (Toffoli homologou em 21/12: cobrança em 1º/03/2027; Dino pediu destaque em 22/12, Plenário presencial sem data — se o Plenário mudar, atualizar de novo).
 
 **B2. o que fazer até 31/12 para o IR 2027** (IR) — "calculadora ir 2027", "ir 2027 vou pagar ou restituir", "completa ou simplificada 2027"
 - Agir antes de virar o ano; depois, saber o resultado. 21–31/12 e pico em mar–mai.
@@ -43,7 +43,7 @@ Formato: consultas | intenção e quando | quem aparece e por que dá | página 
 **B3. imposto na maquininha 2027** (split + Ton) — "vai descontar imposto na maquininha", "split payment maquininha", "imposto no cartão 2027"
 - Quem vende teme receber menos. Dez.–jan.
 - Textos sem simulador (Tactus, blogs de marcas de maquininha, Estado de Minas); a nossa página já tem simulador e faixa da Ton.
-- Existente /split-payment/cartao/: H2 e FAQ "Vai ter imposto descontado na maquininha em 2027?" (cartão fica fora da 1ª fase, sem data); link a partir da tabela do Pix e de /receber-pix-sem-taxa/ (abaixo do topo). Status: página de 18/11; H2 novo.
+- Existente /split-payment/cartao/: H2 e FAQ "Vai ter imposto descontado na maquininha em 2027?" (cartão fica fora da 1ª fase, sem data); link a partir da tabela do Pix e de /receber-pix-sem-taxa/ (abaixo do topo). Status: página de 18/11; H2 #maquininha + tabela + 2 FAQs publicados em 23/12 (título novo "Imposto na maquininha 2027? Split payment no cartão"); links da tabela do Pix e de /receber-pix-sem-taxa/ (seção #imposto, longe do topo).
 
 **B4. duas fontes de renda vai pagar imposto 2027** (IR) — "dois empregos imposto 2027", "salário + pró-labore isenção de 5 mil soma?"
 - Descobrir se vai ter a pagar. Sobe em janeiro, pico mar–mai.
