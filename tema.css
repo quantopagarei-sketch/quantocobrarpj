@@ -189,3 +189,7 @@ a.lk:not(.btn){display:flex;align-items:center;justify-content:center;min-height
 .ton-selo.pe{display:block;height:60px;width:auto;margin:18px 0 8px}
 @media(max-width:430px){.hd .cx{display:none}.hd .ton-selo{height:32px;margin-left:10px;padding-left:10px}}
 @media(min-width:360px) and (max-width:389px){.hd{gap:8px!important}.brand svg{height:28px!important}.hd .btn.cta{padding:9px 13px!important}}
+
+/* 25/12/2026: a margem de baixo da resposta vazava para fora do cartão; caixas verdes seguidas ficavam coladas. */
+details[open]{padding-bottom:16px!important}details[open]>*:last-child:not(summary){margin-bottom:0!important}
+.ctabox+.ctabox{margin-top:16px}
