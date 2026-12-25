@@ -2,6 +2,8 @@
 <html lang="pt-BR">
 <head>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}var qepC=null;try{qepC=localStorage.getItem("qep_consent")}catch(e){}var qepA=qepC&&qepC.indexOf("ads")>-1,qepS=qepC&&qepC.indexOf("stats")>-1;gtag("consent","default",{ad_storage:qepA?"granted":"denied",ad_user_data:qepA?"granted":"denied",ad_personalization:qepA?"granted":"denied",analytics_storage:qepS?"granted":"denied",wait_for_update:500});(window.adsbygoogle=window.adsbygoogle||[]).requestNonPersonalizedAds=qepA?0:1;</script>
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6034042466543745" crossorigin="anonymous"></script>
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CYDV58698D"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-CYDV58698D');
@@ -60,8 +62,8 @@ document.addEventListener('submit',function(e){var f=e.target;if(f&&f.name==='co
 <article><h3>Recebe R$ 8 mil por mês</h3><dl><div><dt>Sobra no CPF</dt><dd>R$ 5.186</dd></div><div><dt>Sobra na empresa</dt><dd class="w">R$ 5.374</dd></div></dl><p class="r">Empresa: R$ 188 a mais</p></article>
 <article><h3>Recebe R$ 12 mil por mês</h3><dl><div><dt>Sobra no CPF</dt><dd>R$ 7.389</dd></div><div><dt>Sobra na empresa</dt><dd class="w">R$ 8.210</dd></div></dl><p class="r">Empresa: R$ 821 a mais</p></article>
 </div>
-<p class="sm"><b>Como a conta foi feita:</b> despesas do trabalho de 20% do que recebe. No CPF, INSS de 11% do salário mínimo, plano que não conta para a aposentadoria por tempo de contribuição. Na empresa, Simples com pró-labore de 28% e contador de R$ 300. CBS e IBS de 2027; INSS e Imposto de Renda pelas tabelas de 2026, porque as de 2027 ainda não saíram. Sem o ISS do autônomo e sem o custo de abrir a empresa. Com outros valores, a resposta muda. Por isso o guia vem com a planilha.</p>
-<div class="ss"><h3>E a sessão de R$ 200?</h3><p>Na saúde, a CBS e o IBS somam 4,2% em 2027. Se o preço não mudar, <b>R$ 8,06 de cada sessão de R$ 200</b> viram imposto novo a partir de 1º de março, para quem atende no CPF. INSS, Imposto de Renda e ISS são à parte.</p></div>
+<p class="sm"><b>Como a conta foi feita:</b> despesas do trabalho de 20% do que recebe. No CPF, INSS de 11% do salário mínimo, plano que não conta para a aposentadoria por tempo de contribuição. Na empresa, Simples com pró-labore de 28% e contador de R$ 300. CBS e IBS de 2027; INSS e Imposto de Renda pelas tabelas de 2026, porque as de 2027 ainda não saíram. Sem o ISS do autônomo e sem o custo de abrir a empresa. <b>Com INSS de 20% no CPF, a empresa deixa mais nas três faixas.</b> Com outros valores, a resposta também muda. Por isso o guia vem com a planilha.</p>
+<div class="ss"><h3>E a sessão de R$ 200?</h3><p>Na saúde, a CBS e o IBS somam 4,2% em 2027. Se o preço não mudar, <b>R$ 8,06 de cada sessão de R$ 200</b> viram imposto novo a partir de 1º de março de 2027, para quem atende no CPF. A data vem de um acordo no STF que o plenário ainda precisa confirmar. INSS, Imposto de Renda e ISS são à parte.</p></div>
 <p>O guia também tem tabelas para advocacia e para serviços sem desconto no imposto novo, como programação e design.</p></div></section>
 
 <section class="bd"><div class="in"><h2>O que você recebe</h2>
@@ -86,7 +88,7 @@ document.addEventListener('submit',function(e){var f=e.target;if(f&&f.name==='co
 (function(){var o="pagina-guia";try{var q=new URLSearchParams(location.search);if(q.get("utm_source")==="meta"){o="meta-"+(q.get("utm_content")||"x").replace(/[^a-z0-9-]/gi,"").slice(0,20);sessionStorage.setItem("qe_src",o);}else o=sessionStorage.getItem("qe_src")||o;}catch(e){}
 document.querySelectorAll('a[data-cta="compra-cnpj"]').forEach(function(a){var h=a.getAttribute("href");if(h.indexOf("http")===0)a.href=h+(h.indexOf("?")>-1?"&":"?")+"src="+o;});
 var fx=document.getElementById("fx"),t=[].slice.call(document.querySelectorAll("main .hot")),v={};
-if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){v[t.indexOf(e.target)]=e.isIntersecting;});var ck=document.querySelector(".qep-ck");fx.classList.toggle("on",!v[0]&&!v[1]&&!ck);});t.forEach(function(e){io.observe(e);});}})();
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){v[t.indexOf(e.target)]=e.isIntersecting;});var ck=document.querySelector(".qep-ck");fx.classList.toggle("on",!v[0]&&!v[1]&&!ck);});t.forEach(function(e){io.observe(e);});document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest(".qep-ck"))setTimeout(function(){fx.classList.toggle("on",!v[0]&&!v[1]&&!document.querySelector(".qep-ck"));},60);});}})();
 </script>
 <script>
 (function(){try{if(sessionStorage.getItem("qep_v"))return;sessionStorage.setItem("qep_v","1");}catch(e){}
