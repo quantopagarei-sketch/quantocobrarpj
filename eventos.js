@@ -7,7 +7,7 @@ try{fetch("https://abacus.jasoncameron.dev/hit/quantoeupago-br/"+key,{mode:"cors
 /* Anúncio do Meta (utm_source=meta, utm_content=op1|op2): m-visita1/2 = chegou pelo anúncio, m-ton1/2 = e clicou na Ton */
 var ad="";try{var q=new URLSearchParams(location.search);if(q.get("utm_source")==="meta"){ad=q.get("utm_content")==="op2"?"2":"1";sessionStorage.setItem("qe_ad",ad);hit("m-visita"+ad);}else ad=sessionStorage.getItem("qe_ad")||"";}catch(e){}
 var seg=(location.pathname.split("/")[1]||"").toLowerCase();
-var PAG={"split-payment":"split","mei-2027":"mei2027","mei-passou-do-limite":"meilimite","quanto-cobrar-por-hora":"hora","relatorio-mensal-mei":"relmei","clt-pj":"tabela"};
+var PAG={"split-payment":"split","mei-2027":"mei2027","mei-passou-do-limite":"meilimite","quanto-cobrar-por-hora":"hora","relatorio-mensal-mei":"relmei","clt-pj":"tabela","reforma-sem-susto":"reforma"};
 var SEC={"clt-mei":"cltpj","splitbox":"split","imposto":"imposto","super":"super"};
 function calcKey(el){if(!seg||seg==="impostos"){if(!el.closest)return"outra";if(el.closest("#calc"))return"imposto";var b=el.closest("section");if(b&&b.querySelector("#super"))return"super";var s=el.closest("section[id]");return SEC[s&&s.id]||"outra";}return PAG[seg]||"outra";}
 function noForm(el){var f=el.closest&&el.closest("form");return !(f&&(f.getAttribute("name")==="contador"||f.getAttribute("name")==="guia"));}
@@ -19,7 +19,7 @@ var vq=t.getAttribute("data-vq");if(vq){hit("k-vende-"+vq);return;}
 if(id==="pjshare"||id==="comp"||id==="gshare"||h.indexOf("wa.me")>-1||h.indexOf("whatsapp")>-1){hit("k-whatsapp");return;}
 if(h.indexOf("contabilidadeti.com.br")>-1){hit("k-contabti");return;}
 if(/\/\/(www\.)?ton\.com\.br/.test(h)){hit("k-ton");if(ad)hit("m-ton"+ad);return;}
-if(h.indexOf("hotmart")>-1){hit("k-produto");return;}
+if(h.indexOf("hotmart")>-1){hit(seg==="reforma-sem-susto"?"k-compra-reforma":"k-produto");return;}
 if(h.indexOf("/reforma-sem-susto/")>-1){if(seg!=="reforma-sem-susto")hit("k-reforma");return;}
 if(cta==="guia"||(h.indexOf("/guia-split-payment/")>-1&&h.indexOf(".pdf")<0)){hit("k-guia");return;}
 if(h.indexOf(".pdf")>-1){hit("k-pdf");return;}
