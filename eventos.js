@@ -27,3 +27,6 @@ if(cta||h==="#contador"||h.indexOf("/#contador")>-1||h.indexOf("#contador")>-1){
 if(/^https?:\/\//.test(h)&&h.indexOf("quantocobrarpj.com.br")<0){hit("k-externo");}},true);
 document.addEventListener("submit",function(e){var n=e.target&&e.target.getAttribute&&e.target.getAttribute("name");if(n==="contador"||n==="guia")hit("f-"+n);},true);
 })();
+/* Menu no celular: se o item da página atual ficou cortado, rola o menu até ele (home e /impostos/ têm script próprio). */
+(function(){function f(){var c=document.querySelector(".tabs div"),o=c&&c.querySelector("a.on:not(.rst)");if(!o)return;var x=o.getBoundingClientRect().right-c.getBoundingClientRect().right;if(x>0)c.scrollLeft+=x+12;}
+f();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f);})();
