@@ -20,7 +20,7 @@ if(id==="pjshare"||id==="comp"||id==="gshare"||h.indexOf("wa.me")>-1||h.indexOf(
 if(h.indexOf("contabilidadeti.com.br")>-1){hit("k-contabti");return;}
 if(/\/\/(www\.)?ton\.com\.br/.test(h)){hit("k-ton");if(ad)hit("m-ton"+ad);return;}
 if(h.indexOf("hotmart")>-1){hit("k-produto");return;}
-if(h.indexOf("/reforma-sem-susto/")>-1){hit("k-reforma");return;}
+if(h.indexOf("/reforma-sem-susto/")>-1){if(seg!=="reforma-sem-susto")hit("k-reforma");return;}
 if(cta==="guia"||(h.indexOf("/guia-split-payment/")>-1&&h.indexOf(".pdf")<0)){hit("k-guia");return;}
 if(h.indexOf(".pdf")>-1){hit("k-pdf");return;}
 if(cta||h==="#contador"||h.indexOf("/#contador")>-1||h.indexOf("#contador")>-1){hit("k-contador");return;}
