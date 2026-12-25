@@ -4,10 +4,11 @@
 var d=new Date(),p=function(n){return(n<10?"0":"")+n},dia=d.getFullYear()+p(d.getMonth()+1)+p(d.getDate());
 function hit(k){var key=k+"-"+dia;try{if(sessionStorage.getItem("qe_"+key))return;sessionStorage.setItem("qe_"+key,"1");}catch(e){}
 try{fetch("https://abacus.jasoncameron.dev/hit/quantoeupago-br/"+key,{mode:"cors",keepalive:true}).catch(function(){});}catch(e){}}
-/* Anúncio do Meta (utm_source=meta, utm_content=op1|op2): m-visita1/2 = chegou pelo anúncio, m-ton1/2 = e clicou na Ton */
-var ad="";try{var q=new URLSearchParams(location.search);if(q.get("utm_source")==="meta"){ad=q.get("utm_content")==="op2"?"2":"1";sessionStorage.setItem("qe_ad",ad);hit("m-visita"+ad);}else ad=sessionStorage.getItem("qe_ad")||"";}catch(e){}
+/* Anúncio do Meta (utm_source=meta). Campanha da Ton: m-visita1/2 = chegou, m-ton1/2 = clicou na Ton.
+   Campanha do guia (utm_campaign começa com cnpj): n-visita1/2/3 = chegou, n-compra1/2/3 = clicou em comprar. O número é o fim do utm_content (op1, op2, op3). */
+var ad="",cp="m";try{var q=new URLSearchParams(location.search);if(q.get("utm_source")==="meta"){cp=/^cnpj/.test(q.get("utm_campaign")||"")?"n":"m";ad=((q.get("utm_content")||"").match(/[123]$/)||["1"])[0];if(cp==="m"&&ad==="3")ad="1";sessionStorage.setItem("qe_ad",ad);sessionStorage.setItem("qe_cp",cp);hit(cp+"-visita"+ad);}else{ad=sessionStorage.getItem("qe_ad")||"";cp=sessionStorage.getItem("qe_cp")||"m";}}catch(e){}
 var seg=(location.pathname.split("/")[1]||"").toLowerCase();
-var PAG={"split-payment":"split","mei-2027":"mei2027","mei-passou-do-limite":"meilimite","quanto-cobrar-por-hora":"hora","relatorio-mensal-mei":"relmei","clt-pj":"tabela","reforma-sem-susto":"reforma"};
+var PAG={"split-payment":"split","mei-2027":"mei2027","mei-passou-do-limite":"meilimite","quanto-cobrar-por-hora":"hora","relatorio-mensal-mei":"relmei","clt-pj":"tabela","reforma-sem-susto":"reforma","autonomo-2027":"cnpj"};
 var SEC={"clt-mei":"cltpj","splitbox":"split","imposto":"imposto","super":"super"};
 function calcKey(el){if(!seg||seg==="impostos"){if(!el.closest)return"outra";if(el.closest("#calc"))return"imposto";var b=el.closest("section");if(b&&b.querySelector("#super"))return"super";var s=el.closest("section[id]");return SEC[s&&s.id]||"outra";}return PAG[seg]||"outra";}
 function noForm(el){var f=el.closest&&el.closest("form");return !(f&&(f.getAttribute("name")==="contador"||f.getAttribute("name")==="guia"));}
@@ -18,7 +19,8 @@ var id=t.id||"",h=(t.getAttribute("href")||"").toLowerCase(),cta=t.getAttribute(
 var vq=t.getAttribute("data-vq");if(vq){hit("k-vende-"+vq);return;}
 if(id==="pjshare"||id==="comp"||id==="gshare"||h.indexOf("wa.me")>-1||h.indexOf("whatsapp")>-1){hit("k-whatsapp");return;}
 if(h.indexOf("contabilidadeti.com.br")>-1){hit("k-contabti");return;}
-if(/\/\/(www\.)?ton\.com\.br/.test(h)){hit("k-ton");if(ad)hit("m-ton"+ad);return;}
+if(/\/\/(www\.)?ton\.com\.br/.test(h)){hit("k-ton");if(ad&&cp==="m")hit("m-ton"+ad);return;}
+if(cta==="compra-cnpj"){hit("k-compra-cnpj");if(ad&&cp==="n")hit("n-compra"+ad);return;}
 if(h.indexOf("hotmart")>-1){hit(seg==="reforma-sem-susto"?"k-compra-reforma":"k-produto");return;}
 if(h.indexOf("/reforma-sem-susto/")>-1){if(seg!=="reforma-sem-susto")hit("k-reforma");return;}
 if(cta==="guia"||(h.indexOf("/guia-split-payment/")>-1&&h.indexOf(".pdf")<0)){hit("k-guia");return;}
