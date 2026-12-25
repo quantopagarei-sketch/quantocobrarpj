@@ -48,12 +48,12 @@ Formato: consultas | intenção e quando | quem aparece e por que dá | página 
 **B4. duas fontes de renda vai pagar imposto 2027** (IR) — "dois empregos imposto 2027", "salário + pró-labore isenção de 5 mil soma?"
 - Descobrir se vai ter a pagar. Sobe em janeiro, pico mar–mai.
 - Investalk/BB, JB, Seu Crédito Digital, Diário do Rio: matérias, sem calculadora à vista.
-- Existente /ir-2027/calculadora/: H2 com a pergunta exata + botão que preenche dois salários de R$ 4 mil; FAQ salário + pró-labore. Status: exemplo no ar desde 30/11; H2 novo.
+- Existente /ir-2027/calculadora/: H2 com a pergunta exata + botão que preenche dois salários de R$ 4 mil; FAQ salário + pró-labore. Status: exemplo no ar desde 30/11; H2 #dois-empregos + botão publicados em 25/12.
 
 **B5. salário mínimo 2027 líquido** — "quanto fica com desconto", "por hora e por dia 2027", "pró-labore mínimo 2027"
 - Quanto cai na conta. Semana do decreto e começo de fevereiro (1º pagamento).
 - O número puro é de portais (InfoMoney, IstoÉ); no "líquido" aparecem páginas pequenas (Sou Brasília, Brasil Indicadores).
-- Existente /salario-minimo-2027/: no decreto, "oficial" no topo e nas outras páginas com o valor; na portaria (jan.), H2 "Tabela do INSS 2027". Status: publicada 27/11; 1.743 em 14/12.
+- Existente /salario-minimo-2027/: no decreto, "oficial" no topo e nas outras páginas com o valor; na portaria (jan.), H2 "Tabela do INSS 2027". Status: publicada 27/11; 1.743 em 14/12; "oficial (decreto de 23/12)" e hora R$ 8,30 (divisor 210, jornada de 42h) em 25/12. Falta: H2 "Tabela do INSS 2027" quando sair a portaria.
 
 **B6. das mei 2027 / onde gerar o das em 2027** — "app mei vai ser desativado", "boleto mei janeiro 2027", "quando vence o 1º das 2027"
 - Valor e onde emitir. Dez.–fev.
