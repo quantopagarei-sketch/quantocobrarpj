@@ -193,3 +193,12 @@ a.lk:not(.btn){display:flex;align-items:center;justify-content:center;min-height
 /* 25/12/2026: a margem de baixo da resposta vazava para fora do cartão; caixas verdes seguidas ficavam coladas. */
 details[open]{padding-bottom:16px!important}details[open]>*:last-child:not(summary){margin-bottom:0!important}
 .ctabox+.ctabox{margin-top:16px}
+
+/* 25/12/2026: destaque do Reforma Sem Susto (menu de todas as páginas e topo da home). */
+.tabs a.rst{color:#ffd166!important;font-weight:700!important}.tabs a.rst:hover,.tabs a.rst.on{color:#fff!important}
+.rss{margin-top:24px;background:#fff;color:var(--ink);border-radius:16px;padding:16px;max-width:640px;display:grid;grid-template-columns:64px 1fr;gap:10px 14px;align-items:center;border-left:5px solid #ffc53d;box-shadow:0 12px 30px -18px rgba(0,0,0,.5)}
+.rss img{width:64px;height:64px;border-radius:10px;display:block}.rss p{margin:0;max-width:none}
+.rss .rss-k{font-size:.88rem;font-weight:700;color:var(--accent2)}.rss .rss-t{font:800 1.16rem/1.25 var(--disp);color:var(--ink);margin:2px 0 0}.rss .rss-d{grid-column:1/-1;font-size:.98rem;line-height:1.45;color:var(--ink)}
+.rss .rss-b{grid-column:1/-1;display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:999px;background:#ffc53d;color:#1b1400;font-weight:700;text-decoration:none;padding:0 18px}.rss .rss-b:hover{filter:brightness(.95)}
+.rss+.ton-strip{margin-top:14px}
+@media(min-width:760px){.rss{grid-template-columns:104px 1fr}.rss img{width:104px;height:104px;grid-row:1/3}.rss .rss-d{grid-column:2}}
