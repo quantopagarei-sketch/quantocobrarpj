@@ -169,6 +169,7 @@ table.tb{width:100%;border-collapse:collapse;margin-top:20px;font-size:.95rem;ba
 <div class="row"><span>Receita do ano que conta</span><b id="ar1"></b></div>
 <div class="row" id="alw"><span>Limite do nanoempreendedor em 2027</span><b>R$ 55.000</b></div>
 <div class="status" id="ast"></div>
+<p class="sm" id="agui" hidden>Ficar no CPF ou abrir empresa? <a href="#guia">Veja o guia com as contas prontas</a> (R$ 27,90).</p>
 <h3 style="margin:18px 0 4px;font-size:1rem">Quanto custa por mês (valores de 2026)</h3>
 <div class="row" id="a11w"><span>INSS como autônomo, plano simplificado (11% do mínimo, só para quem não presta serviço a empresas)</span><b>R$ 178,31</b></div>
 <div class="row" id="a20w"><span>INSS como autônomo, plano normal (20% do que recebe de pessoas, até o teto)</span><b id="a20"></b></div>
@@ -243,6 +244,18 @@ table.tb{width:100%;border-collapse:collapse;margin-top:20px;font-size:.95rem;ba
 <h3 id="mei">Quem não pode ser MEI</h3>
 <p>O MEI tem limite de R$ 81 mil em 2026 e R$ 110 mil em 2027, aceita só as ocupações da lista oficial e não serve para profissões regulamentadas com conselho, como advogado, médico, engenheiro e psicólogo. Para essas, a escolha fica entre seguir no CPF (com CNPJ técnico, qualquer que seja o faturamento) ou abrir uma empresa no Simples Nacional. Veja o <a href="/mei-2027/">novo limite do MEI 2027</a> e, se você vai abrir em breve, <a href="/voltar-a-ser-mei-2027/">o prazo de janeiro para virar MEI</a>.</p>
 </div></section>
+<section class="band" id="guia"><div class="in">
+<style>.gv{display:grid;gap:26px;align-items:start}@media(min-width:860px){.gv{grid-template-columns:300px 1fr;gap:44px}}.gv .cp{width:100%;max-width:300px;height:auto;border-radius:18px;display:block}.gpg{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:520px;margin:16px 0}.gpg img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:8px}.gv .pv{font:800 2rem/1.1 var(--disp);margin:14px 0 2px}.gv .btn{width:auto;margin-top:12px}</style>
+<div class="gv"><img class="cp" src="/autonomo-2027/guia/capa.jpg" width="640" height="640" loading="lazy" alt="Capa do guia CNPJ Técnico Sem Susto">
+<div><h2 style="margin-top:0">Vai ficar no CPF ou abrir empresa?</h2>
+<p class="lead">O cadastro você faz de graça com esta página. O guia CNPJ Técnico Sem Susto ajuda na decisão seguinte, que mexe no que sobra por mês.</p>
+<ul class="ticks"><li>As contas prontas de uma psicóloga, um advogado e uma programadora, no CPF e na empresa.</li><li>Tabelas de R$ 3 mil a R$ 20 mil por mês, que mostram quando cada caminho deixa mais dinheiro.</li><li>Planilha para pôr os seus números e ver a sua resposta.</li><li>Mensagens prontas para clientes, prefeitura e contador, e um plano semana a semana até março.</li></ul>
+<div class="gpg"><a href="/autonomo-2027/guia/pagina-06-g.jpg" target="_blank"><img src="/autonomo-2027/guia/pagina-06.jpg" width="440" height="622" loading="lazy" alt="Página do guia com a conta da psicóloga"></a><a href="/autonomo-2027/guia/pagina-08-g.jpg" target="_blank"><img src="/autonomo-2027/guia/pagina-08.jpg" width="440" height="622" loading="lazy" alt="Página do guia com a folha para fazer a conta"></a><a href="/autonomo-2027/guia/pagina-09-g.jpg" target="_blank"><img src="/autonomo-2027/guia/pagina-09.jpg" width="440" height="622" loading="lazy" alt="Página do guia com as tabelas por faixa de renda"></a></div>
+<p class="sm">Toque em uma página para ampliar. PDF de 14 páginas e planilha para Excel ou Google Planilhas.</p>
+<p class="pv">R$ 27,90</p><p class="sm">Pagamento único, à vista. No cartão, dá para parcelar com acréscimo. 7 dias para pedir o dinheiro de volta.</p>
+<a class="btn" href="LINK_HOTMART" target="_blank" rel="noopener" data-cta="compra-cnpj">Quero o guia e a planilha</a>
+<p class="sm" style="margin-top:14px"><b>Não serve para</b> MEI, comércio, produtor rural, caminhoneiro, aluguel de imóveis nem empresa com funcionário ou sócio. É informação geral, sem revisão de um contador. Venda e entrega pela Hotmart; na tela de pagamento, o autor aparece como “Herói das Matrículas”, outro projeto do mesmo responsável.</p>
+</div></div></div></section>
 <section class="band"><div class="in prose">
 <h2 id="acima">Passei do limite do nanoempreendedor: e agora?</h2>
 <p>Quem fatura R$ 55 mil ou mais por ano (no trabalho por aplicativo, contam 25% do valor bruto) e não é MEI vira contribuinte da CBS e do IBS em 2027. Na prática, isso significa três coisas:</p>
@@ -284,7 +297,8 @@ table.tb{width:100%;border-collapse:collapse;margin-top:20px;font-size:.95rem;ba
 (function(){var $=function(i){return document.getElementById(i)},s=$('as'),ri=$('ar'),ap=$('aa'),pr=$('ap');if(!s||!ri)return;
 var f=function(n){return n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'})};
 function st(c,t){var e=$('ast');e.className='status '+c;e.textContent=t;}
-function go(){var m=parseFloat(String(ri.value).replace(',','.')),mei=s.value==='mei';$('aaw').style.display=$('apw').style.display=mei?'none':'';if(!(m>=0)){$('ao1').textContent='Digite um valor';$('ao2').textContent='Quanto você recebe por mês, em média';$('ar1').textContent='–';$('a20').textContent='–';st('warn','Informe um valor a partir de zero para ver o resultado.');return;}var ano=m*12,app=ap.checked&&!mei,reg=pr.checked&&!mei,ref=app?ano*0.25:ano;
+function go(){calc();$('agui').hidden=$('ao1').textContent.indexOf('Precisa')!==0;}
+function calc(){var m=parseFloat(String(ri.value).replace(',','.')),mei=s.value==='mei';$('aaw').style.display=$('apw').style.display=mei?'none':'';if(!(m>=0)){$('ao1').textContent='Digite um valor';$('ao2').textContent='Quanto você recebe por mês, em média';$('ar1').textContent='–';$('a20').textContent='–';st('warn','Informe um valor a partir de zero para ver o resultado.');return;}var ano=m*12,app=ap.checked&&!mei,reg=pr.checked&&!mei,ref=app?ano*0.25:ano;
 $('ar1').textContent=f(ref)+(app?' (25% do bruto)':'');
 var b=Math.min(Math.max(m,1621),8475.55);$('a20').textContent=f(b*0.2);$('a20w').style.display=(app||mei)?'none':'';$('ainss').style.display=$('a11w').style.display=$('alw').style.display=mei?'none':'';
 $('ameiw').style.display=(reg||ano>110000)?'none':'';
