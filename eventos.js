@@ -5,8 +5,8 @@ var d=new Date(),p=function(n){return(n<10?"0":"")+n},dia=d.getFullYear()+p(d.ge
 function hit(k){var key=k+"-"+dia;try{if(sessionStorage.getItem("qe_"+key))return;sessionStorage.setItem("qe_"+key,"1");}catch(e){}
 try{fetch("https://abacus.jasoncameron.dev/hit/quantoeupago-br/"+key,{mode:"cors",keepalive:true}).catch(function(){});}catch(e){}}
 /* Anúncio do Meta (utm_source=meta). Campanha da Ton: m-visita1/2 = chegou, m-ton1/2 = clicou na Ton.
-   Campanha do guia (utm_campaign começa com cnpj): n-visita1/2/3 = chegou, n-compra1/2/3 = clicou em comprar. O número é o fim do utm_content (op1, op2, op3). */
-var ad="",cp="m";try{var q=new URLSearchParams(location.search);if(q.get("utm_source")==="meta"){cp=/^cnpj/.test(q.get("utm_campaign")||"")?"n":"m";ad=((q.get("utm_content")||"").match(/[123]$/)||["1"])[0];if(cp==="m"&&ad==="3")ad="1";sessionStorage.setItem("qe_ad",ad);sessionStorage.setItem("qe_cp",cp);hit(cp+"-visita"+ad);}else{ad=sessionStorage.getItem("qe_ad")||"";cp=sessionStorage.getItem("qe_cp")||"m";}}catch(e){}
+   Campanha do guia (utm_campaign começa com cnpj): n-visita1/2/3/4 = chegou, n-compra1/2/3/4 = clicou em comprar. O número é o fim do utm_content (op1 a op4). */
+var ad="",cp="m";try{var q=new URLSearchParams(location.search);if(q.get("utm_source")==="meta"){cp=/^cnpj/.test(q.get("utm_campaign")||"")?"n":"m";ad=((q.get("utm_content")||"").match(/[1-4]$/)||["1"])[0];if(cp==="m"&&ad>"2")ad="1";sessionStorage.setItem("qe_ad",ad);sessionStorage.setItem("qe_cp",cp);hit(cp+"-visita"+ad);}else{ad=sessionStorage.getItem("qe_ad")||"";cp=sessionStorage.getItem("qe_cp")||"m";}}catch(e){}
 var seg=(location.pathname.split("/")[1]||"").toLowerCase();
 var PAG={"split-payment":"split","mei-2027":"mei2027","mei-passou-do-limite":"meilimite","quanto-cobrar-por-hora":"hora","relatorio-mensal-mei":"relmei","clt-pj":"tabela","reforma-sem-susto":"reforma","autonomo-2027":"cnpj"};
 var SEC={"clt-mei":"cltpj","splitbox":"split","imposto":"imposto","super":"super"};

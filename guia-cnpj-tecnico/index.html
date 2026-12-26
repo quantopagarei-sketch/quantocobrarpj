@@ -26,7 +26,7 @@ document.addEventListener('submit',function(e){var f=e.target;if(f&&f.name==='co
 .hot{display:block!important;width:100%!important;max-width:420px;text-align:center;text-decoration:none;font-size:1.08rem!important;padding:16px 18px!important;border-radius:999px!important}
 .vh .hot,.fx .hot,.fim .hot{background:#ffc53d!important;color:#10241b!important;border-color:#ffc53d!important}
 .pr{font:800 2.1rem/1 var(--disp);color:#fff;margin:18px 0 12px!important}.pr small{font:500 .95rem/1.3 var(--txt);color:#b5cdbf;margin-left:8px}.vh .mn{font-size:.92rem;color:#b5cdbf;margin-top:12px}
-.fa{max-width:420px;margin:4px 0 26px}.fr a{color:#0b6b43}.fr .i20{font-weight:700;font-size:.95rem;line-height:1.4;margin-top:4px}#conta{scroll-margin-top:20px}.fb{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.fb button{min-height:54px;margin:0;padding:8px 4px;border:2px solid #8fe0b4;border-radius:14px;background:transparent;color:#fff;font:700 1.05rem/1.2 var(--txt);cursor:pointer;white-space:nowrap;width:auto;box-shadow:none}.fb button[aria-pressed="true"]{background:#8fe0b4;color:#10241b}.fr:not(:empty){display:grid;gap:4px;margin-top:12px;padding:14px 16px;border-radius:14px;background:#fff;color:#10241b}.fr .ft1{font-size:1.15rem;line-height:1.3;margin-bottom:4px}.fr small{font-size:.85rem;line-height:1.45;color:#44564d;margin-top:6px}
+.ck.l4{margin:4px 0 14px}.ck.l4 li{color:#fff;font-weight:600;margin:7px 0;line-height:1.35}.ck.l4 li:before{border-color:#ffc53d;top:5px}@media(max-width:359px){.ck.l4 li{font-size:.92rem;margin:4px 0}}.fa{max-width:420px;margin:4px 0 26px}.fr a{color:#0b6b43}.fr .i20{font-weight:700;font-size:.95rem;line-height:1.4;margin-top:4px}#conta{scroll-margin-top:20px}.fb{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.fb button{min-height:54px;margin:0;padding:8px 4px;border:2px solid #8fe0b4;border-radius:14px;background:transparent;color:#fff;font:700 1.05rem/1.2 var(--txt);cursor:pointer;white-space:nowrap;width:auto;box-shadow:none}.fb button[aria-pressed="true"]{background:#8fe0b4;color:#10241b}.fr:not(:empty){display:grid;gap:4px;margin-top:12px;padding:14px 16px;border-radius:14px;background:#fff;color:#10241b}.fr .ft1{font-size:1.15rem;line-height:1.3;margin-bottom:4px}.fr small{font-size:.85rem;line-height:1.45;color:#44564d;margin-top:6px}
 .bd{padding:44px 0}.bd.alt{background:var(--paper)}.bd h2{margin:0 0 12px}.bd p{max-width:38em}
 .cmp{display:grid;gap:12px;margin:20px 0}@media(min-width:760px){.cmp{grid-template-columns:repeat(3,1fr)}}
 .cmp article{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}.cmp h3{margin:0 0 4px}.cmp p{margin:0 0 12px;font-size:.95rem;color:var(--mute)}
@@ -52,15 +52,19 @@ document.addEventListener('submit',function(e){var f=e.target;if(f&&f.name==='co
 <h1 id="vt">CPF ou empresa em 2027? Faça a conta antes de decidir</h1>
 <p id="vp">Para psicólogos, nutricionistas, fisioterapeutas, dentistas e outros profissionais que atendem por conta própria no CPF. O guia e a planilha mostram quanto sobra por mês em cada caminho, já com os impostos novos.</p>
 <script>
-/* op2 (sessão de R$ 200) vê o topo da sessão; op3 (vídeo) vê a escolha da faixa, com a conta na 1ª tela. Os outros veem o texto padrão. */
+/* op2 (sessão de R$ 200) vê o topo da sessão; op3 (vídeo) vê a escolha da faixa, com a conta na 1ª tela; op4 (CNPJ técnico) vê o prazo e a lista do guia. Os outros veem o texto padrão. */
 (function(){try{var q=new URLSearchParams(location.search),c=q.get("utm_source")==="meta"?q.get("utm_content"):sessionStorage.getItem("qe_topo");if(q.get("utm_source")==="meta")sessionStorage.setItem("qe_topo",c||"");if(c==="op3"){window.QE_TOPO="op3";
 document.getElementById("vt").textContent="Ficar no CPF ou abrir empresa? Veja onde sobra mais";
 document.getElementById("vp").textContent="É psicólogo, dentista, fisioterapeuta ou nutricionista e atende no CPF? Toque em quanto você recebe por mês, antes dos descontos:";return;}
+if(c==="op4"){window.QE_TOPO="op4";
+document.getElementById("vt").textContent="CNPJ técnico: o que fazer até 28 de fevereiro";
+document.getElementById("vp").textContent="Guia e planilha para psicólogos, nutricionistas, fisioterapeutas, dentistas e outros que atendem no CPF.";return;}
 if(c!=="op2")return;
 window.QE_TOPO="op2";
 document.getElementById("vt").textContent="De cada sessão de R$\u00a0200, R$\u00a08 viram imposto novo. E no mês, quanto sobra?";
 document.getElementById("vp").textContent="Vale para psicólogos, fisioterapeutas, nutricionistas e dentistas que atendem no CPF, a partir de 1º de março de 2027, se o preço não mudar. O guia e a planilha mostram onde sobra mais: no CPF ou na empresa.";}catch(e){}})();
 </script>
+<div id="l4" hidden><ul class="ck l4"><li>Quem precisa e quem está dispensado</li><li>Passo a passo da inscrição</li><li>Quanto o imposto novo tira de você</li><li>CPF ou empresa: onde sobra mais</li></ul></div><script>if(window.QE_TOPO==="op4")document.getElementById("l4").hidden=false;</script>
 <div class="fa" id="fa" hidden><div class="fb" role="group" aria-label="Quanto você recebe por mês"><button type="button" data-f="0">R$ 5 mil</button><button type="button" data-f="1">R$ 8 mil</button><button type="button" data-f="2">R$ 12 mil</button></div><div class="fr" id="fr" role="status"></div></div>
 <script>
 /* Mesmos valores da tabela "Na saúde, a resposta muda com o valor". Mudou lá, mudar aqui. */
@@ -71,6 +75,7 @@ try{window.clarity&&clarity("event","faixa-"+x.getAttribute("data-f"));}catch(e)
 </script>
 <p class="pr">R$ 27,90<small>pagamento único</small></p>
 <a class="btn hot" href="https://pay.hotmart.com/Y109185977P" data-cta="compra-cnpj">Quero o guia e a planilha</a>
+<p class="mn" id="m4" hidden>A inscrição é grátis no site da Receita. Este guia é de um site independente, sem ligação com o governo. A Receita avisou que quem se regulariza até 28/02/2027 evita penalidades. Vai emitir nota em janeiro? Pergunte antes à prefeitura: algumas já podem pedir o CNPJ.</p><script>if(window.QE_TOPO==="op4")document.getElementById("m4").hidden=false;</script>
 <p class="mn">Pix ou cartão, pela Hotmart. Parcelado tem acréscimo. 7 dias para pedir o dinheiro de volta. Na tela de pagamento, o autor aparece como “Guia Certo”, o nome da nossa conta na Hotmart.</p>
 </div><img class="cp" src="/autonomo-2027/guia/capa.jpg" width="640" height="640" alt="Capa do guia CNPJ Técnico Sem Susto"></div></section>
 
@@ -89,14 +94,14 @@ try{window.clarity&&clarity("event","faixa-"+x.getAttribute("data-f"));}catch(e)
 <p>O guia também tem tabelas para advocacia e para serviços sem desconto no imposto novo, como programação e design.</p></div></section>
 
 <section class="bd"><div class="in"><h2>O que você recebe</h2>
-<ul class="ck"><li><b>Guia de 14 páginas em PDF.</b> Mostra o que cada caminho cobra, com as contas prontas de uma psicóloga, um advogado e uma programadora, e tabelas de R$ 3 mil a R$ 20 mil por mês.</li><li><b>Planilha para a sua conta.</b> Você põe o que recebe, o que gasta e como paga o INSS. Ela mostra a sobra no CPF e na empresa. Abre no Excel e no Google Planilhas.</li><li><b>Mensagens prontas</b> para avisar o cliente, perguntar à prefeitura e pedir a análise a um contador.</li><li><b>Plano semana a semana</b> até março, com o prazo de 28 de fevereiro que a Receita deu para se regularizar.</li></ul>
+<ul class="ck"><li><b>Guia de 14 páginas em PDF.</b> Mostra quem precisa do CNPJ técnico, o passo a passo da inscrição e o que cada caminho cobra, com as contas prontas de uma psicóloga, um advogado e uma programadora, e tabelas de R$ 3 mil a R$ 20 mil por mês.</li><li><b>Planilha para a sua conta.</b> Você põe o que recebe, o que gasta e como paga o INSS. Ela mostra a sobra no CPF e na empresa. Abre no Excel e no Google Planilhas.</li><li><b>Mensagens prontas</b> para avisar o cliente, perguntar à prefeitura e pedir a análise a um contador.</li><li><b>Plano semana a semana</b> até março, com o prazo de 28 de fevereiro que a Receita deu para se regularizar.</li></ul>
 <div class="pg"><a href="/autonomo-2027/guia/pagina-06-g.jpg" target="_blank"><img src="/autonomo-2027/guia/pagina-06.jpg" width="440" height="622" loading="lazy" alt="Página do guia com a conta da psicóloga"></a><a href="/autonomo-2027/guia/pagina-08-g.jpg" target="_blank"><img src="/autonomo-2027/guia/pagina-08.jpg" width="440" height="622" loading="lazy" alt="Página do guia com a folha para fazer a conta"></a><a href="/autonomo-2027/guia/pagina-09-g.jpg" target="_blank"><img src="/autonomo-2027/guia/pagina-09.jpg" width="440" height="622" loading="lazy" alt="Página do guia com as tabelas por faixa de renda"></a></div>
 <p class="sm">Toque em uma página para ampliar.</p></div></section>
 
 <section class="bd alt"><div class="in"><h2>Veja se serve para você</h2><div class="two"><div><h3>Serve se você</h3><ul class="ck"><li>trabalha por conta própria e recebe no CPF;</li><li>presta serviço só para pessoas ou só para empresas;</li><li>quer chegar ao contador sabendo o que perguntar.</li></ul></div><div><h3>Não serve se você</h3><ul class="ck no"><li>é MEI, tem comércio, é produtor rural ou caminhoneiro;</li><li>vive de aluguel de imóveis;</li><li>tem funcionário ou sócio;</li><li>recebe de pacientes e também de convênio, clínica ou empresa.</li></ul></div></div></div></section>
 
 <section class="bd qa"><div class="in"><h2>Antes de comprar</h2>
-<details><summary>Preciso pagar para fazer o CNPJ técnico?</summary><p>Não. A inscrição é grátis no site da Receita, e o <a href="/autonomo-2027/">passo a passo completo está aberto no nosso site</a>. O guia pago ajuda na decisão entre CPF e empresa.</p></details>
+<details><summary>Preciso pagar para fazer o CNPJ técnico?</summary><p>Não. A inscrição é grátis no site da Receita, e o <a href="/autonomo-2027/">passo a passo completo está aberto no nosso site</a>. O guia pago junta esse passo a passo com as contas de CPF e empresa, a planilha, as mensagens prontas e o plano até março.</p></details>
 <details><summary>Um contador revisou o material?</summary><p>Não. É informação geral, feita com base em leis e avisos oficiais publicados até 25/12/2026. Antes de abrir ou fechar empresa, confirme o seu caso com um contador.</p></details>
 <details><summary>Vocês têm ligação com a Receita?</summary><p>Não. O Quanto Eu Pago é um site independente de calculadoras, sem vínculo com o governo.</p></details>
 <details><summary>Como recebo?</summary><p>Pela Hotmart, no e-mail que você usar na compra, depois que o pagamento for aprovado. Na tela de pagamento, o autor aparece como “Guia Certo”, o nome da nossa conta na Hotmart.</p></details>
@@ -117,7 +122,7 @@ if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es
 var d=new Date(),p=function(n){return(n<10?"0":"")+n},k="v-"+d.getFullYear()+p(d.getMonth()+1)+p(d.getDate());
 ["visitas-total",k].forEach(function(c){try{fetch("https://abacus.jasoncameron.dev/hit/quantoeupago-br/"+c,{mode:"cors"}).catch(function(){});}catch(e){}});})();
 </script>
-<script src="/eventos.js?v=20261225c" defer></script>
+<script src="/eventos.js?v=20261226" defer></script>
 <script>window.QEP_PIXEL="996023966611333"</script>
 <script src="/consent.js?v=20261225" defer></script>
 </body>
