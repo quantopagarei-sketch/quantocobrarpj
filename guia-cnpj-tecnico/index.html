@@ -26,6 +26,7 @@ document.addEventListener('submit',function(e){var f=e.target;if(f&&f.name==='co
 .hot{display:block!important;width:100%!important;max-width:420px;text-align:center;text-decoration:none;font-size:1.08rem!important;padding:16px 18px!important;border-radius:999px!important}
 .vh .hot,.fx .hot,.fim .hot{background:#ffc53d!important;color:#10241b!important;border-color:#ffc53d!important}
 .pr{font:800 2.1rem/1 var(--disp);color:#fff;margin:18px 0 12px!important}.pr small{font:500 .95rem/1.3 var(--txt);color:#b5cdbf;margin-left:8px}.vh .mn{font-size:.92rem;color:#b5cdbf;margin-top:12px}
+.fa{max-width:420px;margin:4px 0 26px}.fr a{color:#0b6b43}.fr .i20{font-weight:700;font-size:.95rem;line-height:1.4;margin-top:4px}#conta{scroll-margin-top:20px}.fb{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.fb button{min-height:54px;margin:0;padding:8px 4px;border:2px solid #8fe0b4;border-radius:14px;background:transparent;color:#fff;font:700 1.05rem/1.2 var(--txt);cursor:pointer;white-space:nowrap;width:auto;box-shadow:none}.fb button[aria-pressed="true"]{background:#8fe0b4;color:#10241b}.fr:not(:empty){display:grid;gap:4px;margin-top:12px;padding:14px 16px;border-radius:14px;background:#fff;color:#10241b}.fr .ft1{font-size:1.15rem;line-height:1.3;margin-bottom:4px}.fr small{font-size:.85rem;line-height:1.45;color:#44564d;margin-top:6px}
 .bd{padding:44px 0}.bd.alt{background:var(--paper)}.bd h2{margin:0 0 12px}.bd p{max-width:38em}
 .cmp{display:grid;gap:12px;margin:20px 0}@media(min-width:760px){.cmp{grid-template-columns:repeat(3,1fr)}}
 .cmp article{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}.cmp h3{margin:0 0 4px}.cmp p{margin:0 0 12px;font-size:.95rem;color:var(--mute)}
@@ -51,11 +52,22 @@ document.addEventListener('submit',function(e){var f=e.target;if(f&&f.name==='co
 <h1 id="vt">CPF ou empresa em 2027? Faça a conta antes de decidir</h1>
 <p id="vp">Para psicólogos, nutricionistas, fisioterapeutas, dentistas e outros profissionais que atendem por conta própria no CPF. O guia e a planilha mostram quanto sobra por mês em cada caminho, já com os impostos novos.</p>
 <script>
-/* Quem vem do anúncio op2 (sessão de R$ 200) vê o topo falando da sessão. Os outros veem o texto padrão. */
-(function(){try{var q=new URLSearchParams(location.search),c=q.get("utm_source")==="meta"?q.get("utm_content"):sessionStorage.getItem("qe_topo");if(q.get("utm_source")==="meta")sessionStorage.setItem("qe_topo",c||"");if(c!=="op2")return;
+/* op2 (sessão de R$ 200) vê o topo da sessão; op3 (vídeo) vê a escolha da faixa, com a conta na 1ª tela. Os outros veem o texto padrão. */
+(function(){try{var q=new URLSearchParams(location.search),c=q.get("utm_source")==="meta"?q.get("utm_content"):sessionStorage.getItem("qe_topo");if(q.get("utm_source")==="meta")sessionStorage.setItem("qe_topo",c||"");if(c==="op3"){window.QE_TOPO="op3";
+document.getElementById("vt").textContent="Ficar no CPF ou abrir empresa? Veja onde sobra mais";
+document.getElementById("vp").textContent="É psicólogo, dentista, fisioterapeuta ou nutricionista e atende no CPF? Toque em quanto você recebe por mês, antes dos descontos:";return;}
+if(c!=="op2")return;
 window.QE_TOPO="op2";
 document.getElementById("vt").textContent="De cada sessão de R$\u00a0200, R$\u00a08 viram imposto novo. E no mês, quanto sobra?";
 document.getElementById("vp").textContent="Vale para psicólogos, fisioterapeutas, nutricionistas e dentistas que atendem no CPF, a partir de 1º de março de 2027, se o preço não mudar. O guia e a planilha mostram onde sobra mais: no CPF ou na empresa.";}catch(e){}})();
+</script>
+<div class="fa" id="fa" hidden><div class="fb" role="group" aria-label="Quanto você recebe por mês"><button type="button" data-f="0">R$ 5 mil</button><button type="button" data-f="1">R$ 8 mil</button><button type="button" data-f="2">R$ 12 mil</button></div><div class="fr" id="fr" role="status"></div></div>
+<script>
+/* Mesmos valores da tabela "Na saúde, a resposta muda com o valor". Mudou lá, mudar aqui. */
+(function(){if(window.QE_TOPO!=="op3")return;var a=document.getElementById("fa"),r=document.getElementById("fr"),N="\u00a0",D=[["R$ 5 mil","3.620","3.222","Neste exemplo, no CPF sobram R$ 398 a mais por mês","Paga INSS de 20% no CPF? A resposta muda: na empresa sobram R$ 383 a mais."],["R$ 8 mil","5.186","5.374","Neste exemplo, na empresa sobram R$ 188 a mais por mês","Paga INSS de 20% no CPF? A diferença a favor da empresa sobe para R$ 1.178."],["R$ 12 mil","7.389","8.210","Neste exemplo, na empresa sobram R$ 821 a mais por mês","Paga INSS de 20% no CPF? A diferença a favor da empresa sobe para R$ 1.921."]],b=[].slice.call(a.querySelectorAll("button"));a.hidden=false;function nb(s){return s.replace(/R\$ /g,"R$"+N).replace(/(\d) mil/g,"$1"+N+"mil").replace("por mês","por"+N+"mês");}
+b.forEach(function(x){x.textContent=nb(x.textContent);x.setAttribute("aria-pressed","false");x.addEventListener("click",function(){var d=D[+x.getAttribute("data-f")];b.forEach(function(y){y.setAttribute("aria-pressed",y===x?"true":"false");});
+r.innerHTML="<b class=\"ft1\">"+nb(d[3])+"</b><span>Sobra no CPF: <b>"+nb("R$ "+d[1])+"</b></span><span>Sobra na empresa: <b>"+nb("R$ "+d[2])+"</b></span><span class=\"i20\">"+nb(d[4])+"</span><small>"+nb("Só pacientes, despesas de 20%, INSS de 11% do salário mínimo no CPF e contador de R$ 300 na empresa. Impostos novos de 2027; INSS e Imposto de Renda de 2026. Sem ISS e sem o custo de abrir a empresa.")+" <a href=\"#conta\">Como a conta foi feita</a></small><small><b>Outros valores? A planilha refaz a conta.</b> Ela não serve para quem recebe de pacientes e também de convênio, clínica ou empresa.</small>";
+try{window.clarity&&clarity("event","faixa-"+x.getAttribute("data-f"));}catch(e){}});});})();
 </script>
 <p class="pr">R$ 27,90<small>pagamento único</small></p>
 <a class="btn hot" href="https://pay.hotmart.com/Y109185977P" data-cta="compra-cnpj">Quero o guia e a planilha</a>
@@ -69,7 +81,7 @@ document.getElementById("vp").textContent="Vale para psicólogos, fisioterapeuta
 <article><h3>Recebe R$ 8 mil por mês</h3><dl><div><dt>Sobra no CPF</dt><dd>R$ 5.186</dd></div><div><dt>Sobra na empresa</dt><dd class="w">R$ 5.374</dd></div></dl><p class="r">Empresa: R$ 188 a mais</p></article>
 <article><h3>Recebe R$ 12 mil por mês</h3><dl><div><dt>Sobra no CPF</dt><dd>R$ 7.389</dd></div><div><dt>Sobra na empresa</dt><dd class="w">R$ 8.210</dd></div></dl><p class="r">Empresa: R$ 821 a mais</p></article>
 </div>
-<p class="sm"><b>Como a conta foi feita:</b> despesas do trabalho de 20% do que recebe. No CPF, INSS de 11% do salário mínimo, plano que não conta para a aposentadoria por tempo de contribuição. Na empresa, Simples com pró-labore de 28% e contador de R$ 300. CBS e IBS de 2027; INSS e Imposto de Renda pelas tabelas de 2026, porque as de 2027 ainda não saíram. Sem o ISS do autônomo e sem o custo de abrir a empresa. <b>Com INSS de 20% no CPF, a empresa deixa mais nas três faixas.</b> Com outros valores, a resposta também muda. Por isso o guia vem com a planilha.</p>
+<p class="sm" id="conta"><b>Como a conta foi feita:</b> despesas do trabalho de 20% do que recebe. No CPF, INSS de 11% do salário mínimo, plano que não conta para a aposentadoria por tempo de contribuição. Na empresa, Simples com pró-labore de 28% e contador de R$ 300. CBS e IBS de 2027; INSS e Imposto de Renda pelas tabelas de 2026, porque as de 2027 ainda não saíram. Sem o ISS do autônomo e sem o custo de abrir a empresa. <b>Com INSS de 20% no CPF, a empresa deixa mais nas três faixas.</b> Com outros valores, a resposta também muda. Por isso o guia vem com a planilha.</p>
 <div class="ss" id="ses"><h3>E a sessão de R$ 200?</h3><p>Na saúde, a CBS e o IBS somam 4,2% em 2027. Se o preço não mudar, <b>R$&nbsp;8,06 de cada sessão de R$&nbsp;200</b> viram imposto novo a partir de 1º de março de 2027, para quem atende no CPF. A conta: R$&nbsp;200 ÷ 1,042 = R$&nbsp;191,94 para você, e o resto é imposto. A data vem de um acordo no STF que o plenário ainda precisa confirmar. INSS, Imposto de Renda e ISS são à parte.</p></div>
 <script>
 (function(){if(window.QE_TOPO!=="op2")return;var s=document.getElementById("ses"),h=document.getElementById("h2s");if(!s||!h)return;s.querySelector("h3").textContent="A conta da sessão de R$\u00a0200";s.style.margin="0 0 28px";h.parentNode.insertBefore(s,h);})();
@@ -97,8 +109,8 @@ document.getElementById("vp").textContent="Vale para psicólogos, fisioterapeuta
 <script>
 (function(){var o="pagina-guia";try{var q=new URLSearchParams(location.search);if(q.get("utm_source")==="meta"){o="meta-"+(q.get("utm_content")||"x").replace(/[^a-z0-9-]/gi,"").slice(0,20);sessionStorage.setItem("qe_src",o);}else o=sessionStorage.getItem("qe_src")||o;}catch(e){}
 document.querySelectorAll('a[data-cta="compra-cnpj"]').forEach(function(a){var h=a.getAttribute("href");if(h.indexOf("http")===0)a.href=h+(h.indexOf("?")>-1?"&":"?")+"src="+o;});
-var fx=document.getElementById("fx"),t=[].slice.call(document.querySelectorAll("main .hot")),v={};
-if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){v[t.indexOf(e.target)]=e.isIntersecting;});var ck=document.querySelector(".qep-ck");fx.classList.toggle("on",!v[0]&&!v[1]&&!ck);});t.forEach(function(e){io.observe(e);});document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest(".qep-ck"))setTimeout(function(){fx.classList.toggle("on",!v[0]&&!v[1]&&!document.querySelector(".qep-ck"));},60);});}})();
+var fx=document.getElementById("fx"),t=[].slice.call(document.querySelectorAll("main .hot")).concat(document.getElementById("fr")),v={};
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){v[t.indexOf(e.target)]=e.isIntersecting;});var ck=document.querySelector(".qep-ck");fx.classList.toggle("on",!v[0]&&!v[1]&&!v[2]&&!ck);});t.forEach(function(e){io.observe(e);});document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest(".qep-ck"))setTimeout(function(){fx.classList.toggle("on",!v[0]&&!v[1]&&!v[2]&&!document.querySelector(".qep-ck"));},60);});}})();
 </script>
 <script>
 (function(){try{if(sessionStorage.getItem("qep_v"))return;sessionStorage.setItem("qep_v","1");}catch(e){}
