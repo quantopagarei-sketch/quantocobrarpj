@@ -58,6 +58,7 @@ a:focus-visible,summary:focus-visible,.btn:focus-visible,.x:focus-visible{outlin
 .band{padding:52px 0!important}.band.compact{padding:40px 0!important}
 .band.alt{background:var(--paper)!important}
 .band.dark{background:var(--deep)!important}
+.band.dark>.in>.lead{color:#c5d9cd!important} /* 29/12/2026: o .lead geral apagava o texto no fundo escuro (2,0:1) */
 @media(min-width:1000px){.band{padding:80px 0!important}.band.compact{padding:56px 0!important}}
 
 /* ---------- cartões ---------- */
